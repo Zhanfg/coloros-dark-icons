@@ -1,0 +1,2500 @@
+{
+  "source": {
+    "path": "module/DarIconComplete-v16.0.9.418",
+    "id": "DarIconComplete",
+    "version": "16.0.9.418",
+    "total_files": 3525,
+    "total_bytes": 62573717
+  },
+  "output": {
+    "path": "module/DarIconComplete-NoMount",
+    "id": "DarIconComplete",
+    "version": "16.0.9.418-nm1",
+    "versionCode": "160904181",
+    "total_files": 1836,
+    "total_bytes": 46653365,
+    "template_files": 6,
+    "hdpi_packages": 357,
+    "hdpi_files": 1711,
+    "hdpi_bytes": 38570528,
+    "data_packages": 7,
+    "data_files": 118,
+    "data_bytes": 7800213,
+    "overlay_apks": 1
+  },
+  "policy": {
+    "native_icons_doc": "config/system-native-icons.md",
+    "native_dark_count": 84,
+    "native_art_count": 7,
+    "native_art_packages": [
+      "com.autonavi.minimap",
+      "com.eg.android.AlipayGphone",
+      "com.jingdong.app.mall",
+      "com.sina.weibo",
+      "com.ss.android.article.news",
+      "com.taobao.taobao",
+      "com.tencent.mm"
+    ],
+    "rules": {
+      "drop_stock_theme_root": true,
+      "drop_packages_without_dark_icon": true,
+      "drop_trashed_files": true,
+      "drop_nested_subdirs": true,
+      "keep_other_styles_for_non_native": true
+    }
+  },
+  "downgraded_native_packages": {
+    "hdpi": [
+      "andes.oplus.documentsreader",
+      "com.android.contacts",
+      "com.android.email",
+      "com.android.fmradio",
+      "com.android.launcher",
+      "com.android.mms",
+      "com.android.settings",
+      "com.android.stk",
+      "com.caf.fmradio",
+      "com.coloros.alarmclock",
+      "com.coloros.backuprestore",
+      "com.coloros.calculator",
+      "com.coloros.calendar",
+      "com.coloros.compass2",
+      "com.coloros.digitalwellbeing",
+      "com.coloros.familyguard",
+      "com.coloros.filemanager",
+      "com.coloros.findmyphone",
+      "com.coloros.findphone.client2",
+      "com.coloros.gallery3d",
+      "com.coloros.musiclink",
+      "com.coloros.note",
+      "com.coloros.ocrscanner",
+      "com.coloros.onekeylockscreen",
+      "com.coloros.phonemanager",
+      "com.coloros.shortcuts",
+      "com.coloros.soundrecorder",
+      "com.coloros.translate",
+      "com.coloros.video",
+      "com.coloros.weather2",
+      "com.eg.android.AlipayGphone",
+      "com.finshell.finance",
+      "com.finshell.wallet",
+      "com.heytap.book",
+      "com.heytap.browser",
+      "com.heytap.cloud",
+      "com.heytap.health",
+      "com.heytap.mall",
+      "com.heytap.market",
+      "com.heytap.music",
+      "com.heytap.mydevices",
+      "com.heytap.quicksearchbox",
+      "com.heytap.reader",
+      "com.heytap.smarthome",
+      "com.heytap.speechassist",
+      "com.heytap.store",
+      "com.heytap.themestore",
+      "com.heytap.yoli",
+      "com.jingdong.app.mall",
+      "com.nearme.gamecenter",
+      "com.nearme.instant.platform",
+      "com.oneplus.bbs",
+      "com.oneplus.brickmode",
+      "com.oneplus.member",
+      "com.oplus.ai.magicstudio",
+      "com.oplus.aimemory",
+      "com.oplus.beaconlink",
+      "com.oplus.calendar",
+      "com.oplus.camera",
+      "com.oplus.consumerIRApp",
+      "com.oplus.games",
+      "com.oplus.member",
+      "com.oplus.play",
+      "com.oplus.safecenter",
+      "com.oplus.studycenter",
+      "com.oplus.themestore",
+      "com.oplus.tips",
+      "com.opluskgd.onetaplocking",
+      "com.oppo.community",
+      "com.oppo.store",
+      "com.oppo.store.saas",
+      "com.redteamobile.roaming",
+      "com.sankuai.meituan",
+      "com.sina.weibo",
+      "com.ss.android.article.news",
+      "com.taobao.idlefish",
+      "com.taobao.taobao",
+      "com.teamtalk.im",
+      "com.tencent.mm",
+      "com.xunmeng.pinduoduo",
+      "tv.danmaku.bili"
+    ],
+    "data": [
+      "com.coloros.alarmclock",
+      "com.oplus.games"
+    ],
+    "native_only_not_in_source": [
+      "com.oplus.aipaper",
+      "com.tick.service"
+    ]
+  },
+  "partial_keep_packages": {
+    "com.autonavi.minimap": {
+      "reason": "系统原生清单仅自带 nsd 与 art_off、无 rec_night；仅移除 art_off 等非暗色覆盖，保留模块自带 rec_night.png",
+      "kept_files": [
+        "rec_night.png"
+      ],
+      "dropped_files": [
+        "#U4ece#U8fd9#U91cc#U51fa#U53d1.png",
+        "#U53bb#U516c#U53f8.png",
+        "#U56de#U5bb6.png",
+        "art_off.png",
+        "mat.png",
+        "monochrome.png",
+        "monochrome_1x2.png",
+        "monochrome_2x1.png",
+        "monochrome_2x2.png",
+        "nsd.png",
+        "outline.png",
+        "recbg.png",
+        "recbg_1x2.png",
+        "recbg_2x1.png",
+        "recbg_2x2.png",
+        "recfg.png",
+        "recfg_1x2.png",
+        "recfg_2x1.png",
+        "recfg_2x2.png",
+        "sci_from_here.png",
+        "sci_go_home.png",
+        "sci_go_to_company.png"
+      ]
+    }
+  },
+  "dropped_no_dark_packages": [
+    {
+      "package": "cn.ommiao.iconpacktemplate",
+      "files": [
+        "ic_launcher.png"
+      ]
+    },
+    {
+      "package": "com.android.bluetooth",
+      "files": [
+        "share_blue.png"
+      ]
+    },
+    {
+      "package": "com.coloros.encryptiont",
+      "files": []
+    },
+    {
+      "package": "com.coloros.weather.service",
+      "files": [
+        "mat.png",
+        "recbg.png",
+        "recfg.png"
+      ]
+    },
+    {
+      "package": "com.google.android.projection.gearhead",
+      "files": [
+        "mat.png",
+        "recbg.png",
+        "recfg.png"
+      ]
+    },
+    {
+      "package": "com.heytap.lock",
+      "files": [
+        "day.png",
+        "mat.png",
+        "nsd.png",
+        "peb.png",
+        "recbg.png",
+        "recfg.png"
+      ]
+    },
+    {
+      "package": "com.oneplus.brickmod",
+      "files": [
+        "monochrome.png",
+        "monochrome_1x2.png",
+        "monochrome_2x1.png",
+        "monochrome_2x2.png",
+        "recbg.png",
+        "recbg_1x2.png",
+        "recbg_2x1.png",
+        "recbg_2x2.png",
+        "recfg.png",
+        "recfg_1x2.png",
+        "recfg_2x1.png",
+        "recfg_2x2.png"
+      ]
+    },
+    {
+      "package": "com.oplus.logkit",
+      "files": [
+        "monochrome.png",
+        "recbg.png",
+        "recfg.png"
+      ]
+    },
+    {
+      "package": "com.oppo.camera",
+      "files": [
+        "mat.png",
+        "monochrome.png",
+        "peb.png",
+        "recbg.png",
+        "recfg.png"
+      ]
+    },
+    {
+      "package": "com.sohu.inputmethod.sogouoem",
+      "files": [
+        "mat.png",
+        "recbg.png",
+        "recfg.png"
+      ]
+    }
+  ],
+  "dropped_stock_root_files": [
+    "my_product/media/theme/.nomedia",
+    "my_product/media/theme/allApps.xml",
+    "my_product/media/theme/drawableMapping.xml",
+    "my_product/media/theme/icon_version.xml",
+    "my_product/media/theme/themeInfo.xml",
+    "my_product/media/theme/uxicons/hdpi/icons-darkrectangle",
+    "my_product/media/theme/uxicons/hdpi/icons-daylight",
+    "my_product/media/theme/uxicons/hdpi/icons-meterial",
+    "my_product/media/theme/uxicons/hdpi/icons-monorectangle",
+    "my_product/media/theme/uxicons/hdpi/icons-nightshadow",
+    "my_product/media/theme/uxicons/hdpi/icons-pebble",
+    "my_product/media/theme/uxicons/hdpi/icons-rectangle"
+  ],
+  "dropped_trashed_files": [
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-clean.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-day.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-mat.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-monochrome.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-monochrome_1x2.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-monochrome_2x1.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-monochrome_2x2.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-nsd.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-peb.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-rec_night.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-rec_night_1x2.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-rec_night_2x1.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-rec_night_2x2.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-recbg.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-recbg_1x2.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-recbg_2x1.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-recbg_2x2.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-recfg.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-recfg_1x2.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-recfg_2x1.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-recfg_2x2.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-search.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-uninstall.png",
+    "my_product/media/theme/uxicons/hdpi/com.heytap.market/.trashed-1795946654-upgrade.png",
+    "my_product/media/theme/uxicons/hdpi/com.opera.browser/.trashed-1765706157-rec_night.png",
+    "my_product/media/theme/uxicons/hdpi/com.opera.browser.beta/.trashed-1765706565-rec_night.png"
+  ],
+  "dropped_nested_subdirs": [
+    "my_product/media/theme/uxicons/hdpi/com.coloros.encryptiont/com.coloros.familyguard"
+  ],
+  "overlay_apks": [
+    {
+      "path": "system/product/overlay/PuiThemeSmartSideBarDarkIconOS16.apk",
+      "bytes": 276788,
+      "sha256": "cef46978405167c46267d09a48a7ab0a00499db9bd514cb95decea59fcd44257"
+    }
+  ],
+  "kept_hdpi_packages": [
+    {
+      "package": "air.tv.douyu.android",
+      "file_count": 1,
+      "bytes": 24795,
+      "has_rec_night": true
+    },
+    {
+      "package": "alook.browser.play",
+      "file_count": 1,
+      "bytes": 12049,
+      "has_rec_night": true
+    },
+    {
+      "package": "app.morphe.android.apps.youtube.music",
+      "file_count": 17,
+      "bytes": 90153,
+      "has_rec_night": true
+    },
+    {
+      "package": "app.morphe.android.youtube",
+      "file_count": 16,
+      "bytes": 45286,
+      "has_rec_night": true
+    },
+    {
+      "package": "app.morphe.manager",
+      "file_count": 1,
+      "bytes": 57944,
+      "has_rec_night": true
+    },
+    {
+      "package": "app.revanced.android.gms",
+      "file_count": 1,
+      "bytes": 45133,
+      "has_rec_night": true
+    },
+    {
+      "package": "be.mygod.vpnhotspot",
+      "file_count": 1,
+      "bytes": 8404,
+      "has_rec_night": true
+    },
+    {
+      "package": "be.mygod.vpnhotspot_foss",
+      "file_count": 1,
+      "bytes": 5632,
+      "has_rec_night": true
+    },
+    {
+      "package": "bin.mt.plus",
+      "file_count": 1,
+      "bytes": 32199,
+      "has_rec_night": true
+    },
+    {
+      "package": "bin.mt.plus.canary",
+      "file_count": 1,
+      "bytes": 32199,
+      "has_rec_night": true
+    },
+    {
+      "package": "cash.savo",
+      "file_count": 1,
+      "bytes": 11472,
+      "has_rec_night": true
+    },
+    {
+      "package": "cc.csxcl.fkcoloros",
+      "file_count": 1,
+      "bytes": 7689,
+      "has_rec_night": true
+    },
+    {
+      "package": "cn.com.langeasy.EasyListen",
+      "file_count": 1,
+      "bytes": 12731,
+      "has_rec_night": true
+    },
+    {
+      "package": "cn.com.langeasy.LangEasyLexis",
+      "file_count": 1,
+      "bytes": 5022,
+      "has_rec_night": true
+    },
+    {
+      "package": "cn.com.ruijie.ywl",
+      "file_count": 1,
+      "bytes": 19678,
+      "has_rec_night": true
+    },
+    {
+      "package": "cn.myflv.noactive",
+      "file_count": 1,
+      "bytes": 8794,
+      "has_rec_night": true
+    },
+    {
+      "package": "cn.volvo.vcc",
+      "file_count": 1,
+      "bytes": 28394,
+      "has_rec_night": true
+    },
+    {
+      "package": "cn.walmart.app",
+      "file_count": 1,
+      "bytes": 25029,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.LanPiaoPiao.PlantsVsZombiesRH",
+      "file_count": 1,
+      "bytes": 30274,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.Nekootan.kfkjos.google",
+      "file_count": 1,
+      "bytes": 65615,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.One.WoodenLetter",
+      "file_count": 1,
+      "bytes": 4772,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.RoamingStar.BlueArchive",
+      "file_count": 4,
+      "bytes": 1119161,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.RoamingStar.BlueArchive.bilibili",
+      "file_count": 4,
+      "bytes": 1119161,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.YostarJP.BlueArchive",
+      "file_count": 4,
+      "bytes": 1119161,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.absinthe.libchecker",
+      "file_count": 1,
+      "bytes": 2654,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.accessibilitymanager",
+      "file_count": 1,
+      "bytes": 3536,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.accessibilitymanager.pro",
+      "file_count": 1,
+      "bytes": 60878,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.adamrocker.android.input.simeji",
+      "file_count": 1,
+      "bytes": 7466,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.adobe.psmobile",
+      "file_count": 1,
+      "bytes": 65514,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.aistra.hail",
+      "file_count": 4,
+      "bytes": 28469,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.ajian.miaohuanzhuang",
+      "file_count": 1,
+      "bytes": 94518,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.alibaba.wireless.seller",
+      "file_count": 1,
+      "bytes": 13370,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.aliyun.tongyi",
+      "file_count": 1,
+      "bytes": 4453,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.amazon.mShop.android.shopping",
+      "file_count": 18,
+      "bytes": 86418,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.android.chrome",
+      "file_count": 17,
+      "bytes": 122541,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.android.documentsui",
+      "file_count": 1,
+      "bytes": 2231,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.android.incallui",
+      "file_count": 32,
+      "bytes": 302383,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.android.packageinstaller",
+      "file_count": 1,
+      "bytes": 24891,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.android.permissioncontroller",
+      "file_count": 17,
+      "bytes": 50915,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.android.phone",
+      "file_count": 16,
+      "bytes": 193906,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.android.vending",
+      "file_count": 16,
+      "bytes": 65098,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.android.wifi.dialog",
+      "file_count": 16,
+      "bytes": 49447,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.antgroup.aijk.android",
+      "file_count": 1,
+      "bytes": 17572,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.antgroup.leopard.android",
+      "file_count": 1,
+      "bytes": 20172,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.anthropic.claude",
+      "file_count": 1,
+      "bytes": 17218,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.anyiht.mertool",
+      "file_count": 1,
+      "bytes": 12148,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.ape_edication",
+      "file_count": 1,
+      "bytes": 26126,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.app.chatspeak2023",
+      "file_count": 1,
+      "bytes": 45821,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.apple.android.music",
+      "file_count": 17,
+      "bytes": 130895,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.aurora.cleanup",
+      "file_count": 1,
+      "bytes": 47611,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.autonavi.minimap",
+      "file_count": 1,
+      "bytes": 70954,
+      "has_rec_night": true,
+      "partial_keep": true
+    },
+    {
+      "package": "com.baicizhan.ielts.app",
+      "file_count": 1,
+      "bytes": 21858,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.baidu.drive.app",
+      "file_count": 1,
+      "bytes": 17239,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.baidu.hi",
+      "file_count": 4,
+      "bytes": 73408,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.baidu.input_oppo",
+      "file_count": 3,
+      "bytes": 33762,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.bilibili.azurlane",
+      "file_count": 4,
+      "bytes": 1445495,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.bilibili.fatego",
+      "file_count": 4,
+      "bytes": 1857414,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.bilibili.trickcalcn",
+      "file_count": 1,
+      "bytes": 75890,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.bloom.fusionupdater",
+      "file_count": 1,
+      "bytes": 7648,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.box.app",
+      "file_count": 1,
+      "bytes": 4418,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.brave.browser",
+      "file_count": 1,
+      "bytes": 19601,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.byd.aeri.caranywhere",
+      "file_count": 1,
+      "bytes": 85428,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.byyoung.setting",
+      "file_count": 1,
+      "bytes": 60835,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.caij.see",
+      "file_count": 1,
+      "bytes": 5886,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.catlinks.app",
+      "file_count": 1,
+      "bytes": 14317,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.cherryai.cherrystudio_app",
+      "file_count": 1,
+      "bytes": 46497,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.chrome.beta",
+      "file_count": 1,
+      "bytes": 21720,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.chrome.canary",
+      "file_count": 1,
+      "bytes": 18388,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.chrome.dev",
+      "file_count": 1,
+      "bytes": 20951,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.chutzpah.yasibro",
+      "file_count": 1,
+      "bytes": 12709,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.color597.oplusinfotools",
+      "file_count": 1,
+      "bytes": 2455,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.coloros.accessibilityassistant",
+      "file_count": 1,
+      "bytes": 18921,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.coloros.deeptesting",
+      "file_count": 1,
+      "bytes": 20169,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.coloros.operationManual",
+      "file_count": 3,
+      "bytes": 21905,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.coloros.smartsidebar",
+      "file_count": 5,
+      "bytes": 31149,
+      "has_rec_night": false
+    },
+    {
+      "package": "com.coolapk.market",
+      "file_count": 16,
+      "bytes": 46482,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.czw.freefit.ienjoy",
+      "file_count": 1,
+      "bytes": 9533,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.dada.mobile.android",
+      "file_count": 1,
+      "bytes": 99201,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.ddx.jbsd.cc",
+      "file_count": 1,
+      "bytes": 61978,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.deye",
+      "file_count": 1,
+      "bytes": 9595,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.didikee.gifparser",
+      "file_count": 1,
+      "bytes": 7696,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.didjdk.adbhelper",
+      "file_count": 1,
+      "bytes": 20365,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.dji.store",
+      "file_count": 1,
+      "bytes": 10820,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.dna.tools",
+      "file_count": 4,
+      "bytes": 76152,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.duxiaoman.wallet",
+      "file_count": 1,
+      "bytes": 10332,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.dv.adm",
+      "file_count": 1,
+      "bytes": 4140,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.eusoft.eudic",
+      "file_count": 1,
+      "bytes": 21688,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.eusoft.ting.en",
+      "file_count": 1,
+      "bytes": 18931,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.example.ourom",
+      "file_count": 1,
+      "bytes": 5996,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.excean.splay",
+      "file_count": 1,
+      "bytes": 15704,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.facebook.aura",
+      "file_count": 1,
+      "bytes": 63830,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.facebook.katana",
+      "file_count": 18,
+      "bytes": 79255,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.faloo.BookReader4Android",
+      "file_count": 1,
+      "bytes": 13124,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.farplace.qingzhuo",
+      "file_count": 1,
+      "bytes": 22900,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.fido.asm",
+      "file_count": 16,
+      "bytes": 64496,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.finalwire.aida64",
+      "file_count": 1,
+      "bytes": 6906,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.fitbit.FitbitMobile",
+      "file_count": 17,
+      "bytes": 86163,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.follow.clash",
+      "file_count": 1,
+      "bytes": 5278,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.ghostlock.app",
+      "file_count": 1,
+      "bytes": 5526,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.github.android",
+      "file_count": 1,
+      "bytes": 3755,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.github.metacubex.clash.meta",
+      "file_count": 16,
+      "bytes": 30055,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.github.raoxwup.haka_comic",
+      "file_count": 1,
+      "bytes": 8079,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.aicore",
+      "file_count": 1,
+      "bytes": 2058,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.adm",
+      "file_count": 16,
+      "bytes": 88667,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.bard",
+      "file_count": 16,
+      "bytes": 68249,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.chromecast.app",
+      "file_count": 16,
+      "bytes": 55121,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.docs",
+      "file_count": 16,
+      "bytes": 76155,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.docs.editors.docs",
+      "file_count": 1,
+      "bytes": 11523,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.labs.language.tailwind",
+      "file_count": 1,
+      "bytes": 6264,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.maps",
+      "file_count": 16,
+      "bytes": 87006,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.messaging",
+      "file_count": 16,
+      "bytes": 70998,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.nbu.files",
+      "file_count": 17,
+      "bytes": 40702,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.nbu.paisa.user",
+      "file_count": 16,
+      "bytes": 83519,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.photos",
+      "file_count": 16,
+      "bytes": 63163,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.safetyhub",
+      "file_count": 16,
+      "bytes": 20946,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.searchlite",
+      "file_count": 1,
+      "bytes": 18428,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.subscriptions.red",
+      "file_count": 16,
+      "bytes": 48784,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.tachyon",
+      "file_count": 16,
+      "bytes": 44492,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.translate",
+      "file_count": 16,
+      "bytes": 77405,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.walletnfcrel",
+      "file_count": 16,
+      "bytes": 54534,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.youtube.music",
+      "file_count": 17,
+      "bytes": 90153,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.calendar",
+      "file_count": 16,
+      "bytes": 49461,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.contacts",
+      "file_count": 17,
+      "bytes": 21736,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.dialer",
+      "file_count": 15,
+      "bytes": 17690,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.gm",
+      "file_count": 16,
+      "bytes": 63386,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.gms",
+      "file_count": 17,
+      "bytes": 65880,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.googlequicksearchbox",
+      "file_count": 17,
+      "bytes": 55474,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.inputmethod.latin",
+      "file_count": 4,
+      "bytes": 54863,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.keep",
+      "file_count": 16,
+      "bytes": 46475,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.marvin.talkback",
+      "file_count": 16,
+      "bytes": 32244,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.videos",
+      "file_count": 16,
+      "bytes": 42801,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.youtube",
+      "file_count": 16,
+      "bytes": 45286,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.google.ar.lens",
+      "file_count": 1,
+      "bytes": 5447,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.gryphline.endfield.gp",
+      "file_count": 16,
+      "bytes": 235717,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.happylife.deepsearch",
+      "file_count": 1,
+      "bytes": 20274,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.hcn.mm",
+      "file_count": 1,
+      "bytes": 7251,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.hellobike.majia",
+      "file_count": 1,
+      "bytes": 10093,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.heytap.health.international",
+      "file_count": 1,
+      "bytes": 15572,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.heytap.ocsp.client",
+      "file_count": 16,
+      "bytes": 29861,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.heytap.vip",
+      "file_count": 17,
+      "bytes": 154697,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.hiby.music",
+      "file_count": 1,
+      "bytes": 7663,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.hitrolab.audioeditor",
+      "file_count": 1,
+      "bytes": 3272,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.homelink.im",
+      "file_count": 1,
+      "bytes": 6266,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.houvven.oplusupdater",
+      "file_count": 1,
+      "bytes": 13672,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.hush.yamby",
+      "file_count": 1,
+      "bytes": 17658,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.hyper.market",
+      "file_count": 1,
+      "bytes": 3778,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.hypergryph.arknights",
+      "file_count": 17,
+      "bytes": 752052,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.hypergryph.endfield",
+      "file_count": 16,
+      "bytes": 235717,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.idaodan.clean.master",
+      "file_count": 1,
+      "bytes": 10186,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.ieltsdu.client",
+      "file_count": 1,
+      "bytes": 16783,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.inglesdivino.vectorassetcreator",
+      "file_count": 1,
+      "bytes": 6131,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.instagram.android",
+      "file_count": 19,
+      "bytes": 247363,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.intsig.camscanner",
+      "file_count": 1,
+      "bytes": 4772,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.ishowedu.aitalk",
+      "file_count": 1,
+      "bytes": 11397,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.ishowedu.peiyin",
+      "file_count": 1,
+      "bytes": 16589,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.iudesk.android.photo.editor",
+      "file_count": 4,
+      "bytes": 27651,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.jingyao.easybike",
+      "file_count": 17,
+      "bytes": 110652,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.jozein.xedgepro",
+      "file_count": 1,
+      "bytes": 14035,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.jvzynb.tpd",
+      "file_count": 1,
+      "bytes": 22941,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.kblack.demo_play_integrity_api",
+      "file_count": 1,
+      "bytes": 4458,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.kiloo.subwaysurf",
+      "file_count": 17,
+      "bytes": 679907,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.kowx712.supermanager",
+      "file_count": 1,
+      "bytes": 7115,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.ktls.fileinfo",
+      "file_count": 1,
+      "bytes": 64466,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.kuangxiangciweimao.novel",
+      "file_count": 1,
+      "bytes": 18416,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.kurogame.mingchao",
+      "file_count": 4,
+      "bytes": 1030695,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.lerist.fakelocation",
+      "file_count": 1,
+      "bytes": 10836,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.linkedin.android",
+      "file_count": 17,
+      "bytes": 31770,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.liulishuo.engzo",
+      "file_count": 1,
+      "bytes": 15782,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.liuxiansheng.lyricon",
+      "file_count": 1,
+      "bytes": 78992,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.luckyzyx.luckytool",
+      "file_count": 1,
+      "bytes": 69751,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.luckyzyx.otatool",
+      "file_count": 1,
+      "bytes": 6969,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.lyy.lantu",
+      "file_count": 1,
+      "bytes": 16681,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.maidu.gkld",
+      "file_count": 1,
+      "bytes": 14184,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.market.heydemo",
+      "file_count": 16,
+      "bytes": 46851,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.meituan.android.beam",
+      "file_count": 1,
+      "bytes": 14124,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.merchantbuyfy.onesale",
+      "file_count": 1,
+      "bytes": 9478,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.mfcloudcalculate.networkdisk",
+      "file_count": 13,
+      "bytes": 98926,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.mi.globalbrowser",
+      "file_count": 1,
+      "bytes": 11789,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.mi.onextbox",
+      "file_count": 1,
+      "bytes": 66738,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.miHoYo.HSoDv2Original",
+      "file_count": 4,
+      "bytes": 1674516,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.miHoYo.Nap",
+      "file_count": 4,
+      "bytes": 1413638,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.miHoYo.enterprise.NGHSoD",
+      "file_count": 4,
+      "bytes": 1781275,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.miHoYo.hkrpg",
+      "file_count": 18,
+      "bytes": 1406489,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.microsoft.appmanager",
+      "file_count": 17,
+      "bytes": 74040,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.microsoft.emmx.beta",
+      "file_count": 1,
+      "bytes": 23198,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.microsoft.emmx.canary",
+      "file_count": 1,
+      "bytes": 23720,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.microsoft.emmx.dev",
+      "file_count": 1,
+      "bytes": 23290,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.microsoft.launcher",
+      "file_count": 1,
+      "bytes": 16311,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.microsoft.loop",
+      "file_count": 1,
+      "bytes": 21450,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.microsoft.rdc.androidx",
+      "file_count": 1,
+      "bytes": 16366,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.microsoft.skydrive",
+      "file_count": 16,
+      "bytes": 46887,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.miui.weather2",
+      "file_count": 1,
+      "bytes": 13924,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.mmbox.xbrowser",
+      "file_count": 1,
+      "bytes": 10379,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.mobile.pitaya.appwriter1",
+      "file_count": 1,
+      "bytes": 11435,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.mobile.shannon.pax",
+      "file_count": 1,
+      "bytes": 3095,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.mountains.hills",
+      "file_count": 1,
+      "bytes": 4949,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.naipinghook",
+      "file_count": 1,
+      "bytes": 78927,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.nasoft.socmark",
+      "file_count": 1,
+      "bytes": 2374,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.netease.onmyoji",
+      "file_count": 4,
+      "bytes": 2039438,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.netease.x19",
+      "file_count": 17,
+      "bytes": 309439,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.netease.yyslscn",
+      "file_count": 4,
+      "bytes": 902095,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.netflix.mediaclient",
+      "file_count": 16,
+      "bytes": 49978,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.nexon.bluearchive",
+      "file_count": 4,
+      "bytes": 1119161,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.nianticlabs.pokemongo",
+      "file_count": 1,
+      "bytes": 20312,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.nio.fy",
+      "file_count": 1,
+      "bytes": 12068,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.nurke.perfectone",
+      "file_count": 1,
+      "bytes": 16127,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.nvmex.networkhelper",
+      "file_count": 1,
+      "bytes": 97969,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.omarea.vtools",
+      "file_count": 1,
+      "bytes": 40404,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oneplus.backuprestore",
+      "file_count": 20,
+      "bytes": 148236,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oneplus.calculator",
+      "file_count": 20,
+      "bytes": 257017,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oneplus.camera",
+      "file_count": 20,
+      "bytes": 317990,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oneplus.deskclock",
+      "file_count": 15,
+      "bytes": 130362,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oneplus.filemanager",
+      "file_count": 21,
+      "bytes": 203271,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oneplus.gallery",
+      "file_count": 20,
+      "bytes": 268205,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oneplus.mall",
+      "file_count": 17,
+      "bytes": 104897,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oneplus.note",
+      "file_count": 20,
+      "bytes": 183661,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oneplus.soundrecorder",
+      "file_count": 20,
+      "bytes": 123001,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oneplus.store",
+      "file_count": 17,
+      "bytes": 197457,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.openai.sora",
+      "file_count": 1,
+      "bytes": 23577,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.opera.browser",
+      "file_count": 1,
+      "bytes": 16999,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.opera.browser.beta",
+      "file_count": 1,
+      "bytes": 24123,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.opera.mini.native",
+      "file_count": 1,
+      "bytes": 16976,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.opera.mini.native.beta",
+      "file_count": 1,
+      "bytes": 21373,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oplus.keyboard",
+      "file_count": 1,
+      "bytes": 24813,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oplus.phonemanager",
+      "file_count": 20,
+      "bytes": 161233,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oplus.vip",
+      "file_count": 18,
+      "bytes": 201199,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oray.sunlogin",
+      "file_count": 1,
+      "bytes": 21967,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.panda.touch",
+      "file_count": 19,
+      "bytes": 3260108,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.panl.hook.padtaskbar",
+      "file_count": 1,
+      "bytes": 54927,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.papegames.infinitynikki",
+      "file_count": 4,
+      "bytes": 1563110,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.paradyme.solarsmash",
+      "file_count": 1,
+      "bytes": 41008,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.parallelc.micts",
+      "file_count": 1,
+      "bytes": 4124,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.pikcloud.pikpak",
+      "file_count": 1,
+      "bytes": 13327,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.playstation.remoteplay",
+      "file_count": 1,
+      "bytes": 5252,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.primatelabs.parkdale",
+      "file_count": 1,
+      "bytes": 35203,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.qcj.browser",
+      "file_count": 1,
+      "bytes": 9347,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.qihoo.aibrowser",
+      "file_count": 1,
+      "bytes": 18747,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.qihoo.browser",
+      "file_count": 1,
+      "bytes": 12587,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.qihoo.contents",
+      "file_count": 1,
+      "bytes": 18703,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.rammigsoftware.bluecoins",
+      "file_count": 1,
+      "bytes": 9832,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.rcmiku.payload.dumper.compose",
+      "file_count": 1,
+      "bytes": 5446,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.realmecomm.app",
+      "file_count": 1,
+      "bytes": 14545,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.reqable.android",
+      "file_count": 4,
+      "bytes": 25028,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.rifsxd.ksunext",
+      "file_count": 1,
+      "bytes": 7131,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.roborock.smart",
+      "file_count": 1,
+      "bytes": 20175,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.rosan.dhizuku",
+      "file_count": 1,
+      "bytes": 13788,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.rosan.installer.x.revived",
+      "file_count": 1,
+      "bytes": 14214,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.rtahk.seveneleven",
+      "file_count": 1,
+      "bytes": 8149,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.salt.music",
+      "file_count": 16,
+      "bytes": 39121,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.scee.psxandroid",
+      "file_count": 1,
+      "bytes": 3971,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.scriptoind.coinsim",
+      "file_count": 1,
+      "bytes": 20715,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.sdu.didi.gsui",
+      "file_count": 17,
+      "bytes": 59411,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.sec.android.app.sbrowser",
+      "file_count": 1,
+      "bytes": 13910,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.sec.android.app.sbrowser.beta",
+      "file_count": 1,
+      "bytes": 16196,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.sfacg",
+      "file_count": 1,
+      "bytes": 70616,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.sflep.course",
+      "file_count": 1,
+      "bytes": 12106,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.sflep.iting",
+      "file_count": 1,
+      "bytes": 10575,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.shanbay.listen",
+      "file_count": 1,
+      "bytes": 12459,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.shellterm.batterycheck",
+      "file_count": 1,
+      "bytes": 57627,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.snslcn.pfsjban",
+      "file_count": 1,
+      "bytes": 13384,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.spotify.music",
+      "file_count": 17,
+      "bytes": 106143,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.ss.android.ugc.aweme.mobile",
+      "file_count": 1,
+      "bytes": 5667,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.sukisu.ultra",
+      "file_count": 4,
+      "bytes": 186542,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.suqi8.oshin",
+      "file_count": 1,
+      "bytes": 4152,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.taobao.qianniu",
+      "file_count": 1,
+      "bytes": 9965,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.tencent.androidqqmail",
+      "file_count": 14,
+      "bytes": 199612,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.tencent.hhw",
+      "file_count": 1,
+      "bytes": 23428,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.tencent.tmgp.osgame",
+      "file_count": 1,
+      "bytes": 105295,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.tencent.wework",
+      "file_count": 18,
+      "bytes": 85900,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.termux",
+      "file_count": 1,
+      "bytes": 1499,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.tooyoung.lanzou",
+      "file_count": 4,
+      "bytes": 50195,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.topjohnwu.magisk",
+      "file_count": 1,
+      "bytes": 13594,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.tsng.hidemyapplist",
+      "file_count": 1,
+      "bytes": 6296,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.twitter.android",
+      "file_count": 1,
+      "bytes": 63485,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.ukpgw.jukuh",
+      "file_count": 1,
+      "bytes": 16921,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.uuedu.examant",
+      "file_count": 1,
+      "bytes": 9280,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.uzero.baimiao",
+      "file_count": 1,
+      "bytes": 13161,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.vhjqmz.wzjkygw",
+      "file_count": 1,
+      "bytes": 18126,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.videoplayer.arcplayer",
+      "file_count": 1,
+      "bytes": 17624,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.webank.wemoney",
+      "file_count": 1,
+      "bytes": 7520,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.whatnot_mobile",
+      "file_count": 1,
+      "bytes": 4263,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.wibo.bigbang.ocr",
+      "file_count": 1,
+      "bytes": 14864,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.window.hook",
+      "file_count": 1,
+      "bytes": 52177,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.windyty.android",
+      "file_count": 1,
+      "bytes": 7851,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.xayah.databackup.premium",
+      "file_count": 1,
+      "bytes": 7179,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.xingin.messagepro",
+      "file_count": 1,
+      "bytes": 8365,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.xingin.xhs",
+      "file_count": 18,
+      "bytes": 79466,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.xjcheng.musictageditor",
+      "file_count": 1,
+      "bytes": 6252,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.xlq.signdata.nex",
+      "file_count": 1,
+      "bytes": 1528,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.yibasan.lizhifm",
+      "file_count": 1,
+      "bytes": 21775,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.ytekorean.client",
+      "file_count": 1,
+      "bytes": 18646,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.yunmai.scale",
+      "file_count": 1,
+      "bytes": 10988,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.yxl.topsales",
+      "file_count": 1,
+      "bytes": 10738,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.zhan.ieltstiku",
+      "file_count": 1,
+      "bytes": 8943,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.zhenxi.hunter",
+      "file_count": 1,
+      "bytes": 92775,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.zhiliaoapp.musically",
+      "file_count": 1,
+      "bytes": 59246,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.zjy.youxiting",
+      "file_count": 1,
+      "bytes": 40578,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.zoundindustries.marshallbt",
+      "file_count": 1,
+      "bytes": 23106,
+      "has_rec_night": true
+    },
+    {
+      "package": "eu.sisik.hackendebug",
+      "file_count": 1,
+      "bytes": 16168,
+      "has_rec_night": true
+    },
+    {
+      "package": "flar2.devcheck",
+      "file_count": 1,
+      "bytes": 5681,
+      "has_rec_night": true
+    },
+    {
+      "package": "github.tornaco.android.thanos",
+      "file_count": 1,
+      "bytes": 17019,
+      "has_rec_night": true
+    },
+    {
+      "package": "icu.nullptr.applistdetector",
+      "file_count": 1,
+      "bytes": 5962,
+      "has_rec_night": true
+    },
+    {
+      "package": "icu.nullptr.nativetest",
+      "file_count": 1,
+      "bytes": 60372,
+      "has_rec_night": true
+    },
+    {
+      "package": "idm.internet.download.manager",
+      "file_count": 1,
+      "bytes": 15421,
+      "has_rec_night": true
+    },
+    {
+      "package": "idm.internet.download.manager.plus",
+      "file_count": 4,
+      "bytes": 47081,
+      "has_rec_night": true
+    },
+    {
+      "package": "in.amazon.mShop.android.shopping",
+      "file_count": 17,
+      "bytes": 85346,
+      "has_rec_night": true
+    },
+    {
+      "package": "info.muge.appshare",
+      "file_count": 4,
+      "bytes": 32424,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.dcloud.H514D19D6",
+      "file_count": 1,
+      "bytes": 28070,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.github.a13e300.fusefixer",
+      "file_count": 1,
+      "bytes": 41714,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.github.a13e300.ksuwebui",
+      "file_count": 1,
+      "bytes": 1603,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.github.andrealtb.artwork.am",
+      "file_count": 1,
+      "bytes": 74190,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.github.chimio.inxlocker",
+      "file_count": 1,
+      "bytes": 26859,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.github.huskydg.magisk",
+      "file_count": 1,
+      "bytes": 13028,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.github.huskydg.magisk.color597",
+      "file_count": 1,
+      "bytes": 13028,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.github.kifranei.lyricon.fork",
+      "file_count": 1,
+      "bytes": 78992,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.github.offlineglass",
+      "file_count": 1,
+      "bytes": 69376,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.github.shishui611_art.ziyu",
+      "file_count": 1,
+      "bytes": 80581,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.github.vvb2060.keyattestation",
+      "file_count": 1,
+      "bytes": 13496,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.github.vvb2060.magisk",
+      "file_count": 1,
+      "bytes": 13594,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.github.vvb2060.mahoshojo",
+      "file_count": 1,
+      "bytes": 40077,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.legado.app.release",
+      "file_count": 1,
+      "bytes": 7754,
+      "has_rec_night": true
+    },
+    {
+      "package": "io.timepod.updater",
+      "file_count": 1,
+      "bytes": 3263,
+      "has_rec_night": true
+    },
+    {
+      "package": "li.songe.gkd",
+      "file_count": 4,
+      "bytes": 25618,
+      "has_rec_night": true
+    },
+    {
+      "package": "local.jiege.camera",
+      "file_count": 1,
+      "bytes": 36215,
+      "has_rec_night": true
+    },
+    {
+      "package": "mark.via",
+      "file_count": 13,
+      "bytes": 132467,
+      "has_rec_night": true
+    },
+    {
+      "package": "me.ele",
+      "file_count": 1,
+      "bytes": 34349,
+      "has_rec_night": true
+    },
+    {
+      "package": "me.morirain.dev.iconpack.pure",
+      "file_count": 1,
+      "bytes": 6515,
+      "has_rec_night": true
+    },
+    {
+      "package": "me.weishu.kernelsu",
+      "file_count": 1,
+      "bytes": 21215,
+      "has_rec_night": true
+    },
+    {
+      "package": "moe.shizuku.privileged.api",
+      "file_count": 1,
+      "bytes": 17027,
+      "has_rec_night": true
+    },
+    {
+      "package": "moe.shizuku.redirectstorage",
+      "file_count": 1,
+      "bytes": 9981,
+      "has_rec_night": true
+    },
+    {
+      "package": "my.maya.android",
+      "file_count": 1,
+      "bytes": 4808,
+      "has_rec_night": true
+    },
+    {
+      "package": "net.oneplus.forums",
+      "file_count": 19,
+      "bytes": 111732,
+      "has_rec_night": true
+    },
+    {
+      "package": "net.oneplus.weather",
+      "file_count": 20,
+      "bytes": 181571,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.codeaslover.konam.panl",
+      "file_count": 1,
+      "bytes": 2864,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.frknkrc44.hma_oss",
+      "file_count": 1,
+      "bytes": 6296,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.lsposed.manager",
+      "file_count": 1,
+      "bytes": 62392,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.mozilla.fenix",
+      "file_count": 1,
+      "bytes": 25744,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.mozilla.firefox",
+      "file_count": 1,
+      "bytes": 25155,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.mozilla.firefox_beta",
+      "file_count": 1,
+      "bytes": 27791,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.mozilla.focus",
+      "file_count": 1,
+      "bytes": 24333,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.nayu.fireflyenlightenment",
+      "file_count": 1,
+      "bytes": 15762,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.pigai.allround",
+      "file_count": 1,
+      "bytes": 9958,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.swiftapps.swiftbackup",
+      "file_count": 1,
+      "bytes": 9643,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.telegram.group",
+      "file_count": 1,
+      "bytes": 6018,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.telegram.messenger",
+      "file_count": 1,
+      "bytes": 67230,
+      "has_rec_night": true
+    },
+    {
+      "package": "org.wikipedia",
+      "file_count": 1,
+      "bytes": 7034,
+      "has_rec_night": true
+    },
+    {
+      "package": "plus.yumeyuka.yumebox.alpha",
+      "file_count": 1,
+      "bytes": 90355,
+      "has_rec_night": true
+    },
+    {
+      "package": "rikka.appops",
+      "file_count": 1,
+      "bytes": 4643,
+      "has_rec_night": true
+    },
+    {
+      "package": "rp.rkp",
+      "file_count": 1,
+      "bytes": 4436,
+      "has_rec_night": true
+    },
+    {
+      "package": "ru.zdevs.zarchiver",
+      "file_count": 1,
+      "bytes": 9506,
+      "has_rec_night": true
+    },
+    {
+      "package": "tech.butterfly.app",
+      "file_count": 1,
+      "bytes": 6053,
+      "has_rec_night": true
+    },
+    {
+      "package": "tf.arm165",
+      "file_count": 1,
+      "bytes": 62757,
+      "has_rec_night": true
+    },
+    {
+      "package": "tk.zwander.rootactivitylauncher",
+      "file_count": 1,
+      "bytes": 10707,
+      "has_rec_night": true
+    },
+    {
+      "package": "top.bienvenido.saas.i18n",
+      "file_count": 1,
+      "bytes": 16583,
+      "has_rec_night": true
+    },
+    {
+      "package": "vegabobo.dsusideloader",
+      "file_count": 4,
+      "bytes": 19622,
+      "has_rec_night": true
+    },
+    {
+      "package": "world.letsgo.booster.android.pro",
+      "file_count": 1,
+      "bytes": 22225,
+      "has_rec_night": true
+    },
+    {
+      "package": "xyz.nextalone.nagram",
+      "file_count": 1,
+      "bytes": 10350,
+      "has_rec_night": true
+    }
+  ],
+  "kept_data_packages": [
+    {
+      "package": "com.gryphline.endfield.gp",
+      "file_count": 16,
+      "bytes": 235717,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.hypergryph.endfield",
+      "file_count": 16,
+      "bytes": 235717,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.miHoYo.Yuanshen",
+      "file_count": 17,
+      "bytes": 841575,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.miHoYo.hkrpg",
+      "file_count": 18,
+      "bytes": 2324780,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.oneplus.deskclock",
+      "file_count": 15,
+      "bytes": 130362,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.tencent.lolm",
+      "file_count": 17,
+      "bytes": 771954,
+      "has_rec_night": true
+    },
+    {
+      "package": "com.tencent.tmgp.sgame",
+      "file_count": 19,
+      "bytes": 3260108,
+      "has_rec_night": true
+    }
+  ]
+}

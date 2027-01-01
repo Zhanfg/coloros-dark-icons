@@ -1,0 +1,20 @@
+{
+  "source_module": "module/DarIconComplete-v16.0.9.418",
+  "output_module": "module/DarIconComplete-NoMount",
+  "template_dir": "templates/ksu-nomount",
+  "native_icons_doc": "config/system-native-icons.md",
+  "sync_index": "config/sync-index.json",
+  "partial_keep_packages": {
+    "com.autonavi.minimap": {
+      "keep_files": ["rec_night.png"],
+      "reason": "系统原生清单仅自带 nsd 与 art_off、无 rec_night；仅移除 art_off 等非暗色覆盖，保留模块自带 rec_night.png"
+    }
+  },
+  "rules": {
+    "drop_stock_theme_root": true,
+    "drop_packages_without_dark_icon": true,
+    "drop_trashed_files": true,
+    "drop_nested_subdirs": true,
+    "keep_other_styles_for_non_native": true
+  }
+}
