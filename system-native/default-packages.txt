@@ -1,0 +1,5 @@
+# 默认图标包名清单
+# 判定: 与已知默认安卓头图精确 SHA-256 一致, 或 rec_night/recfg/nsd 感知哈希距离 <=12
+# 结果: 系统原版 hdpi 内无默认图标包 (0 个), 故不重复上传默认图标;
+#       仅保留一份默认参考图 default-icon.png 供后续映射判定。
+# package	status
