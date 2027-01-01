@@ -1,0 +1,229 @@
+name: Build & Release NoMount Module
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (留空则读取 templates/ksu-nomount/module.prop 的 version 并加 v 前缀)"
+        required: false
+        type: string
+        default: ""
+      title:
+        description: "Optional release title"
+        required: false
+        type: string
+        default: ""
+      draft:
+        description: "Create or keep release as draft"
+        required: false
+        type: boolean
+        default: false
+      prerelease:
+        description: "Mark release as prerelease"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Resolve tag and asset names
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          REF_NAME: ${{ github.ref_name }}
+          INPUT_TAG: ${{ inputs.tag }}
+          INPUT_TITLE: ${{ inputs.title }}
+        run: |
+          set -euo pipefail
+          if [ "$EVENT_NAME" = "push" ]; then
+            TAG="$REF_NAME"
+          elif [ -n "$INPUT_TAG" ]; then
+            TAG="$INPUT_TAG"
+          else
+            MOD_VER=$(sed -n 's/^version=//p' templates/ksu-nomount/module.prop | head -n 1 | tr -d '\r')
+            if [ -z "$MOD_VER" ]; then
+              echo "::error::Failed to read version from templates/ksu-nomount/module.prop"
+              exit 1
+            fi
+            TAG="v${MOD_VER}"
+          fi
+
+          if ! printf '%s' "$TAG" | grep -Eq '^[A-Za-z0-9._-]+$'; then
+            echo "::error::Invalid release tag: $TAG"
+            exit 1
+          fi
+
+          ZIP_NAME="DarIconComplete-${TAG}-NoMount.zip"
+          SHA_NAME="${ZIP_NAME}.sha256"
+          if [ -n "$INPUT_TITLE" ]; then
+            TITLE="$INPUT_TITLE"
+          else
+            TITLE="${TAG} (KSU + NoMount v2.4.1)"
+          fi
+
+          {
+            echo "TAG=$TAG"
+            echo "ZIP_NAME=$ZIP_NAME"
+            echo "SHA_NAME=$SHA_NAME"
+            echo "TITLE=$TITLE"
+          } >> "$GITHUB_ENV"
+
+          echo "Resolved TAG=$TAG"
+          echo "Resolved ZIP_NAME=$ZIP_NAME"
+          echo "Resolved TITLE=$TITLE"
+
+      - name: Build module and flashable ZIP
+        run: |
+          set -euo pipefail
+          python3 scripts/build_nomount_module.py --zip "dist/${ZIP_NAME}"
+
+      - name: Verify scripts, ZIP integrity, and generate checksum + release notes
+        run: |
+          set -euo pipefail
+          sh -n \
+            module/DarIconComplete-NoMount/customize.sh \
+            module/DarIconComplete-NoMount/post-mount.sh \
+            module/DarIconComplete-NoMount/action.sh
+
+          (cd dist && sha256sum "${ZIP_NAME}" > "${SHA_NAME}")
+
+          python3 - << 'EOF'
+          import json
+          import os
+          import zipfile
+          from pathlib import Path
+
+          tag = os.environ["TAG"]
+          zip_name = os.environ["ZIP_NAME"]
+          sha_name = os.environ["SHA_NAME"]
+
+          zip_path = Path("dist") / zip_name
+          sha_path = Path("dist") / sha_name
+          index_path = Path("config/sync-index.json")
+
+          with zipfile.ZipFile(zip_path, "r") as zf:
+              bad = zf.testzip()
+              assert bad is None, f"ZIP integrity check failed on {bad}"
+              names = zf.namelist()
+              top = {n.split("/", 1)[0] for n in names}
+              required_top = {
+                  "module.prop",
+                  "customize.sh",
+                  "post-mount.sh",
+                  "action.sh",
+                  "my_product",
+                  "system",
+              }
+              missing = sorted(required_top - top)
+              assert not missing, f"ZIP missing top-level entries: {missing}"
+              for exec_name in (
+                  "post-mount.sh",
+                  "action.sh",
+                  "META-INF/com/google/android/update-binary",
+              ):
+                  info = zf.getinfo(exec_name)
+                  mode = (info.external_attr >> 16) & 0o777
+                  assert mode == 0o755, f"Expected 0755 for {exec_name}, got {oct(mode)}"
+              zip_entries = len(names)
+
+          mb = 1024 * 1024
+          zip_mb = zip_path.stat().st_size / mb
+          sha_hex = sha_path.read_text(encoding="utf-8").strip().split()[0]
+
+          idx = json.loads(index_path.read_text(encoding="utf-8"))
+          out = idx["output"]
+          pol = idx["policy"]
+          down = idx["downgraded_native_packages"]
+          partial = idx.get("partial_keep_packages", {})
+          overlays = idx.get("overlay_apks", [])
+
+          partial_lines = []
+          for pkg, info in sorted(partial.items()):
+              kept = ", ".join(f"`{f}`" for f in info.get("kept_files", []))
+              partial_lines.append(f"    - `{pkg}`：保留 {kept}（{info.get('reason', '')}）")
+          partial_block = "\n".join(partial_lines) if partial_lines else "    - 无"
+
+          overlay_lines = []
+          for ov in overlays:
+              overlay_lines.append(f"  - `{ov['path']}`（SHA-256：`{ov['sha256']}`）")
+          overlay_block = "\n".join(overlay_lines) if overlay_lines else "  - 无"
+
+          notes = f"""## {tag} — KSU + NoMount v2.4.1
+
+          由 GitHub Actions 自动构建、校验并发布的 **KernelSU + NoMount v2.4.1** 无挂载暗色图标模块。
+
+          ### 环境要求
+          - ColorOS 16 / 17
+          - KernelSU（或 APatch）+ **NoMount v2.4.1+** 元模块（纯 VFS 无挂载，不依赖 `mount --bind`，不建议用于传统 Magisk）
+
+          ### 模块统计与降级摘要
+          - **总计**：{out['total_files']} 个文件 / {out['total_bytes'] / mb:.2f} MB
+          - **`my_product/.../hdpi/`**：{out['hdpi_packages']} 包 / {out['hdpi_files']} 文件 / {out['hdpi_bytes'] / mb:.2f} MB
+          - **`data/oplus/uxicons/`**：{out['data_packages']} 包 / {out['data_files']} 文件 / {out['data_bytes'] / mb:.2f} MB
+          - **系统原生降级基线**：{pol['native_dark_count']} 个暗色包 / {pol['native_art_count']} 个 art 包
+            - 完整移除：`hdpi` **{len(down['hdpi'])} 包**、`data` **{len(down['data'])} 包**
+            - 部分保留：
+          {partial_block}
+          - **清理项**：原厂公共/动态包 **{len(idx['dropped_stock_root_files'])}** 个、无暗色空包 **{len(idx['dropped_no_dark_packages'])}** 个、`.trashed-*` 残留 **{len(idx['dropped_trashed_files'])}** 个、误嵌套目录 **{len(idx['dropped_nested_subdirs'])}** 个
+          - **Overlay APK**：
+          {overlay_block}
+
+          ### NoMount v2.4.1 注入方式
+          - `my_product/` 与 `system/product/`：属于 `NM_DEFAULT_TARGETS`，启动时由 NoMount `metamount.sh` 自动按文件级合并注入，其余系统文件与动态图标透传原版。
+          - `data/oplus/uxicons/`：由 `post-mount.sh` 调用 `nm module load "$MODDIR" --targets="data"` 注入（兼顾标准启动与 KSU Late-load 模式）。
+          - `customize.sh`：动态读取目标目录并重标 `system/`、`my_product/`、`data/` 的 SELinux 上下文，兼容 NoMount v2.4.1 的 `nm_init_inode_secctx()`。
+          - `action.sh`：在 KSU Manager 点击模块「操作」按钮即可查看驱动版本、幂等补载 `data` 规则及分分区统计规则数。
+
+          ### 产物校验
+          - 刷机包：`{zip_name}`（{zip_entries} 条目 / {zip_mb:.2f} MB）
+          - SHA-256：`{sha_hex}`（已同步上传 `{sha_name}`）
+          """
+          Path("dist/release-notes.md").write_text(
+              "\n".join(line[10:] if line.startswith("          ") else line for line in notes.splitlines()) + "\n",
+              encoding="utf-8",
+          )
+          print(f"VERIFIED_ZIP={zip_name} ({zip_entries} entries, {zip_mb:.2f} MB)")
+          print(f"SHA256={sha_hex}")
+          EOF
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          INPUT_DRAFT: ${{ inputs.draft }}
+          INPUT_PRERELEASE: ${{ inputs.prerelease }}
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists; updating assets and notes..."
+            gh release upload "$TAG" "dist/${ZIP_NAME}" "dist/${SHA_NAME}" --clobber
+            EDIT_ARGS=(--title "$TITLE" --notes-file dist/release-notes.md)
+            if [ "${INPUT_DRAFT:-false}" != "true" ]; then
+              EDIT_ARGS+=(--draft=false)
+            fi
+            gh release edit "$TAG" "${EDIT_ARGS[@]}"
+          else
+            CREATE_ARGS=(--target "$GITHUB_SHA" --title "$TITLE" --notes-file dist/release-notes.md)
+            if [ "${INPUT_DRAFT:-false}" = "true" ]; then
+              CREATE_ARGS+=(--draft)
+            fi
+            if [ "${INPUT_PRERELEASE:-false}" = "true" ]; then
+              CREATE_ARGS+=(--prerelease)
+            fi
+            gh release create "$TAG" "dist/${ZIP_NAME}" "dist/${SHA_NAME}" "${CREATE_ARGS[@]}"
+          fi
