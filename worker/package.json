@@ -1,0 +1,10 @@
+{
+  "name": "coloros-dark-icons-icon-request-worker",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Anonymous icon-request Cloudflare Worker for coloros-dark-icons",
+  "scripts": {
+    "test": "node --test"
+  }
+}
