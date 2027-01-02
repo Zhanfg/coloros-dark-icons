@@ -1,0 +1,28 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="cp_top" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="66" y2="66">
+      <stop offset="0" stop-color="#34C8F2"/>
+      <stop offset="0.55" stop-color="#2AD48E"/>
+      <stop offset="1" stop-color="#2076F2"/>
+    </linearGradient>
+    <linearGradient id="cp_top_hi" gradientUnits="userSpaceOnUse" x1="26" y1="22" x2="64" y2="48">
+      <stop offset="0" stop-color="#5CE3FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#19A2B8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cp_bot" gradientUnits="userSpaceOnUse" x1="42" y1="36" x2="86" y2="86">
+      <stop offset="0" stop-color="#FF9A44"/>
+      <stop offset="0.5" stop-color="#F05278"/>
+      <stop offset="1" stop-color="#9A5CFF"/>
+    </linearGradient>
+    <linearGradient id="cp_bot_hi" gradientUnits="userSpaceOnUse" x1="46" y1="62" x2="88" y2="84">
+      <stop offset="0" stop-color="#B86CFF" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#6E48F0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(-8.090,-8.090) scale(2.37203)">
+    <path d="M65.39,36.42L64.75,39H58.56C53.97,39 49.97,42.12 48.86,46.57L43.25,69H32.06C25.55,69 20.78,62.89 22.36,56.57L27.98,34.1C29.46,28.16 34.79,24 40.91,24H55.69C62.2,24 66.97,30.11 65.39,36.42Z" fill="url(#cp_top)"/>
+    <path d="M65.39,36.42L64.75,39H58.56C53.97,39 49.97,42.12 48.86,46.57L43.25,69H32.06C25.55,69 20.78,62.89 22.36,56.57L27.98,34.1C29.46,28.16 34.79,24 40.91,24H55.69C62.2,24 66.97,30.11 65.39,36.42Z" fill="url(#cp_top_hi)"/>
+    <path d="M42.61,71.57L43.25,69H49.44C54.03,69 58.03,65.88 59.14,61.42L64.75,39H75.94C82.45,39 87.22,45.11 85.64,51.42L80.02,73.9C78.54,79.84 73.21,84 67.09,84H52.31C45.8,84 41.03,77.89 42.61,71.57Z" fill="url(#cp_bot)"/>
+    <path d="M42.61,71.57L43.25,69H49.44C54.03,69 58.03,65.88 59.14,61.42L64.75,39H75.94C82.45,39 87.22,45.11 85.64,51.42L80.02,73.9C78.54,79.84 73.21,84 67.09,84H52.31C45.8,84 41.03,77.89 42.61,71.57Z" fill="url(#cp_bot_hi)"/>
+  </g>
+</svg>

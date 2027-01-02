@@ -1,0 +1,25 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bn_ribbon" gradientUnits="userSpaceOnUse" x1="42" y1="120" x2="198" y2="160">
+      <stop offset="0" stop-color="#48D4F5"/>
+      <stop offset="0.48" stop-color="#2FA8F2"/>
+      <stop offset="0.80" stop-color="#3E8DF5"/>
+      <stop offset="1" stop-color="#6A7BF5"/>
+    </linearGradient>
+    <linearGradient id="bn_top" gradientUnits="userSpaceOnUse" x1="88" y1="58" x2="152" y2="108">
+      <stop offset="0" stop-color="#52D8F5"/>
+      <stop offset="0.62" stop-color="#34AAF5"/>
+      <stop offset="1" stop-color="#6A7BF5"/>
+    </linearGradient>
+    <linearGradient id="bn_pink" gradientUnits="userSpaceOnUse" x1="88" y1="100" x2="152" y2="132">
+      <stop offset="0" stop-color="#FF4C88"/>
+      <stop offset="0.5" stop-color="#F73373"/>
+      <stop offset="1" stop-color="#ED2B6B"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120.00" cy="99.20" r="30.83" fill="none" stroke="url(#bn_top)" stroke-width="19.31"/>
+  <path d="M143.22,165.87 A28.04,28.04 0 1,0 141.06,123.55 L98.94,164.00 A28.04,28.04 0 0,1 51.47,143.77 A28.04,28.04 0 1,1 98.94,164.00" fill="none" stroke="#091526" stroke-opacity="0.22" stroke-width="22.31" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M143.22,165.87 A28.04,28.04 0 1,0 141.06,123.55 L98.94,164.00 A28.04,28.04 0 0,1 51.47,143.77 A28.04,28.04 0 1,1 98.94,164.00" fill="none" stroke="url(#bn_ribbon)" stroke-width="19.31" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M89.19,102.48 A30.83,30.83 0 0,0 150.81,102.48" fill="none" stroke="#0B1628" stroke-opacity="0.28" stroke-width="20.51" stroke-linecap="round"/>
+  <path d="M89.19,100.28 A30.83,30.83 0 0,0 150.81,100.28" fill="none" stroke="url(#bn_pink)" stroke-width="19.31" stroke-linecap="round"/>
+</svg>

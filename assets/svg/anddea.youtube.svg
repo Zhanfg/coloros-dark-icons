@@ -1,0 +1,11 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="anddea_lime" gradientUnits="userSpaceOnUse" x1="120" y1="48" x2="120" y2="192">
+      <stop offset="0" stop-color="#7EE82A"/>
+      <stop offset="1" stop-color="#D4E01A"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(-115.632,-116.842) scale(0.94737)">
+    <path d="M 189 210.354 C 189 182.476 216.73 165.147 239.046 179.011 L 302.326 218.693 C 324.558 232.553 324.558 267.442 302.326 281.306 L 239.046 320.988 C 216.73 334.855 189 317.524 189 289.648 L 189 210.354 Z" fill="url(#anddea_lime)"/>
+  </g>
+</svg>

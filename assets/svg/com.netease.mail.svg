@@ -1,0 +1,27 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="nm_red" gradientUnits="userSpaceOnUse" x1="685.0" y1="1130.0" x2="685.0" y2="0">
+      <stop offset="0" stop-color="#F54949"/>
+      <stop offset="1" stop-color="#D62424"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(40.495,54.408) scale(1.16066)">
+    <g transform="translate(0.000000,113.000000) scale(0.100000,-0.100000)"
+ >
+<path fill="url(#nm_red)" fill-rule="evenodd" d="M443 1075 c-12 -8 -26 -30 -32 -48 -5 -17 -33 -198 -61 -402 -27
+-203 -52 -380 -55 -392 -5 -22 -3 -23 59 -23 79 0 93 5 111 40 11 22 125 775
+125 827 0 19 -119 17 -147 -2z"/>
+<path fill="url(#nm_red)" fill-rule="evenodd" d="M141 835 c-11 -14 -22 -38 -25 -53 -10 -47 -76 -529 -76 -551 0 -19
+6 -21 61 -21 66 0 93 10 109 40 8 15 90 556 90 598 0 8 -20 12 -69 12 -63 0
+-72 -3 -90 -25z"/>
+<path fill="url(#nm_red)" fill-rule="evenodd" d="M669 850 c-28 -16 -37 -57 -74 -320 -19 -140 -37 -270 -40 -287 l-6
+-33 68 0 c73 1 96 11 112 52 5 14 26 142 45 284 20 143 39 271 42 287 l6 27
+-69 0 c-37 0 -75 -5 -84 -10z"/>
+<path fill="url(#nm_red)" fill-rule="evenodd" d="M911 834 c-12 -15 -21 -32 -21 -38 -1 -6 -25 -179 -54 -384 l-52
+-372 87 0 c87 0 87 0 93 27 3 16 28 190 56 388 27 198 52 370 54 383 3 21 0
+22 -70 22 -66 0 -74 -2 -93 -26z"/>
+<path fill="url(#nm_red)" fill-rule="evenodd" d="M1178 843 c-8 -10 -18 -23 -22 -30 -6 -11 -86 -556 -86 -589 0 -11
+15 -14 63 -14 75 0 103 16 116 68 10 37 81 534 81 565 0 25 -130 25 -152 0z"/>
+</g>
+  </g>
+</svg>

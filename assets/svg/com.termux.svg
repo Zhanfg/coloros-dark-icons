@@ -1,0 +1,12 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="termux_grad" gradientUnits="userSpaceOnUse" x1="120" y1="54" x2="120" y2="186">
+      <stop offset="0" stop-color="#EEF2F7"/>
+      <stop offset="1" stop-color="#D9E0E9"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(-45.40,-47.30) scale(3.10)">
+    <path d="M34,38 h6 l12,16 l-12,16 h-6 l12,-16 Z" fill="url(#termux_grad)"/>
+    <path d="M56,66 h18 v4 h-18 Z" fill="url(#termux_grad)"/>
+  </g>
+</svg>

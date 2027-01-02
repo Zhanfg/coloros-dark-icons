@@ -1,0 +1,34 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="rd_bg" gradientUnits="userSpaceOnUse" x1="120" y1="44" x2="120" y2="196">
+      <stop offset="0" stop-color="#FF5F2B"/>
+      <stop offset="1" stop-color="#DC3300"/>
+    </linearGradient>
+    <radialGradient id="rd_sheen" gradientUnits="userSpaceOnUse" cx="102" cy="82" r="88">
+      <stop offset="0" stop-color="#FF8C52" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#DC3300" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rd_face" gradientUnits="userSpaceOnUse" x1="120" y1="70" x2="120" y2="165">
+      <stop offset="0" stop-color="#F7F9FC"/>
+      <stop offset="1" stop-color="#E1E7F0"/>
+    </linearGradient>
+  </defs>
+  <!-- Official 2024 Reddit speech-bubble circle (152x152 centered at 120,120) -->
+  <path d="M120,44 A76,76 0 1,1 46.8,140.4 L44,186.5 C43.8,191.2 47.9,194.9 52.5,193.8 L93.2,184.5 A76,76 0 0,0 120,196 Z" fill="url(#rd_bg)"/>
+  <circle cx="120" cy="120" r="76" fill="url(#rd_bg)"/>
+  <path d="M48,146 L44,191 C44,194.5 47.2,196.8 50.5,195.8 L94,183.5 Z" fill="url(#rd_bg)"/>
+  <circle cx="120" cy="120" r="76" fill="url(#rd_sheen)"/>
+  <!-- Snoo antenna -->
+  <path d="M120,100 L127.5,73.5 L146.5,78" fill="none" stroke="url(#rd_face)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="151.5" cy="79" r="9.5" fill="url(#rd_face)"/>
+  <!-- Snoo ears -->
+  <circle cx="77" cy="116" r="13.5" fill="url(#rd_face)"/>
+  <circle cx="163" cy="116" r="13.5" fill="url(#rd_face)"/>
+  <!-- Snoo head -->
+  <ellipse cx="120" cy="129.5" rx="46.5" ry="34.5" fill="url(#rd_face)"/>
+  <!-- Expressive orange-red eyes -->
+  <ellipse cx="101.5" cy="124.5" rx="8.2" ry="9.8" fill="#FF4500"/>
+  <ellipse cx="138.5" cy="124.5" rx="8.2" ry="9.8" fill="#FF4500"/>
+  <!-- Cheerful smile -->
+  <path d="M101.5,143.5 Q120,157.5 138.5,143.5" fill="none" stroke="#1E232B" stroke-width="5.2" stroke-linecap="round"/>
+</svg>

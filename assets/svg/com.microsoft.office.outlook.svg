@@ -1,0 +1,22 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="mo_env_l" gradientUnits="userSpaceOnUse" x1="78" y1="108" x2="195" y2="188"><stop offset="0" stop-color="#2D96FA"/><stop offset="1" stop-color="#1462D8"/></linearGradient>
+    <linearGradient id="mo_env_r" gradientUnits="userSpaceOnUse" x1="195" y1="108" x2="78" y2="188"><stop offset="0" stop-color="#1D79EB"/><stop offset="1" stop-color="#104FB8"/></linearGradient>
+    <linearGradient id="mo_tile" gradientUnits="userSpaceOnUse" x1="82" y1="84" x2="82" y2="160"><stop offset="0" stop-color="#1C61C9"/><stop offset="1" stop-color="#0F449E"/></linearGradient>
+    <clipPath id="mo_clip"><rect x="78" y="106" width="117" height="82" rx="9"/></clipPath>
+  </defs>
+  <!-- Calendar sheet rising out of envelope -->
+  <rect x="86" y="52" width="100" height="72" rx="8" fill="#1860C8"/>
+  <rect x="86" y="52" width="100" height="19" rx="6" fill="#0F469F"/>
+  <rect x="96" y="79" width="22" height="18" rx="3" fill="#46B0FF"/>
+  <rect x="125" y="79" width="22" height="18" rx="3" fill="#5BC2FF"/>
+  <rect x="154" y="79" width="22" height="18" rx="3" fill="#3094F2"/>
+  <!-- Front envelope -->
+  <g clip-path="url(#mo_clip)">
+    <rect x="78" y="106" width="117" height="82" fill="url(#mo_env_r)"/>
+    <path d="M78,106 L136.5,148 L195,106 V188 H78 Z" fill="url(#mo_env_l)"/>
+    <path d="M78,188 L136.5,143 L195,188 Z" fill="#1E7DF0" fill-opacity="0.55"/>
+  </g>
+  <rect x="45" y="84" width="76" height="76" rx="10" fill="url(#mo_tile)"/>
+  <circle cx="83" cy="122" r="19" fill="none" stroke="#EEF2F7" stroke-width="8.5"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="gc_back" gradientUnits="userSpaceOnUse" x1="100" y1="46" x2="100" y2="148"><stop offset="0" stop-color="#35C66B"/><stop offset="1" stop-color="#199B4C"/></linearGradient>
+    <linearGradient id="gc_front" gradientUnits="userSpaceOnUse" x1="138" y1="86" x2="138" y2="194"><stop offset="0" stop-color="#45DB7D"/><stop offset="1" stop-color="#22B45C"/></linearGradient>
+    <clipPath id="gc_back_clip"><rect x="44" y="46" width="110" height="84" rx="16"/></clipPath>
+  </defs>
+  <path d="M60,46 H138 A16,16 0 0,1 154,62 V114 A16,16 0 0,1 138,130 H70 L44,154 V62 A16,16 0 0,1 60,46 Z" fill="url(#gc_back)"/>
+  <path d="M102,86 H180 A16,16 0 0,1 196,102 V194 L170,170 H102 A16,16 0 0,1 86,154 V102 A16,16 0 0,1 102,86 Z" fill="url(#gc_front)"/>
+  <g clip-path="url(#gc_back_clip)">
+    <rect x="86" y="86" width="68" height="44" rx="14" fill="#137539"/>
+  </g>
+</svg>

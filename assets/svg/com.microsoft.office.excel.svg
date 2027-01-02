@@ -1,0 +1,18 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="mx_tile" gradientUnits="userSpaceOnUse" x1="82" y1="82" x2="82" y2="158"><stop offset="0" stop-color="#1B8249"/><stop offset="1" stop-color="#105F33"/></linearGradient>
+    <clipPath id="mx_clip"><rect x="78" y="50" width="117" height="140" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#mx_clip)">
+    <rect x="78" y="50" width="58.5" height="35" fill="#2FB86E"/>
+    <rect x="136.5" y="50" width="58.5" height="35" fill="#49D887"/>
+    <rect x="78" y="85" width="58.5" height="35" fill="#1E9654"/>
+    <rect x="136.5" y="85" width="58.5" height="35" fill="#32BD70"/>
+    <rect x="78" y="120" width="58.5" height="35" fill="#167B43"/>
+    <rect x="136.5" y="120" width="58.5" height="35" fill="#229C59"/>
+    <rect x="78" y="155" width="58.5" height="35" fill="#116134"/>
+    <rect x="136.5" y="155" width="58.5" height="35" fill="#187E46"/>
+  </g>
+  <rect x="45" y="82" width="76" height="76" rx="10" fill="url(#mx_tile)"/>
+  <path d="M64,98 H74.2 L83,113.5 L91.8,98 H102 L88.4,119.5 L103,142 H92.6 L83,125.8 L73.4,142 H63 L77.6,119.5 Z" fill="#EEF2F7"/>
+</svg>

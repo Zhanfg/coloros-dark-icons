@@ -1,0 +1,20 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="pp_back_g" gradientUnits="userSpaceOnUse" x1="60" y1="0" x2="60" y2="150">
+      <stop offset="0" stop-color="#2876EB"/>
+      <stop offset="1" stop-color="#104AB8"/>
+    </linearGradient>
+    <linearGradient id="pp_front_g" gradientUnits="userSpaceOnUse" x1="100" y1="34" x2="100" y2="174">
+      <stop offset="0" stop-color="#47C8FF"/>
+      <stop offset="1" stop-color="#1694EB"/>
+    </linearGradient>
+    <clipPath id="pp_clip_back"><path d="M52,0 H102 C128,0 144,14 140,42 C135,76 108,92 76,92 H57 L47,148 H15 L36,16 C38,6 44,0 52,0 Z"/></clipPath>
+  </defs>
+  <g transform="translate(42.434,44.000) scale(0.87273)">
+    <path d="M52,0 H102 C128,0 144,14 140,42 C135,76 108,92 76,92 H57 L47,148 H15 L36,16 C38,6 44,0 52,0 Z" fill="url(#pp_back_g)"/>
+    <path d="M80,34 H126 C150,34 166,48 162,74 C157,104 132,120 102,120 H84 L74,174 H44 L64,48 C66,39 72,34 80,34 Z" fill="url(#pp_front_g)"/>
+    <g clip-path="url(#pp_clip_back)">
+      <path d="M80,34 H126 C150,34 166,48 162,74 C157,104 132,120 102,120 H84 L74,174 H44 L64,48 C66,39 72,34 80,34 Z" fill="#0B3B9E"/>
+    </g>
+  </g>
+</svg>

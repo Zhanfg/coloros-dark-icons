@@ -1,0 +1,20 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="bn_gold" gradientUnits="userSpaceOnUse" x1="120" y1="44" x2="120" y2="196">
+      <stop offset="0" stop-color="#F7CC38"/>
+      <stop offset="1" stop-color="#DC9C0C"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#bn_gold)">
+    <!-- Top chevron -->
+    <polygon points="120,44 166.5,90.5 149.4,107.6 120,78.2 90.6,107.6 73.5,90.5"/>
+    <!-- Bottom chevron -->
+    <polygon points="120,196 166.5,149.5 149.4,132.4 120,161.8 90.6,132.4 73.5,149.5"/>
+    <!-- Left diamond -->
+    <polygon points="61.1,102.9 78.2,120 61.1,137.1 44,120"/>
+    <!-- Right diamond -->
+    <polygon points="178.9,102.9 196,120 178.9,137.1 161.8,120"/>
+    <!-- Center diamond -->
+    <polygon points="120,102.6 137.4,120 120,137.4 102.6,120"/>
+  </g>
+</svg>

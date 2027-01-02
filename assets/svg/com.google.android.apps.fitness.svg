@@ -1,0 +1,15 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="gf_red" gradientUnits="userSpaceOnUse" x1="56" y1="60" x2="120" y2="112"><stop offset="0" stop-color="#F7574D"/><stop offset="1" stop-color="#D9322A"/></linearGradient>
+    <linearGradient id="gf_yel" gradientUnits="userSpaceOnUse" x1="58" y1="108" x2="120" y2="174"><stop offset="0" stop-color="#FAD03E"/><stop offset="1" stop-color="#E5A910"/></linearGradient>
+    <linearGradient id="gf_grn" gradientUnits="userSpaceOnUse" x1="108" y1="182" x2="182" y2="108"><stop offset="0" stop-color="#2FB55C"/><stop offset="1" stop-color="#48D478"/></linearGradient>
+    <linearGradient id="gf_blu" gradientUnits="userSpaceOnUse" x1="120" y1="68" x2="182" y2="112"><stop offset="0" stop-color="#58A8FF"/><stop offset="1" stop-color="#2B7BF0"/></linearGradient>
+  </defs>
+  <g transform="translate(120,120) scale(0.90) translate(-120,-116)" fill="none" stroke-width="23">
+    <path d="M58,108 L120,170" stroke="url(#gf_yel)" stroke-linecap="butt"/>
+    <path d="M120,170 L182,108" stroke="url(#gf_grn)" stroke-linecap="butt"/>
+    <circle cx="120" cy="170" r="11.5" fill="url(#gf_grn)"/>
+    <path d="M182,108 A26.87,26.87 0 0,0 144,70 L111.87,102.13" stroke="url(#gf_blu)" stroke-linecap="butt"/>
+    <path d="M58,108 A26.87,26.87 0 0,1 96,70 L120,94" stroke="url(#gf_red)" stroke-linecap="butt"/>
+  </g>
+</svg>

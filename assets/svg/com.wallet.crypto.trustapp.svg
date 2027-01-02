@@ -1,0 +1,21 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="tw_grad" gradientUnits="userSpaceOnUse" x1="115" y1="395" x2="365" y2="95">
+      <stop offset="0" stop-color="#1A58E8"/>
+      <stop offset="0.45" stop-color="#2882FA"/>
+      <stop offset="0.78" stop-color="#17C4B4"/>
+      <stop offset="1" stop-color="#2BE08E"/>
+    </linearGradient>
+    <linearGradient id="tw_ridge" gradientUnits="userSpaceOnUse" x1="239" y1="90" x2="368" y2="395">
+      <stop offset="0" stop-color="#76FFBC" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#1249C4" stop-opacity="0.22"/>
+    </linearGradient>
+    <clipPath id="tw_clip"><path d="M367.961 281.947C367.961 314.06 361.483 326.26 345.581 342.849C342.336 346.234 338.566 349.073 334.505 351.418L239.079 406.543L143.652 351.418C139.592 349.073 135.822 346.234 132.577 342.849C116.674 326.26 110.197 314.061 110.197 281.947V115.71H367.961V281.947ZM367.962 115.709H110.199L239.08 90.5444L367.962 115.709Z"/></clipPath>
+  </defs>
+  <g transform="translate(4.998,0.457) scale(0.48084)">
+    <path d="M367.961 281.947C367.961 314.06 361.483 326.26 345.581 342.849C342.336 346.234 338.566 349.073 334.505 351.418L239.079 406.543L143.652 351.418C139.592 349.073 135.822 346.234 132.577 342.849C116.674 326.26 110.197 314.061 110.197 281.947V115.71H367.961V281.947ZM367.962 115.709H110.199L239.08 90.5444L367.962 115.709Z" fill="url(#tw_grad)"/>
+    <g clip-path="url(#tw_clip)">
+      <path d="M239,85 H380 V420 H239 Z" fill="url(#tw_ridge)"/>
+    </g>
+  </g>
+</svg>
