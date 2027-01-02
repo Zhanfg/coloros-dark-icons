@@ -137,6 +137,8 @@ def load_installed_packages(path: Path) -> set[str]:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Build KSU + NoMount v2.4.1 dark-icon module.")
     parser.add_argument("--policy", default="config/downgrade-policy.json", help="Path to downgrade-policy.json")
+    parser.add_argument("--version", dest="version_override", default=None, help="Optional override for module.prop version")
+    parser.add_argument("--version-code", dest="version_code_override", default=None, help="Optional override for module.prop versionCode")
     parser.add_argument("--zip", dest="zip_out", default=None, help="Optional output flashable ZIP path")
     parser.add_argument("--only-installed", dest="only_installed", default=None, help="Optional app-icons zip or manifest.tsv to keep only installed packages")
     parser.add_argument("--dry-run", action="store_true", help="Compute stats without writing outputs")
@@ -169,6 +171,10 @@ def main() -> int:
     src_files_total, src_bytes_total = dir_stats(src_mod)
     src_props = parse_module_prop(src_mod / "module.prop")
     out_props = parse_module_prop(tpl_dir / "module.prop")
+    if args.version_override:
+        out_props["version"] = args.version_override
+    if args.version_code_override:
+        out_props["versionCode"] = str(args.version_code_override)
 
     if not src_mod.is_dir():
         print(f"ERROR: source module directory not found: {src_mod}", file=sys.stderr)
@@ -196,7 +202,21 @@ def main() -> int:
             fp = root_path / fname
             rel = fp.relative_to(tpl_dir).as_posix()
             mode = 0o755 if rel in EXEC_RELPATHS else 0o644
-            out_bytes_total += copy_file(fp, out_mod / rel, args.dry_run, mode=mode)
+            if rel == "module.prop" and (args.version_override or args.version_code_override):
+                prop_text = fp.read_text(encoding="utf-8")
+                if args.version_override:
+                    prop_text = re.sub(r"^version=.*$", f"version={args.version_override}", prop_text, flags=re.M)
+                if args.version_code_override:
+                    prop_text = re.sub(r"^versionCode=.*$", f"versionCode={args.version_code_override}", prop_text, flags=re.M)
+                data = prop_text.encode("utf-8")
+                if not args.dry_run:
+                    dst = out_mod / rel
+                    dst.parent.mkdir(parents=True, exist_ok=True)
+                    dst.write_bytes(data)
+                    os.chmod(dst, mode)
+                out_bytes_total += len(data)
+            else:
+                out_bytes_total += copy_file(fp, out_mod / rel, args.dry_run, mode=mode)
             out_files_total += 1
             tpl_files_copied += 1
 

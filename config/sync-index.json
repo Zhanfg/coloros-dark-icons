@@ -9,10 +9,10 @@
   "output": {
     "path": "module/DarIconComplete-NoMount",
     "id": "DarIconComplete",
-    "version": "16.0.9.418-nm2",
-    "versionCode": "160904182",
+    "version": "V17-003",
+    "versionCode": "170000003",
     "total_files": 1994,
-    "total_bytes": 48779042,
+    "total_bytes": 48779018,
     "template_files": 6,
     "hdpi_packages": 515,
     "hdpi_files": 1869,

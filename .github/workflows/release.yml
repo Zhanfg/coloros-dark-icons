@@ -3,11 +3,12 @@ name: Build & Release NoMount Module
 on:
   push:
     tags:
+      - "V*"
       - "v*"
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag (留空则读取 templates/ksu-nomount/module.prop 的 version 并加 v 前缀)"
+        description: "Release tag (留空则自动生成 V17-XXX，XXX 为三位构建编号)"
         required: false
         type: string
         default: ""
@@ -46,21 +47,18 @@ jobs:
         env:
           EVENT_NAME: ${{ github.event_name }}
           REF_NAME: ${{ github.ref_name }}
+          RUN_NUMBER: ${{ github.run_number }}
           INPUT_TAG: ${{ inputs.tag }}
           INPUT_TITLE: ${{ inputs.title }}
         run: |
           set -euo pipefail
+          BUILD_NUM=$(printf '%03d' "$((10#${RUN_NUMBER}))")
           if [ "$EVENT_NAME" = "push" ]; then
             TAG="$REF_NAME"
           elif [ -n "$INPUT_TAG" ]; then
             TAG="$INPUT_TAG"
           else
-            MOD_VER=$(sed -n 's/^version=//p' templates/ksu-nomount/module.prop | head -n 1 | tr -d '\r')
-            if [ -z "$MOD_VER" ]; then
-              echo "::error::Failed to read version from templates/ksu-nomount/module.prop"
-              exit 1
-            fi
-            TAG="v${MOD_VER}"
+            TAG="V17-${BUILD_NUM}"
           fi
 
           if ! printf '%s' "$TAG" | grep -Eq '^[A-Za-z0-9._-]+$'; then
@@ -68,29 +66,43 @@ jobs:
             exit 1
           fi
 
-          ZIP_NAME="DarIconComplete-${TAG}-NoMount.zip"
+          MOD_VERSION="$TAG"
+          if [[ "$TAG" =~ ^[Vv]17-([0-9]+)$ ]]; then
+            VERSION_CODE=$((170000000 + 10#${BASH_REMATCH[1]}))
+          else
+            VERSION_CODE=$((170000000 + 10#${RUN_NUMBER}))
+          fi
+
+          ZIP_NAME="DarIconComplete-${TAG}.zip"
           SHA_NAME="${ZIP_NAME}.sha256"
           if [ -n "$INPUT_TITLE" ]; then
             TITLE="$INPUT_TITLE"
           else
-            TITLE="${TAG} (KSU + NoMount v2.4.1)"
+            TITLE="${TAG}"
           fi
 
           {
             echo "TAG=$TAG"
+            echo "MOD_VERSION=$MOD_VERSION"
+            echo "VERSION_CODE=$VERSION_CODE"
             echo "ZIP_NAME=$ZIP_NAME"
             echo "SHA_NAME=$SHA_NAME"
             echo "TITLE=$TITLE"
           } >> "$GITHUB_ENV"
 
           echo "Resolved TAG=$TAG"
+          echo "Resolved MOD_VERSION=$MOD_VERSION"
+          echo "Resolved VERSION_CODE=$VERSION_CODE"
           echo "Resolved ZIP_NAME=$ZIP_NAME"
           echo "Resolved TITLE=$TITLE"
 
       - name: Build module and flashable ZIP
         run: |
           set -euo pipefail
-          python3 scripts/build_nomount_module.py --zip "dist/${ZIP_NAME}"
+          python3 scripts/build_nomount_module.py \
+            --version "${MOD_VERSION}" \
+            --version-code "${VERSION_CODE}" \
+            --zip "dist/${ZIP_NAME}"
 
       - name: Verify scripts, ZIP integrity, and generate checksum + release notes
         run: |
@@ -139,6 +151,10 @@ jobs:
                   info = zf.getinfo(exec_name)
                   mode = (info.external_attr >> 16) & 0o777
                   assert mode == 0o755, f"Expected 0755 for {exec_name}, got {oct(mode)}"
+              prop_txt = zf.read("module.prop").decode("utf-8")
+              assert f"version={os.environ['MOD_VERSION']}" in prop_txt, f"version mismatch in module.prop:\n{prop_txt}"
+              assert f"versionCode={os.environ['VERSION_CODE']}" in prop_txt, f"versionCode mismatch in module.prop:\n{prop_txt}"
+              assert "author=Axymorrsen" in prop_txt, f"author mismatch in module.prop:\n{prop_txt}"
               zip_entries = len(names)
 
           mb = 1024 * 1024
@@ -163,7 +179,9 @@ jobs:
               overlay_lines.append(f"  - `{ov['path']}`（SHA-256：`{ov['sha256']}`）")
           overlay_block = "\n".join(overlay_lines) if overlay_lines else "  - 无"
 
-          notes = f"""## {tag} — KSU + NoMount v2.4.1
+          notes = f"""## {tag}
+
+          作者：Axymorrsen
 
           由 GitHub Actions 自动构建、校验并发布的 **KernelSU + NoMount v2.4.1** 无挂载暗色图标模块。
 
