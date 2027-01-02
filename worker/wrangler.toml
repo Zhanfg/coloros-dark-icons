@@ -1,0 +1,27 @@
+# Cloudflare Worker configuration for the anonymous icon-request form.
+# No secrets belong in this file. Set GITHUB_TOKEN and TURNSTILE_SECRET with:
+#   npx wrangler secret put GITHUB_TOKEN
+#   npx wrangler secret put TURNSTILE_SECRET
+# See README.md for full deploy steps.
+
+name = "coloros-dark-icons-icon-request"
+main = "src/index.js"
+compatibility_date = "2027-01-01"
+workers_dev = true
+
+[vars]
+# Public repository that receives the bot-created issues.
+GITHUB_REPO = "Zhanfg/coloros-dark-icons"
+# Comma-separated labels to try on new issues (fallback: create without labels if missing).
+GITHUB_LABELS = "icon-request"
+# Public Turnstile site key (safe to expose; replace with your widget's site key).
+TURNSTILE_SITE_KEY = "REPLACE_WITH_TURNSTILE_SITE_KEY"
+# Local testing only — NEVER set this in production:
+# ALLOW_NO_TURNSTILE = "1"
+
+# Create with: npx wrangler kv namespace create RATE_KV
+# Then paste the returned id below (and optionally preview_id for local dev).
+[[kv_namespaces]]
+binding = "RATE_KV"
+id = "REPLACE_WITH_RATE_KV_NAMESPACE_ID"
+# preview_id = "REPLACE_WITH_RATE_KV_PREVIEW_ID"
