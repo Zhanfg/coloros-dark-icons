@@ -1,6 +1,6 @@
 id=DarIconComplete
 name=C16、17暗色图标补全模块 (KSU+NoMount)
-version=16.0.9.418-nm1
-versionCode=160904181
+version=16.0.9.418-nm2
+versionCode=160904182
 author=林北 (KSU+NoMount 适配)
-description=适配 ColorOS 16/17：已降级系统原生暗色与 art 图标，基于 KernelSU + NoMount v2.4.1 纯 VFS 无挂载注入
+description=适配 ColorOS 16/17：已降级系统原生暗色与 art 图标，含 70 包矢量精修/修复与 101 包本机暗色补全，基于 KernelSU + NoMount v2.4.1 纯 VFS 无挂载注入

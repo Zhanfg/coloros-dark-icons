@@ -1,0 +1,29 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="hma_curtain" gradientUnits="userSpaceOnUse" x1="192" y1="0" x2="192" y2="240">
+      <stop offset="0" stop-color="#26C2AE"/>
+      <stop offset="1" stop-color="#149A89"/>
+    </linearGradient>
+    <linearGradient id="hma_card_1" gradientUnits="userSpaceOnUse" x1="100" y1="49" x2="100" y2="83">
+      <stop offset="0" stop-color="#DDE6E5"/>
+      <stop offset="1" stop-color="#CCD7D5"/>
+    </linearGradient>
+    <linearGradient id="hma_card_2" gradientUnits="userSpaceOnUse" x1="100" y1="103" x2="100" y2="137">
+      <stop offset="0" stop-color="#EDF2F2"/>
+      <stop offset="1" stop-color="#DFE6E6"/>
+    </linearGradient>
+    <linearGradient id="hma_card_3" gradientUnits="userSpaceOnUse" x1="100" y1="157" x2="100" y2="191">
+      <stop offset="0" stop-color="#E4ECEB"/>
+      <stop offset="1" stop-color="#D4DFDE"/>
+    </linearGradient>
+  </defs>
+  <!-- 3 official horizontal app-list cards (left of curtain, clean breathing margin) -->
+  <rect x="44" y="49" width="106" height="34" rx="7" fill="url(#hma_card_1)"/>
+  <rect x="53" y="55" width="22" height="22" rx="4.5" fill="#B2C0BE"/>
+  <rect x="44" y="103" width="106" height="34" rx="7" fill="url(#hma_card_2)"/>
+  <rect x="53" y="109" width="22" height="22" rx="4.5" fill="#C4CFCF"/>
+  <rect x="44" y="157" width="106" height="34" rx="7" fill="url(#hma_card_3)"/>
+  <rect x="53" y="163" width="22" height="22" rx="4.5" fill="#BAC6C5"/>
+  <!-- Official right vertical hiding curtain bleeding cleanly to top/right/bottom edges -->
+  <rect x="140" y="0" width="100" height="240" fill="url(#hma_curtain)"/>
+</svg>

@@ -1,0 +1,906 @@
+{
+  "zip_source": "app-icons-20270102-001131.zip",
+  "count": 75,
+  "items": [
+    {
+      "package": "ag.jup.jupiter.android",
+      "label": "Jupiter",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 1.0,
+        "vdark_frac": 1.0,
+        "ring_dark": 1.0,
+        "med_luma": 22.8,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "ai.holymolly.tripo3daimodel",
+      "label": "Tripo AI",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 1.0,
+        "vdark_frac": 1.0,
+        "ring_dark": 1.0,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "ai.mistral.chat",
+      "label": "Vibe",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.787,
+        "vdark_frac": 0.773,
+        "ring_dark": 0.991,
+        "med_luma": 26.3,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "ai.opencode.mobilecode",
+      "label": "OpenCode",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.719,
+        "vdark_frac": 0.709,
+        "ring_dark": 1.0,
+        "med_luma": 16.6,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "ai.perplexity.app.android",
+      "label": "Perplexity",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 1.0,
+        "vdark_frac": 1.0,
+        "ring_dark": 1.0,
+        "med_luma": 25.8,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "ai.x.grok",
+      "label": "Grok",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.869,
+        "vdark_frac": 0.862,
+        "ring_dark": 0.999,
+        "med_luma": 10.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "ai.x.grok.bot",
+      "label": "Grok Bot",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.33,
+        "vdark_frac": 0.326,
+        "ring_dark": 0.436,
+        "med_luma": 255.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "anddea.youtube.music",
+      "label": "RVX Music",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.845,
+        "vdark_frac": 0.837,
+        "ring_dark": 0.934,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "app.awavenue.c001apk",
+      "label": "c001apk",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 1.0,
+        "vdark_frac": 0.0,
+        "ring_dark": 1.0,
+        "med_luma": 48.1,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "app.fieldwatch",
+      "label": "Fieldwatch",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.778,
+        "vdark_frac": 0.337,
+        "ring_dark": 0.778,
+        "med_luma": 48.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "app.linear",
+      "label": "Linear",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.762,
+        "vdark_frac": 0.752,
+        "ring_dark": 1.0,
+        "med_luma": 31.1,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "app.mintynft.android",
+      "label": "Minty NFT",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.705,
+        "vdark_frac": 0.691,
+        "ring_dark": 0.988,
+        "med_luma": 35.3,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "app.ssmcp.relay",
+      "label": "SSMCP",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 1.0,
+        "vdark_frac": 1.0,
+        "ring_dark": 1.0,
+        "med_luma": 20.8,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "app.xclient.android",
+      "label": "X²",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.892,
+        "vdark_frac": 0.886,
+        "ring_dark": 1.0,
+        "med_luma": 19.3,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "app.yumo.x2.android",
+      "label": "X²",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.905,
+        "vdark_frac": 0.897,
+        "ring_dark": 1.0,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "cc.axymorrsen.workbench",
+      "label": "Workbench Platform",
+      "kind": "vector-xml",
+      "metrics": {
+        "dark_frac": 0.777,
+        "vdark_frac": 0.777,
+        "ring_dark": 1.0,
+        "med_luma": 18.9,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "com.abdownloadmanager",
+      "label": "AB DM",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 1.0,
+        "vdark_frac": 1.0,
+        "ring_dark": 1.0,
+        "med_luma": 37.2,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.adobe.photoshop.retail",
+      "label": "Photoshop",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.835,
+        "vdark_frac": 0.821,
+        "ring_dark": 1.0,
+        "med_luma": 25.4,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.aspiro.tidal",
+      "label": "TIDAL",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.915,
+        "vdark_frac": 0.913,
+        "ring_dark": 1.0,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.bitkeep.wallet",
+      "label": "Bitget Wallet",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.851,
+        "vdark_frac": 0.846,
+        "ring_dark": 1.0,
+        "med_luma": 25.1,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.bjsm.dungeonlabs4",
+      "label": "DG-LAB 4",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.682,
+        "vdark_frac": 0.667,
+        "ring_dark": 0.794,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.boxproxy.box",
+      "label": "BoxProxy",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.693,
+        "vdark_frac": 0.673,
+        "ring_dark": 0.987,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.bybit.app",
+      "label": "Bybit",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.912,
+        "vdark_frac": 0.906,
+        "ring_dark": 0.974,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.bytedance.dreamina",
+      "label": "即梦AI",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.435,
+        "vdark_frac": 0.405,
+        "ring_dark": 0.638,
+        "med_luma": 70.6,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.c17icon.forge",
+      "label": "暗色图标工坊",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.71,
+        "vdark_frac": 0.312,
+        "ring_dark": 1.0,
+        "med_luma": 58.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.co3",
+      "label": "CO3",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.835,
+        "vdark_frac": 0.776,
+        "ring_dark": 0.994,
+        "med_luma": 17.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.commercepro.and",
+      "label": "小云雀",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.795,
+        "vdark_frac": 0.793,
+        "ring_dark": 1.0,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.epicgames.ega",
+      "label": "Epic Games",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 1.0,
+        "vdark_frac": 1.0,
+        "ring_dark": 1.0,
+        "med_luma": 33.9,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.example.oggplayer",
+      "label": "HapticPlayer",
+      "kind": "bitmap.jpg",
+      "metrics": {
+        "dark_frac": 0.889,
+        "vdark_frac": 0.887,
+        "ring_dark": 0.977,
+        "med_luma": 18.0,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "com.example.piliplus",
+      "label": "PiliPlus",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 1.0,
+        "vdark_frac": 0.0,
+        "ring_dark": 1.0,
+        "med_luma": 48.1,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "com.figma.mirror",
+      "label": "Figma",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.772,
+        "vdark_frac": 0.764,
+        "ring_dark": 0.994,
+        "med_luma": 30.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.fizzd.connectedworlds",
+      "label": "A Dance of Fire and Ice",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.809,
+        "vdark_frac": 0.786,
+        "ring_dark": 0.976,
+        "med_luma": 14.9,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.fusionmedia.investing",
+      "label": "Investing.com",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.836,
+        "vdark_frac": 0.825,
+        "ring_dark": 0.93,
+        "med_luma": 0.0,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "com.getmimo",
+      "label": "Mimo",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.79,
+        "vdark_frac": 0.03,
+        "ring_dark": 0.993,
+        "med_luma": 40.8,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.giffgaffmobile.controller",
+      "label": "giffgaff",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.963,
+        "vdark_frac": 0.959,
+        "ring_dark": 0.994,
+        "med_luma": 24.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.gmgn.app",
+      "label": "GMGN",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.591,
+        "vdark_frac": 0.581,
+        "ring_dark": 0.815,
+        "med_luma": 26.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.google.android.apps.cultural",
+      "label": "Arts & Culture",
+      "kind": "bitmap.png",
+      "metrics": {
+        "dark_frac": 0.78,
+        "vdark_frac": 0.775,
+        "ring_dark": 1.0,
+        "med_luma": 33.0,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "com.google.android.apps.labs.reuben",
+      "label": "Flow Music",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 1.0,
+        "vdark_frac": 1.0,
+        "ring_dark": 1.0,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.google.android.apps.labs.whisk",
+      "label": "Flow",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.713,
+        "vdark_frac": 0.698,
+        "ring_dark": 1.0,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.gstarmc.android",
+      "label": "CAD看图王",
+      "kind": "rendered-png",
+      "metrics": {
+        "dark_frac": 0.642,
+        "vdark_frac": 0.011,
+        "ring_dark": 0.728,
+        "med_luma": 51.9,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "com.hark.android",
+      "label": "Hark",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 1.0,
+        "vdark_frac": 1.0,
+        "ring_dark": 1.0,
+        "med_luma": 29.1,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.instagram.barcelona",
+      "label": "Threads",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.812,
+        "vdark_frac": 0.804,
+        "ring_dark": 1.0,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.kwai.kling",
+      "label": "可灵AI",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.863,
+        "vdark_frac": 0.852,
+        "ring_dark": 0.973,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.lemon.dreamina",
+      "label": "Dreamina AI",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.793,
+        "vdark_frac": 0.788,
+        "ring_dark": 0.991,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.luna.music",
+      "label": "汽水音乐",
+      "kind": "bitmap.webp",
+      "metrics": {
+        "dark_frac": 0.781,
+        "vdark_frac": 0.779,
+        "ring_dark": 0.998,
+        "med_luma": 0.0,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "com.mi.earphone",
+      "label": "小米耳机",
+      "kind": "bitmap.png",
+      "metrics": {
+        "dark_frac": 0.863,
+        "vdark_frac": 0.817,
+        "ring_dark": 1.0,
+        "med_luma": 2.0,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "com.microsoft.xboxone.smartglass",
+      "label": "XBOX",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.687,
+        "vdark_frac": 0.678,
+        "ring_dark": 0.922,
+        "med_luma": 8.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.moondroplab.moondrop.moondrop_app",
+      "label": "MOONDROP",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.89,
+        "vdark_frac": 0.879,
+        "ring_dark": 0.956,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.moonshot.kimichat",
+      "label": "Kimi",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.779,
+        "vdark_frac": 0.732,
+        "ring_dark": 0.823,
+        "med_luma": 1.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.opbatt.app.native",
+      "label": "OPBatt Native",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.768,
+        "vdark_frac": 0.757,
+        "ring_dark": 0.917,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.patreon.android",
+      "label": "Patreon",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.749,
+        "vdark_frac": 0.746,
+        "ring_dark": 1.0,
+        "med_luma": 13.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.rayark.pluto",
+      "label": "Deemo",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.572,
+        "vdark_frac": 0.545,
+        "ring_dark": 0.722,
+        "med_luma": 15.9,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.silas.omaster",
+      "label": "OMaster",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.818,
+        "vdark_frac": 0.809,
+        "ring_dark": 0.999,
+        "med_luma": 35.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.spaceship.alf",
+      "label": "Alf",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.819,
+        "vdark_frac": 0.813,
+        "ring_dark": 1.0,
+        "med_luma": 34.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.stably.orca.mobile",
+      "label": "Orca",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.94,
+        "vdark_frac": 0.933,
+        "ring_dark": 0.999,
+        "med_luma": 17.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.tailscale.ipn",
+      "label": "Tailscale",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.859,
+        "vdark_frac": 0.848,
+        "ring_dark": 1.0,
+        "med_luma": 30.2,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.tumblr",
+      "label": "Tumblr",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 1.0,
+        "vdark_frac": 1.0,
+        "ring_dark": 1.0,
+        "med_luma": 21.7,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.vectortouch.app",
+      "label": "VectorTouch",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.752,
+        "vdark_frac": 0.739,
+        "ring_dark": 0.812,
+        "med_luma": 26.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.webtoapp",
+      "label": "WebToApp",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.942,
+        "vdark_frac": 0.937,
+        "ring_dark": 1.0,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "com.xinhao.zerocoremanage",
+      "label": "ZeroCoreManage",
+      "kind": "bitmap.png",
+      "metrics": {
+        "dark_frac": 0.908,
+        "vdark_frac": 0.903,
+        "ring_dark": 0.955,
+        "med_luma": 0.0,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "com.xt.retouchoversea",
+      "label": "Hypic",
+      "kind": "bitmap.webp",
+      "metrics": {
+        "dark_frac": 0.693,
+        "vdark_frac": 0.661,
+        "ring_dark": 1.0,
+        "med_luma": 4.0,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "cyou.joiplay.joiplay",
+      "label": "JoiPlay",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.714,
+        "vdark_frac": 0.701,
+        "ring_dark": 0.956,
+        "med_luma": 33.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "dev.anilbeesetti.nextplayer",
+      "label": "Next Player",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.895,
+        "vdark_frac": 0.891,
+        "ring_dark": 1.0,
+        "med_luma": 35.8,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "dev.orca.app",
+      "label": "Orca",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.94,
+        "vdark_frac": 0.933,
+        "ring_dark": 0.999,
+        "med_luma": 17.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "io.legato.kazusa",
+      "label": "阅读",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.551,
+        "vdark_frac": 0.017,
+        "ring_dark": 0.924,
+        "med_luma": 46.4,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "io.metamask",
+      "label": "MetaMask",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.7,
+        "vdark_frac": 0.684,
+        "ring_dark": 1.0,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "io.mo.dtbooverclocker",
+      "label": "DTBO Studio",
+      "kind": "vector-xml",
+      "metrics": {
+        "dark_frac": 0.802,
+        "vdark_frac": 0.796,
+        "ring_dark": 1.0,
+        "med_luma": 40.0,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "md.obsidian",
+      "label": "Obsidian",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.716,
+        "vdark_frac": 0.712,
+        "ring_dark": 0.984,
+        "med_luma": 12.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "me.him188.ani",
+      "label": "Animeko",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.68,
+        "vdark_frac": 0.04,
+        "ring_dark": 0.994,
+        "med_luma": 55.6,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "me.rerere.rikkahub",
+      "label": "RikkaHub",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.368,
+        "vdark_frac": 0.36,
+        "ring_dark": 0.476,
+        "med_luma": 223.1,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "org.fdroid.fdroid",
+      "label": "F-Droid",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.698,
+        "vdark_frac": 0.695,
+        "ring_dark": 1.0,
+        "med_luma": 0.0,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "org.zwanoo.android.speedtest",
+      "label": "Speedtest",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.836,
+        "vdark_frac": 0.82,
+        "ring_dark": 0.926,
+        "med_luma": 35.2,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "se.zepiwolf.tws.web",
+      "label": "The Wolf's Stash",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.499,
+        "vdark_frac": 0.002,
+        "ring_dark": 0.819,
+        "med_luma": 57.8,
+        "bg_verified_dark": false
+      }
+    },
+    {
+      "package": "tavern.of.spear",
+      "label": "Tavern of Spear",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.646,
+        "vdark_frac": 0.443,
+        "ring_dark": 0.788,
+        "med_luma": 54.1,
+        "bg_verified_dark": true
+      }
+    },
+    {
+      "package": "tech.lolli.toolbox",
+      "label": "ServerBox",
+      "kind": "adaptive-xml",
+      "metrics": {
+        "dark_frac": 0.733,
+        "vdark_frac": 0.019,
+        "ring_dark": 0.987,
+        "med_luma": 47.1,
+        "bg_verified_dark": true
+      }
+    }
+  ]
+}

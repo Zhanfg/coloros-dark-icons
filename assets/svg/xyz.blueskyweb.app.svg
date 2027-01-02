@@ -1,0 +1,118 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <!-- Lower hindwings (back layer: deeper ColorOS sapphire-cobalt, slight L/R tonal step) -->
+    <linearGradient id="bs_hind_l" gradientUnits="userSpaceOnUse" x1="180" y1="312" x2="180" y2="522">
+      <stop offset="0" stop-color="#2F8AF4"/>
+      <stop offset="1" stop-color="#125ED6"/>
+    </linearGradient>
+    <linearGradient id="bs_hind_r" gradientUnits="userSpaceOnUse" x1="420" y1="312" x2="420" y2="522">
+      <stop offset="0" stop-color="#2277E3"/>
+      <stop offset="1" stop-color="#0D4FBA"/>
+    </linearGradient>
+    <radialGradient id="bs_hind_sheen_l" gradientUnits="userSpaceOnUse" cx="176" cy="434" r="128">
+      <stop offset="0" stop-color="#5EB6FF" stop-opacity="0.38"/>
+      <stop offset="0.65" stop-color="#3F9BFF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#125ED6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bs_hind_sheen_r" gradientUnits="userSpaceOnUse" cx="424" cy="434" r="128">
+      <stop offset="0" stop-color="#50AAFF" stop-opacity="0.34"/>
+      <stop offset="0.65" stop-color="#348FF5" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#0D4FBA" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Cast shadow dropped by upper forewings onto lower hindwings (fades smoothly to 0 before path edge) -->
+    <linearGradient id="bs_cast_l" gradientUnits="userSpaceOnUse" x1="220" y1="318" x2="215" y2="410">
+      <stop offset="0" stop-color="#062873" stop-opacity="0.46"/>
+      <stop offset="0.42" stop-color="#083288" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#0A3A99" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bs_cast_r" gradientUnits="userSpaceOnUse" x1="380" y1="318" x2="385" y2="410">
+      <stop offset="0" stop-color="#062873" stop-opacity="0.48"/>
+      <stop offset="0.42" stop-color="#083288" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#0A3A99" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Upper forewings (front layer: brighter luminous sky-blue, L/R fold contrast) -->
+    <linearGradient id="bs_fore_l" gradientUnits="userSpaceOnUse" x1="150" y1="12" x2="180" y2="345">
+      <stop offset="0" stop-color="#76D0FF"/>
+      <stop offset="0.55" stop-color="#3CA7FF"/>
+      <stop offset="1" stop-color="#228BF8"/>
+    </linearGradient>
+    <linearGradient id="bs_fore_r" gradientUnits="userSpaceOnUse" x1="450" y1="12" x2="420" y2="345">
+      <stop offset="0" stop-color="#60C1FF"/>
+      <stop offset="0.55" stop-color="#2B98FA"/>
+      <stop offset="1" stop-color="#1A79EC"/>
+    </linearGradient>
+    <!-- Soft inner sculptural highlight on upper forewings (echoes official translucent glow without harsh glare) -->
+    <radialGradient id="bs_fore_glow_l" gradientUnits="userSpaceOnUse" cx="155" cy="140" r="185">
+      <stop offset="0" stop-color="#C8EEFF" stop-opacity="0.40"/>
+      <stop offset="0.58" stop-color="#8DD8FF" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#228BF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bs_fore_glow_r" gradientUnits="userSpaceOnUse" cx="445" cy="140" r="185">
+      <stop offset="0" stop-color="#B8E8FF" stop-opacity="0.34"/>
+      <stop offset="0.58" stop-color="#7ED0FF" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#1A79EC" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Soft radial central body fold crease (no hard top/bottom rectangle cut) -->
+    <radialGradient id="bs_spine_l" gradientUnits="userSpaceOnUse" cx="300" cy="332" r="78">
+      <stop offset="0" stop-color="#0D4DB5" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#0E4EB8" stop-opacity="0.09"/>
+      <stop offset="1" stop-color="#0E4EB8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bs_spine_r" gradientUnits="userSpaceOnUse" cx="300" cy="332" r="78">
+      <stop offset="0" stop-color="#0B44A4" stop-opacity="0.32"/>
+      <stop offset="0.55" stop-color="#0C46A8" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#0C46A8" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Exact hindwing and forewing clip paths (full-bounds shapes) -->
+    <clipPath id="bs_clip_hind_l">
+      <path d="M300,282 L300,393.08 C299.964,390.143 298.787,393.595 296.274,400.974 C282.561,441.224 229.041,598.31 106.653,472.735 C42.211,406.615 72.057,340.502 189.355,320.538 C236,312.6 274,300 300,282 Z"/>
+    </clipPath>
+    <clipPath id="bs_clip_hind_r">
+      <path d="M300,282 L300,393.08 C300.036,390.143 301.213,393.595 303.726,400.974 C317.441,441.224 370.961,598.31 493.347,472.735 C557.789,406.615 527.943,340.502 410.645,320.538 C364,312.6 326,300 300,282 Z"/>
+    </clipPath>
+    <clipPath id="bs_clip_fore_l">
+      <path d="M135.72,44.03 C202.216,93.951 273.74,195.17 300,249.49 L300,342 C264,339 224,331 189.355,320.538 C122.253,331.959 46.814,313.063 26.111,238.943 C20.155,217.619 10,86.537 10,68.825 C10,-19.862 87.74,8.009 135.72,44.03 Z"/>
+    </clipPath>
+    <clipPath id="bs_clip_fore_r">
+      <path d="M464.28,44.03 C397.784,93.952 326.262,195.172 300,249.49 L300,342 C336,339 376,331 410.645,320.538 C477.747,331.959 553.186,313.063 573.889,238.943 C579.845,217.619 590,86.537 590,68.825 C590,-19.862 512.26,8.009 464.28,44.03 Z"/>
+    </clipPath>
+    <!-- Gentle outer-edge inner rim highlight along top forewing edge -->
+    <linearGradient id="bs_rim_l" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="210" y2="210">
+      <stop offset="0" stop-color="#DBF4FF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#76D0FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bs_rim_r" gradientUnits="userSpaceOnUse" x1="580" y1="20" x2="390" y2="210">
+      <stop offset="0" stop-color="#CCF0FF" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#60C1FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(41.379,50.552) scale(0.26207)">
+    <!-- Layer 1: Lower hindwings (back layer) with sculpted belly sheen -->
+    <g>
+      <path d="M300,282 L300,393.08 C299.964,390.143 298.787,393.595 296.274,400.974 C282.561,441.224 229.041,598.31 106.653,472.735 C42.211,406.615 72.057,340.502 189.355,320.538 C236,312.6 274,300 300,282 Z" fill="url(#bs_hind_l)"/>
+      <path d="M300,282 L300,393.08 C300.036,390.143 301.213,393.595 303.726,400.974 C317.441,441.224 370.961,598.31 493.347,472.735 C557.789,406.615 527.943,340.502 410.645,320.538 C364,312.6 326,300 300,282 Z" fill="url(#bs_hind_r)"/>
+      <path d="M300,282 L300,393.08 C299.964,390.143 298.787,393.595 296.274,400.974 C282.561,441.224 229.041,598.31 106.653,472.735 C42.211,406.615 72.057,340.502 189.355,320.538 C236,312.6 274,300 300,282 Z" fill="url(#bs_hind_sheen_l)"/>
+      <path d="M300,282 L300,393.08 C300.036,390.143 301.213,393.595 303.726,400.974 C317.441,441.224 370.961,598.31 493.347,472.735 C557.789,406.615 527.943,340.502 410.645,320.538 C364,312.6 326,300 300,282 Z" fill="url(#bs_hind_sheen_r)"/>
+    </g>
+    <!-- Layer 2: Soft overlap cast shadow dropped by upper forewings onto lower hindwings (extended past fade-out) -->
+    <g clip-path="url(#bs_clip_hind_l)">
+      <path d="M120,300 H308 V436 H120 Z" fill="url(#bs_cast_l)"/>
+    </g>
+    <g clip-path="url(#bs_clip_hind_r)">
+      <path d="M292,300 H480 V436 H292 Z" fill="url(#bs_cast_r)"/>
+    </g>
+    <!-- Layer 3: Upper forewings (front layer) with directional fold contrast, inner highlight, and soft radial crease -->
+    <g clip-path="url(#bs_clip_fore_l)">
+      <path d="M135.72,44.03 C202.216,93.951 273.74,195.17 300,249.49 L300,342 C264,339 224,331 189.355,320.538 C122.253,331.959 46.814,313.063 26.111,238.943 C20.155,217.619 10,86.537 10,68.825 C10,-19.862 87.74,8.009 135.72,44.03 Z" fill="url(#bs_fore_l)"/>
+      <path d="M0,-20 H305 V360 H0 Z" fill="url(#bs_fore_glow_l)"/>
+      <path d="M10,68.825 C10,-19.862 87.74,8.009 135.72,44.03 C202.216,93.951 273.74,195.17 300,249.49" fill="none" stroke="url(#bs_rim_l)" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="300" cy="332" r="82" fill="url(#bs_spine_l)"/>
+    </g>
+    <g clip-path="url(#bs_clip_fore_r)">
+      <path d="M464.28,44.03 C397.784,93.952 326.262,195.172 300,249.49 L300,342 C336,339 376,331 410.645,320.538 C477.747,331.959 553.186,313.063 573.889,238.943 C579.845,217.619 590,86.537 590,68.825 C590,-19.862 512.26,8.009 464.28,44.03 Z" fill="url(#bs_fore_r)"/>
+      <path d="M295,-20 H600 V360 H295 Z" fill="url(#bs_fore_glow_r)"/>
+      <path d="M590,68.825 C590,-19.862 512.26,8.009 464.28,44.03 C397.784,93.952 326.262,195.172 300,249.49" fill="none" stroke="url(#bs_rim_r)" stroke-width="14" stroke-linecap="round"/>
+      <circle cx="300" cy="332" r="82" fill="url(#bs_spine_r)"/>
+    </g>
+  </g>
+</svg>

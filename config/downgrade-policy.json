@@ -4,6 +4,8 @@
   "template_dir": "templates/ksu-nomount",
   "native_icons_doc": "config/system-native-icons.md",
   "sync_index": "config/sync-index.json",
+  "generated_dir": "generated",
+  "overrides_dir": "overrides",
   "partial_keep_packages": {
     "com.autonavi.minimap": {
       "keep_files": ["rec_night.png"],

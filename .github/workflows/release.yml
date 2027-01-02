@@ -175,6 +175,7 @@ jobs:
           - **总计**：{out['total_files']} 个文件 / {out['total_bytes'] / mb:.2f} MB
           - **`my_product/.../hdpi/`**：{out['hdpi_packages']} 包 / {out['hdpi_files']} 文件 / {out['hdpi_bytes'] / mb:.2f} MB
           - **`data/oplus/uxicons/`**：{out['data_packages']} 包 / {out['data_files']} 文件 / {out['data_bytes'] / mb:.2f} MB
+          - **图标补全与精修层**：矢量精修/修复覆盖 **{out.get('overridden_packages', 0)} 包**、自动生成暗色补全 **{out.get('generated_packages', 0)} 包**
           - **系统原生降级基线**：{pol['native_dark_count']} 个暗色包 / {pol['native_art_count']} 个 art 包
             - 完整移除：`hdpi` **{len(down['hdpi'])} 包**、`data` **{len(down['data'])} 包**
             - 部分保留：

@@ -1,0 +1,15 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="okx_w" gradientUnits="userSpaceOnUse" x1="120" y1="51" x2="120" y2="189">
+      <stop offset="0" stop-color="#F2F5F9"/>
+      <stop offset="1" stop-color="#D5DDE8"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#okx_w)">
+    <rect x="51" y="51" width="46" height="46" rx="5"/>
+    <rect x="143" y="51" width="46" height="46" rx="5"/>
+    <rect x="97" y="97" width="46" height="46" rx="5"/>
+    <rect x="51" y="143" width="46" height="46" rx="5"/>
+    <rect x="143" y="143" width="46" height="46" rx="5"/>
+  </g>
+</svg>

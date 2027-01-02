@@ -1,0 +1,908 @@
+{
+  "zip_source": "app-icons-20270102-001131.zip",
+  "generated_count": 101,
+  "aliased_count": 0,
+  "already_dark_count": 75,
+  "needs_manual_count": 142,
+  "category_counts": {
+    "adaptive_bitmap": 38,
+    "adaptive_vector": 46,
+    "flat_bitmap": 17
+  },
+  "reject_reason_counts": {
+    "missing_or_unresolved_adaptive_fg": 29,
+    "opaque_corners_fullbleed": 17,
+    "low_contrast": 4,
+    "visual_audit:fullbleed_anime_square": 3,
+    "visual_audit:baked_cream_square": 2,
+    "visual_audit:ultra_thin_washed_script": 2,
+    "visual_audit:midair_bottom_guillotine_cut": 2,
+    "visual_audit:baked_blue_square": 2,
+    "visual_audit:promo_banner_and_baked_box": 2,
+    "visual_audit:baked_white_sticker_border_ring": 2,
+    "visual_audit:broken_white_halo_card_strip": 2,
+    "unsupported_non_vector_xml": 2,
+    "empty": 2,
+    "unknown_white_fallback": 2,
+    "visual_audit:text_and_bubble_contrast_loss": 1,
+    "visual_audit:lost_blue_brand_color": 1,
+    "visual_audit:shrunken_scanline_artifact": 1,
+    "visual_audit:baked_grey_square": 1,
+    "visual_audit:baked_square_and_muddy_cat": 1,
+    "visual_audit:baked_white_square": 1,
+    "visual_audit:mangled_deback_blob": 1,
+    "visual_audit:too_small_fill": 1,
+    "visual_audit:jagged_portrait_cutout": 1,
+    "visual_audit:jagged_half_stripped_logo": 1,
+    "visual_audit:baked_purple_square": 1,
+    "visual_audit:clipped_white_backdrop_around_mascot": 1,
+    "visual_audit:baked_white_circle_badge": 1,
+    "visual_audit:misaligned_bottom_bar_and_shrunk_C": 1,
+    "visual_audit:tiny_alpha_badge_breaks_centering": 1,
+    "visual_audit:corrupted_checkerboard_deback": 1,
+    "visual_audit:baked_box_and_promo_5g_ai_badge": 1,
+    "visual_audit:baked_box_and_promo_banner": 1,
+    "visual_audit:lost_green_brand_context_harsh_red": 1,
+    "visual_audit:baked_orange_square": 1,
+    "visual_audit:lost_inner_stripe_contrast": 1,
+    "visual_audit:tiny_muddy_cube": 1,
+    "visual_audit:mangled_deback_with_floating_head": 1,
+    "visual_audit:baked_split_square": 1,
+    "visual_audit:washed_out_inverted_white_G_on_pink": 1,
+    "visual_audit:trapped_white_ring_inside_gear": 1,
+    "visual_audit:dim_boxy_chinese_wordmark": 1,
+    "visual_audit:tiny_low_contrast_red_candlesticks": 1,
+    "visual_audit:baked_red_rounded_square": 1,
+    "visual_audit:clipped_red_bands": 1,
+    "visual_audit:muddy_lifted_black_mascot": 1,
+    "visual_audit:baked_red_white_square": 1,
+    "visual_audit:residual_halo_shrinks_cloud": 1,
+    "visual_audit:baked_grey_square_box": 1,
+    "visual_audit:solid_blue_grid_square": 1,
+    "visual_audit:cluttered_text_cutout": 1,
+    "visual_audit:tiny_dim_wordmark": 1,
+    "visual_audit:broken_white_card_strip": 1,
+    "visual_audit:at7f_flattened_two_triangles": 1,
+    "visual_audit:clipped_top_strokes_from_card_strip": 1,
+    "visual_audit:mangled_missing_note_stroke": 1,
+    "visual_audit:baked_green_square": 1,
+    "visual_audit:hollowed_cat_face_floating_eyes": 1,
+    "baked_inner_card": 1,
+    "visual_audit:white_calligraphy_lost_cyan_brand_color": 1,
+    "visual_audit:half_missing_letter_P": 1,
+    "visual_audit:corrupted_blocky_green_box": 1,
+    "visual_audit:dim_grey_lines": 1,
+    "visual_audit:muddy_distorted_card_strip": 1,
+    "visual_audit:awkward_white_lavender_split_plane": 1,
+    "visual_audit:thin_low_contrast_script": 1,
+    "visual_audit:muddy_lifted_black_penguin": 1,
+    "low_res_upscale": 1,
+    "visual_audit:black_hand_on_white_disc_not_cutout": 1,
+    "visual_audit:mangled_missing_envelope_body": 1,
+    "visual_audit:muddy_lifted_hood": 1,
+    "visual_audit:mangled_diagonal_bar": 1,
+    "visual_audit:muddy_grey_bear_cutout": 1,
+    "visual_audit:mangled_white_blob_card_strip": 1,
+    "visual_audit:photo_in_yellow_square": 1,
+    "visual_audit:tiny_white_circle_badge": 1,
+    "visual_audit:tiny_muddy_clipped_blue_box": 1,
+    "visual_audit:muddy_lifted_outline": 1,
+    "visual_audit:clipped_broken_outer_frame": 1,
+    "visual_audit:dim_grey_subtitle": 1,
+    "visual_audit:dim_grey_arcs": 1,
+    "visual_audit:destroyed_into_solid_green_blobs": 1,
+    "visual_audit:promo_new_banner_and_baked_box": 1,
+    "visual_audit:promo_9th_banner_and_baked_box": 1
+  },
+  "generated": [
+    {
+      "package": "ai.hailuo.video",
+      "label": "Hailuo AI",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light+deback",
+      "src_fg_max_dim": 184
+    },
+    {
+      "package": "ai.qwenlm.chat.android",
+      "label": "Qwen Studio",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_unknown",
+      "src_fg_max_dim": 195
+    },
+    {
+      "package": "app.twittex.android",
+      "label": "Twitter",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 174
+    },
+    {
+      "package": "cc.axymorrsen.ntfyunified",
+      "label": "ntfy-unified",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "transparent+multicolor_unknown",
+      "src_fg_max_dim": 160
+    },
+    {
+      "package": "cn.cyberIdentity.certification",
+      "label": "国家网络身份认证",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "cn.gov.pbc.dcep",
+      "label": "数字人民币",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "rule_brand_grad",
+      "src_fg_max_dim": 192
+    },
+    {
+      "package": "com.Slack",
+      "label": "Slack",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.adobe.reader",
+      "label": "Adobe Acrobat",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "rule_brand_grad",
+      "src_fg_max_dim": 154
+    },
+    {
+      "package": "com.alibaba.android.rimet",
+      "label": "钉钉",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "rule_brand_grad",
+      "src_fg_max_dim": 120
+    },
+    {
+      "package": "com.aliyun.wan.android",
+      "label": "Wan",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 190
+    },
+    {
+      "package": "com.apple.android.music.classical",
+      "label": "古典乐",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "rule_brand_grad",
+      "src_fg_max_dim": 503
+    },
+    {
+      "package": "com.appshub.bettbox",
+      "label": "Bettbox",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.appslab.nothing.widgetspro",
+      "label": "NewThing Widgets Pro",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.bambulab.creator",
+      "label": "Bambu Handy",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 163
+    },
+    {
+      "package": "com.bandbbs.ebook.plus",
+      "label": "弦电子书",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "transparent+multicolor_unknown",
+      "src_fg_max_dim": 224
+    },
+    {
+      "package": "com.c3r5b8.telegram_monet",
+      "label": "TgMonet Theme",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "single_at7f(white)+ruleA_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.deepl.mobiletranslator",
+      "label": "DeepL",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.deepseek.chat",
+      "label": "DeepSeek",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "single_at7f(#6582FF)+multicolor_white_light",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.dianping.v1",
+      "label": "大众点评",
+      "kind": "bitmap.webp",
+      "category": "flat_bitmap",
+      "rule": "deback+rule_brand_grad",
+      "src_fg_max_dim": 176
+    },
+    {
+      "package": "com.discord",
+      "label": "Discord",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "rule_brand_grad",
+      "src_fg_max_dim": 192
+    },
+    {
+      "package": "com.eduyun.app.factory.ykt",
+      "label": "智慧中小学",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "deback+ruleA_brand_grad",
+      "src_fg_max_dim": 142
+    },
+    {
+      "package": "com.example.zashboard",
+      "label": "Zashboard",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "round_card_strip+ruleC_mono_to_soft_white",
+      "src_fg_max_dim": 321
+    },
+    {
+      "package": "com.facebook.orca",
+      "label": "Messenger",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 198
+    },
+    {
+      "package": "com.facebook.stella",
+      "label": "Meta AI",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 310
+    },
+    {
+      "package": "com.freebuff.app",
+      "label": "Freebuff",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleC_mono_to_soft_white",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.futuremark.dmandroid.application",
+      "label": "3DMark",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 209
+    },
+    {
+      "package": "com.gateio.gateio",
+      "label": "Gate",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 214
+    },
+    {
+      "package": "com.google.ai.edge.gallery",
+      "label": "Edge Gallery",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_unknown",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.google.android.apps.authenticator2",
+      "label": "身份验证器",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 198
+    },
+    {
+      "package": "com.google.android.apps.credentialmanager",
+      "label": "密码",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.google.android.apps.googlevoice",
+      "label": "Voice",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 208
+    },
+    {
+      "package": "com.google.android.apps.labs.lotus",
+      "label": "Dreambeans",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_brand_colored",
+      "src_fg_max_dim": 185
+    },
+    {
+      "package": "com.google.android.apps.magazines",
+      "label": "Google 新闻",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 208
+    },
+    {
+      "package": "com.google.android.apps.tasks",
+      "label": "Tasks",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 206
+    },
+    {
+      "package": "com.google.android.contactkeys",
+      "label": "Android System Key Verifier",
+      "kind": "rendered-png",
+      "category": "flat_bitmap",
+      "rule": "transparent+multicolor_unknown",
+      "src_fg_max_dim": 176
+    },
+    {
+      "package": "com.google.android.euicc",
+      "label": "SIM 卡管理工具",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "transparent+multicolor_unknown",
+      "src_fg_max_dim": 176
+    },
+    {
+      "package": "com.google.android.safetycore",
+      "label": "Android System SafetyCore",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light+deback",
+      "src_fg_max_dim": 210
+    },
+    {
+      "package": "com.google.ar.core",
+      "label": "Google Play Services for AR",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "transparent+multicolor_unknown",
+      "src_fg_max_dim": 505
+    },
+    {
+      "package": "com.google.earth",
+      "label": "Google Earth",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 208
+    },
+    {
+      "package": "com.greenpoint.android.mc10086.activity",
+      "label": "中国移动",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "round_card_strip+multicolor_white_light",
+      "src_fg_max_dim": 119
+    },
+    {
+      "package": "com.hp.printercontrol",
+      "label": "HP",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_brand_colored+card_strip",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.junkfood.seal",
+      "label": "Seal",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleC_mono_to_soft_white",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.junkfood.seal.debug",
+      "label": "Seal Debug",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleC_mono_to_soft_white",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.junkfood.seal.preview",
+      "label": "Seal Preview",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleC_mono_to_soft_white",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.lanzou.cloud",
+      "label": "SplitLanzou",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 216
+    },
+    {
+      "package": "com.lofter.android",
+      "label": "网易LOFTER",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "round_card_strip+multicolor_white_light",
+      "src_fg_max_dim": 160
+    },
+    {
+      "package": "com.lonx.lyrico",
+      "label": "Lyrico",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.maneeshacooray.gitling",
+      "label": "Gitling",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.max.xiaoheihe",
+      "label": "小黑盒",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleC_mono_to_soft_white",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.mercury.bank",
+      "label": "Mercury",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "single_at7f(#EEF2F7)+rule_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.microblink.photomath",
+      "label": "Photomath",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.mobiinfer.demo",
+      "label": "MobiInfer",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 266
+    },
+    {
+      "package": "com.movtery.zalithlauncher.v2",
+      "label": "Zalith Launcher",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_brand_colored",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.myscript.nebo.huawei",
+      "label": "Nebo for Huawei",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "single_at7f(white)+ruleD_white_to_soft_white",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.nytimes.android",
+      "label": "NYTimes",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleC_mono_to_soft_white",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.openai.chatgpt",
+      "label": "ChatGPT",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "single_at7f(#EEF2F7)+rule_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.quark.browser",
+      "label": "夸克",
+      "kind": "bitmap.webp",
+      "category": "flat_bitmap",
+      "rule": "round_card_strip+multicolor_white_light",
+      "src_fg_max_dim": 134
+    },
+    {
+      "package": "com.rarlab.rar",
+      "label": "RAR",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 192
+    },
+    {
+      "package": "com.roogoo.wap",
+      "label": "Roogoo",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "round_card_strip+multicolor_white_light",
+      "src_fg_max_dim": 145
+    },
+    {
+      "package": "com.saily.android",
+      "label": "Saily",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "ruleE_dark_to_brand_grad+deback",
+      "src_fg_max_dim": 207
+    },
+    {
+      "package": "com.scribd.app.reader0.docs",
+      "label": "Scribd",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 172
+    },
+    {
+      "package": "com.soundcloud.android",
+      "label": "SoundCloud",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "single_at7f(#FF7C33)+multicolor_unknown",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.spacemail",
+      "label": "Spacemail",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.ss.android.lark",
+      "label": "飞书",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.suda.yzune.wakeupschedule",
+      "label": "WakeUp课程表",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.taptap",
+      "label": "TapTap",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 218
+    },
+    {
+      "package": "com.tencent.mp",
+      "label": "公众号助手",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "round_card_strip+multicolor_white_light",
+      "src_fg_max_dim": 148
+    },
+    {
+      "package": "com.transferwise.android",
+      "label": "Wise",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "single_at7f(#90E55A)+multicolor_brand_colored",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.valvesoftware.steamlink",
+      "label": "Steam Link",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 213
+    },
+    {
+      "package": "com.wuying.hmadetector",
+      "label": "HMA Detector",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "com.xiaomi.vipaccount",
+      "label": "小米社区",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "deback+rule_brand_grad",
+      "src_fg_max_dim": 253
+    },
+    {
+      "package": "com.xycz.simple_live",
+      "label": "Simple Live",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 150
+    },
+    {
+      "package": "com.yu.wrcloud",
+      "label": "雨盘",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 194
+    },
+    {
+      "package": "com.zalexdev.stryker",
+      "label": "StrykerOSS",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "cyou.joiplay.renpy",
+      "label": "用于 JoiPlay 的 Ren'Py 插件",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleC_mono_to_soft_white",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "cyou.joiplay.rpgm",
+      "label": "用于 JoiPlay 的 RPG Maker 插件",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "cyou.joiplay.runtime.renpy.v8d3d2",
+      "label": "用于 JoiPlay 的 Ren'Py 8.3.7 插件",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleC_mono_to_soft_white",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "cyou.joiplay.runtime.rpgmaker",
+      "label": "用于 JoiPlay 的 RPG Maker 插件",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "dev.artplus.mobile",
+      "label": "ArtPlus Mobile",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "dev.bear.fastboot",
+      "label": "一键修复FB",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "dev.brepsight",
+      "label": "brepsight",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "transparent+multicolor_unknown",
+      "src_fg_max_dim": 184
+    },
+    {
+      "package": "im.angry.easyeuicc",
+      "label": "EasyEUICC",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "single_at7f(#CF5CE2)+multicolor_brand_colored",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "io.heckel.ntfy",
+      "label": "ntfy",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_brand_colored",
+      "src_fg_max_dim": 189
+    },
+    {
+      "package": "io.opensea",
+      "label": "OpenSea",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "io.safepal.wallet",
+      "label": "SafePal",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 151
+    },
+    {
+      "package": "jp.ddo.hotmist.unicodepad",
+      "label": "UnicodePad",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "ruleC_mono_to_soft_white",
+      "src_fg_max_dim": 198
+    },
+    {
+      "package": "jp.naver.line.android",
+      "label": "LINE",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleA_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "me.jmh.authenticatorpro",
+      "label": "Authenticator Pro",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 193
+    },
+    {
+      "package": "mega.privacy.android.app",
+      "label": "MEGA",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "rule_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "net.cpwxw.cpfiction",
+      "label": "长佩阅读",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "deback+multicolor_white_light",
+      "src_fg_max_dim": 147
+    },
+    {
+      "package": "notion.id",
+      "label": "Notion",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "single_at7f(#EEF2F7)+rule_brand_grad",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "org.akanework.gramophone",
+      "label": "留声机",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleC_mono_to_soft_white",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "org.localsend.localsend_app",
+      "label": "LocalSend",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 221
+    },
+    {
+      "package": "org.opencascade.cadassistant",
+      "label": "CAD Assistant",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_brand_colored",
+      "src_fg_max_dim": 201
+    },
+    {
+      "package": "org.torproject.torbrowser",
+      "label": "Tor Browser",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "src_fg_max_dim": 211
+    },
+    {
+      "package": "org.zotero.android",
+      "label": "Zotero",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "single_at7f(#E64B58)+multicolor_white_light",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "proton.android.authenticator",
+      "label": "Proton Authenticator",
+      "kind": "adaptive-xml",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light+card_strip",
+      "src_fg_max_dim": 225
+    },
+    {
+      "package": "techsky.oneplus.romtool",
+      "label": "OPlus 下载器",
+      "kind": "bitmap.png",
+      "category": "flat_bitmap",
+      "rule": "transparent+multicolor_unknown",
+      "src_fg_max_dim": 184
+    },
+    {
+      "package": "tornaco.apps.shortx.ext",
+      "label": "拓展包",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "single_at7f(#4BD597)+multicolor_brand_colored",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "ua.polodarb.gmsinsight",
+      "label": "GMS Insight",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "ruleC_mono_to_soft_white",
+      "src_fg_max_dim": 0
+    },
+    {
+      "package": "wipe.cache.module",
+      "label": "ClearBox",
+      "kind": "adaptive-xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_brand_colored",
+      "src_fg_max_dim": 0
+    }
+  ],
+  "aliased": []
+}

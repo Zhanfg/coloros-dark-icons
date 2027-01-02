@@ -1,0 +1,21 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="pm_body" gradientUnits="userSpaceOnUse" x1="120" y1="56" x2="120" y2="184">
+      <stop offset="0" stop-color="#724FF2"/>
+      <stop offset="1" stop-color="#5534DB"/>
+    </linearGradient>
+    <linearGradient id="pm_right" gradientUnits="userSpaceOnUse" x1="172" y1="56" x2="172" y2="184">
+      <stop offset="0" stop-color="#9273FF"/>
+      <stop offset="1" stop-color="#6D4AF0"/>
+    </linearGradient>
+    <linearGradient id="pm_flap" gradientUnits="userSpaceOnUse" x1="96" y1="54" x2="128" y2="132">
+      <stop offset="0" stop-color="#BDA4FF"/>
+      <stop offset="1" stop-color="#8E6EFF"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(1.092,1.092) scale(2.19761)">
+    <path d="M20.04,31.31 C20.04,26.96 25.11,24.59 28.45,27.36 L52.51,47.34 C53.45,48.12 54.82,48.12 55.76,47.34 L79.81,27.36 C83.16,24.59 88.22,26.97 88.22,31.31 L88.22,72.00 C88.22,77.53 83.74,82.02 78.21,82.02 L30.06,82.02 C24.69,82.02 20.04,77.88 20.04,72.20 Z" fill="url(#pm_body)"/>
+    <path d="M71.48,82.02 L71.48,34.28 L79.81,27.36 C83.16,24.59 88.22,26.97 88.22,31.31 L88.22,72.00 C88.22,77.53 83.74,82.02 78.21,82.02 Z" fill="url(#pm_right)"/>
+    <path d="M20.04,31.31 C20.04,26.96 25.11,24.59 28.45,27.36 L52.51,47.34 C53.45,48.12 54.82,48.12 55.76,47.34 L73.81,32.35 L48.20,56.80 C45.85,59.05 42.16,59.10 39.75,56.92 L20.04,39.06 Z" fill="url(#pm_flap)"/>
+  </g>
+</svg>

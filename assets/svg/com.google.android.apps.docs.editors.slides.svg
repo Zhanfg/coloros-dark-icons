@@ -1,0 +1,12 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="gsl_amber" gradientUnits="userSpaceOnUse" x1="120" y1="45" x2="120" y2="194">
+      <stop offset="0" stop-color="#F7C432"/>
+      <stop offset="1" stop-color="#E2A10E"/>
+    </linearGradient>
+  </defs>
+  <path d="M76,45 H140 L174,79 V184 A10,10 0 0,1 164,194 H76 A10,10 0 0,1 66,184 V55 A10,10 0 0,1 76,45 Z" fill="url(#gsl_amber)"/>
+  <path d="M140,45 L174,79 H148 A8,8 0 0,1 140,71 Z" fill="#B57C05"/>
+  <!-- Crisp #EEF2F7 presentation frame -->
+  <rect x="87" y="110" width="66" height="46" rx="4" fill="none" stroke="#EEF2F7" stroke-width="7"/>
+</svg>

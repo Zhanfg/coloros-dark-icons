@@ -1,0 +1,1529 @@
+{
+  "zip_source": "app-icons-20270102-001131.zip",
+  "count": 142,
+  "reason_counts": {
+    "missing_or_unresolved_adaptive_fg": 29,
+    "opaque_corners_fullbleed": 17,
+    "low_contrast": 4,
+    "visual_audit:fullbleed_anime_square": 3,
+    "visual_audit:baked_cream_square": 2,
+    "visual_audit:ultra_thin_washed_script": 2,
+    "visual_audit:midair_bottom_guillotine_cut": 2,
+    "visual_audit:baked_blue_square": 2,
+    "visual_audit:promo_banner_and_baked_box": 2,
+    "visual_audit:baked_white_sticker_border_ring": 2,
+    "visual_audit:broken_white_halo_card_strip": 2,
+    "unsupported_non_vector_xml": 2,
+    "empty": 2,
+    "unknown_white_fallback": 2,
+    "visual_audit:text_and_bubble_contrast_loss": 1,
+    "visual_audit:lost_blue_brand_color": 1,
+    "visual_audit:shrunken_scanline_artifact": 1,
+    "visual_audit:baked_grey_square": 1,
+    "visual_audit:baked_square_and_muddy_cat": 1,
+    "visual_audit:baked_white_square": 1,
+    "visual_audit:mangled_deback_blob": 1,
+    "visual_audit:too_small_fill": 1,
+    "visual_audit:jagged_portrait_cutout": 1,
+    "visual_audit:jagged_half_stripped_logo": 1,
+    "visual_audit:baked_purple_square": 1,
+    "visual_audit:clipped_white_backdrop_around_mascot": 1,
+    "visual_audit:baked_white_circle_badge": 1,
+    "visual_audit:misaligned_bottom_bar_and_shrunk_C": 1,
+    "visual_audit:tiny_alpha_badge_breaks_centering": 1,
+    "visual_audit:corrupted_checkerboard_deback": 1,
+    "visual_audit:baked_box_and_promo_5g_ai_badge": 1,
+    "visual_audit:baked_box_and_promo_banner": 1,
+    "visual_audit:lost_green_brand_context_harsh_red": 1,
+    "visual_audit:baked_orange_square": 1,
+    "visual_audit:lost_inner_stripe_contrast": 1,
+    "visual_audit:tiny_muddy_cube": 1,
+    "visual_audit:mangled_deback_with_floating_head": 1,
+    "visual_audit:baked_split_square": 1,
+    "visual_audit:washed_out_inverted_white_G_on_pink": 1,
+    "visual_audit:trapped_white_ring_inside_gear": 1,
+    "visual_audit:dim_boxy_chinese_wordmark": 1,
+    "visual_audit:tiny_low_contrast_red_candlesticks": 1,
+    "visual_audit:baked_red_rounded_square": 1,
+    "visual_audit:clipped_red_bands": 1,
+    "visual_audit:muddy_lifted_black_mascot": 1,
+    "visual_audit:baked_red_white_square": 1,
+    "visual_audit:residual_halo_shrinks_cloud": 1,
+    "visual_audit:baked_grey_square_box": 1,
+    "visual_audit:solid_blue_grid_square": 1,
+    "visual_audit:cluttered_text_cutout": 1,
+    "visual_audit:tiny_dim_wordmark": 1,
+    "visual_audit:broken_white_card_strip": 1,
+    "visual_audit:at7f_flattened_two_triangles": 1,
+    "visual_audit:clipped_top_strokes_from_card_strip": 1,
+    "visual_audit:mangled_missing_note_stroke": 1,
+    "visual_audit:baked_green_square": 1,
+    "visual_audit:hollowed_cat_face_floating_eyes": 1,
+    "baked_inner_card": 1,
+    "visual_audit:white_calligraphy_lost_cyan_brand_color": 1,
+    "visual_audit:half_missing_letter_P": 1,
+    "visual_audit:corrupted_blocky_green_box": 1,
+    "visual_audit:dim_grey_lines": 1,
+    "visual_audit:muddy_distorted_card_strip": 1,
+    "visual_audit:awkward_white_lavender_split_plane": 1,
+    "visual_audit:thin_low_contrast_script": 1,
+    "visual_audit:muddy_lifted_black_penguin": 1,
+    "low_res_upscale": 1,
+    "visual_audit:black_hand_on_white_disc_not_cutout": 1,
+    "visual_audit:mangled_missing_envelope_body": 1,
+    "visual_audit:muddy_lifted_hood": 1,
+    "visual_audit:mangled_diagonal_bar": 1,
+    "visual_audit:muddy_grey_bear_cutout": 1,
+    "visual_audit:mangled_white_blob_card_strip": 1,
+    "visual_audit:photo_in_yellow_square": 1,
+    "visual_audit:tiny_white_circle_badge": 1,
+    "visual_audit:tiny_muddy_clipped_blue_box": 1,
+    "visual_audit:muddy_lifted_outline": 1,
+    "visual_audit:clipped_broken_outer_frame": 1,
+    "visual_audit:dim_grey_subtitle": 1,
+    "visual_audit:dim_grey_arcs": 1,
+    "visual_audit:destroyed_into_solid_green_blobs": 1,
+    "visual_audit:promo_new_banner_and_baked_box": 1,
+    "visual_audit:promo_9th_banner_and_baked_box": 1
+  },
+  "items": [
+    {
+      "package": "ai.manus.agents",
+      "label": "Cue",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png",
+      "reasons": [
+        "visual_audit:text_and_bubble_contrast_loss"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "ai.sakana.app",
+      "label": "Sakana AI",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.webp,icon-monochrome.webp,round-icon.xml,round-icon-background.txt,round-icon-foreground.webp,round-icon-monochrome.webp",
+      "category": "adaptive_bitmap",
+      "rule": "multicolor_white_light",
+      "reasons": [
+        "low_contrast(med=2.90,p85=2.94)"
+      ],
+      "stage": "quality_gate"
+    },
+    {
+      "package": "ai.today.android.app",
+      "label": "Today",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.png,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "app.aemu.plus",
+      "label": "AEmulator Plus",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png,icon-monochrome.png",
+      "reasons": [
+        "visual_audit:lost_blue_brand_color"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "app.aemu.v0003",
+      "label": "AEmulator",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png,icon-monochrome.png",
+      "reasons": [
+        "visual_audit:shrunken_scanline_artifact"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "app.yuezhou.top",
+      "label": "越州top",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml,round-icon.xml,round-icon-background.txt,round-icon-foreground.xml",
+      "reasons": [
+        "visual_audit:baked_cream_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "atws.app",
+      "label": "IBKR Mobile",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png",
+      "reasons": [
+        "visual_audit:baked_grey_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "cc.forserein.simhub",
+      "label": "SIMHub",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.xml,icon-monochrome.png",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "cn.canva.editor",
+      "label": "Canva可画",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "reasons": [
+        "visual_audit:ultra_thin_washed_script"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "cn.crossdesk.mobile",
+      "label": "CrossDesk",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "cn.paperang.international",
+      "label": "Paperang",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:baked_square_and_muddy_cat"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "cn.paperang.mm",
+      "label": "作业帮喵喵机",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "cn.ppps.forwarder",
+      "label": "短信转发器",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:baked_white_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "cn.yuewen.ywapp",
+      "label": "阶跃AI",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.webp,round-icon.xml,round-icon-background.txt,round-icon-foreground.webp",
+      "reasons": [
+        "visual_audit:mangled_deback_blob"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "co.median.android.wzbenm",
+      "label": "Polymtrade",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png,round-icon.xml,round-icon-background.txt,round-icon-foreground.png",
+      "reasons": [
+        "visual_audit:too_small_fill"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.PigeonGames.Phigros",
+      "label": "Phigros",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.Shimaporto.KnightsCollege2",
+      "label": "KnightsCollege_2",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png",
+      "reasons": [
+        "visual_audit:jagged_portrait_cutout"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.a7m3p9xv.t6qk2z8.app",
+      "label": "JMComic3",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,round-icon.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.adsk.sketchbook",
+      "label": "Sketchbook",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.alibaba.wireless",
+      "label": "阿里巴巴",
+      "kind": "bitmap.jpg",
+      "files": "icon.jpg,round-icon.png",
+      "reasons": [
+        "visual_audit:jagged_half_stripped_logo"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.amazonaws.quicksight.mobile",
+      "label": "AWS Quick",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png,round-icon.xml,round-icon-background.txt,round-icon-foreground.png",
+      "reasons": [
+        "visual_audit:baked_purple_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.antfortune.wealth",
+      "label": "蚂蚁财富",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.webp,icon-foreground.webp",
+      "reasons": [
+        "visual_audit:clipped_white_backdrop_around_mascot"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.azuma.syclass",
+      "label": "Var课程表",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png,round-icon.xml,round-icon-background.txt,round-icon-foreground.png",
+      "reasons": [
+        "visual_audit:baked_white_circle_badge"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.bai.chat",
+      "label": "B.AI",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml,icon-monochrome.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.baidu.carlife.oppo",
+      "label": "智能车载百度CarLife+组件",
+      "kind": "bitmap.png",
+      "files": "icon.png,round-icon.png",
+      "reasons": [
+        "visual_audit:misaligned_bottom_bar_and_shrunk_C"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.bandbbs.mobileapp",
+      "label": "米坛社区",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml",
+      "reasons": [
+        "visual_audit:tiny_alpha_badge_breaks_centering"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.bytedance.trae.cn",
+      "label": "TRAE",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:corrupted_checkerboard_deback"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.canva.editor",
+      "label": "Canva",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "reasons": [
+        "visual_audit:ultra_thin_washed_script"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.chinamobile.mcloud",
+      "label": "中国移动云盘",
+      "kind": "bitmap.webp",
+      "files": "icon.webp",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.cn21.ecloud",
+      "label": "天翼云盘",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:baked_box_and_promo_5g_ai_badge"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.ct.client",
+      "label": "中国电信",
+      "kind": "bitmap.png",
+      "files": "icon.png,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml",
+      "reasons": [
+        "visual_audit:baked_box_and_promo_banner"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.dijia1124.plusplusbattery",
+      "label": "加加电池",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png,icon-monochrome.png,round-icon.xml,round-icon-background.png,round-icon-foreground.png,round-icon-monochrome.png",
+      "reasons": [
+        "visual_audit:lost_green_brand_context_harsh_red"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.domain.promethues",
+      "label": "兽类生存地",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png",
+      "reasons": [
+        "visual_audit:baked_orange_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.einnovation.temu",
+      "label": "Temu",
+      "kind": "adaptive-xml",
+      "files": "icon.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.example.duofold",
+      "label": "DuoFold",
+      "kind": "rendered-png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:midair_bottom_guillotine_cut"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.exteraless.app",
+      "label": "exteraless",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.png,icon-monochrome.xml,round-icon.png",
+      "reasons": [
+        "visual_audit:baked_cream_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.fahadali.oneos",
+      "label": "OneOS",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,icon-monochrome.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.fcbox.hiveconsumer",
+      "label": "丰巢",
+      "kind": "bitmap.png",
+      "files": "icon.png,round-icon.webp",
+      "reasons": [
+        "visual_audit:lost_inner_stripe_contrast"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.fcl.plugin.mobileglues",
+      "label": "MobileGlues",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.webp,round-icon.xml,round-icon-background.txt,round-icon-foreground.webp",
+      "reasons": [
+        "visual_audit:tiny_muddy_cube"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.fenbi.android.solar",
+      "label": "小猿搜题",
+      "kind": "bitmap.webp",
+      "files": "icon.webp",
+      "reasons": [
+        "visual_audit:mangled_deback_with_floating_head"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.fictionpress.fanfiction",
+      "label": "FanFiction.Net",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png",
+      "reasons": [
+        "visual_audit:baked_blue_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.google.android.apps.antigravity",
+      "label": "Antigravity",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.google.android.apps.setupwizard.searchselector",
+      "label": "搜索引擎选择器",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.google.android.setupwizard",
+      "label": "Android 设置向导",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.google.android.tts",
+      "label": "Google 语音识别和语音合成",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:baked_split_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.google.android.verifier",
+      "label": "Android 开发者身份验证工具",
+      "kind": "adaptive-xml",
+      "files": "icon.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.gumroad.app",
+      "label": "Gumroad",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.webp,icon-foreground.webp,icon-monochrome.webp,round-icon.xml,round-icon-background.webp,round-icon-foreground.webp,round-icon-monochrome.webp",
+      "reasons": [
+        "visual_audit:washed_out_inverted_white_G_on_pink"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.gxfc.cardapp",
+      "label": "胡桃卡",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:trapped_white_ring_inside_gear"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.hanling.befun",
+      "label": "必访",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:dim_boxy_chinese_wordmark"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.hanweb.android.zhejiang.activity",
+      "label": "浙里办",
+      "kind": "bitmap.png",
+      "files": "icon.png,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.hexin.plat.android",
+      "label": "同花顺",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png",
+      "reasons": [
+        "visual_audit:tiny_low_contrast_red_candlesticks"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.huawei.appmarket",
+      "label": "华为应用市场",
+      "kind": "bitmap.webp",
+      "files": "icon.webp",
+      "reasons": [
+        "visual_audit:baked_red_rounded_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.huawei.hwid",
+      "label": "HMS Core",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:clipped_red_bands"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.hypergryph.cloud.endfield",
+      "label": "云·终末地",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.hypergryph.skland",
+      "label": "森空岛",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.txt,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "reasons": [
+        "visual_audit:muddy_lifted_black_mascot"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.ibkr.gt.app",
+      "label": "IBKR GlobalTrader",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png",
+      "reasons": [
+        "visual_audit:baked_red_white_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.iflytek.elpmobile.smartlearning",
+      "label": "智学网",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.ilanzou.app.disk",
+      "label": "蓝奏云优享版",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:residual_halo_shrinks_cloud"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.ilongyuan.cytus2.ly.TapTap",
+      "label": "音乐世界赛特斯2",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.imageline.FLM",
+      "label": "FL Studio Mobile",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:baked_grey_square_box"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.imcys.bilibilias",
+      "label": "BILIBILIAS",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.txt,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_brand_colored",
+      "reasons": [
+        "low_contrast(med=2.45,p85=2.45)"
+      ],
+      "stage": "quality_gate"
+    },
+    {
+      "package": "com.ivor.ivormusic",
+      "label": "Koda",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "category": "adaptive_vector",
+      "rule": "multicolor_unknown",
+      "reasons": [
+        "low_contrast(med=1.60,p85=11.12)"
+      ],
+      "stage": "quality_gate"
+    },
+    {
+      "package": "com.jiongji.andriod.card",
+      "label": "百词斩",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:solid_blue_grid_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.jjwxc.reader",
+      "label": "晋江小说阅读",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:cluttered_text_cutout"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.jls.lcmall.ui",
+      "label": "立创商城",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:tiny_dim_wordmark"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.kuaiduizuoye.scan",
+      "label": "快对AI",
+      "kind": "bitmap.webp",
+      "files": "icon.webp",
+      "reasons": [
+        "visual_audit:promo_banner_and_baked_box"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.larus.wolf",
+      "label": "Dola",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png,round-icon.xml,round-icon-background.txt,round-icon-foreground.png",
+      "reasons": [
+        "visual_audit:broken_white_card_strip"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.lemurbrowser.exts",
+      "label": "狐猴浏览器",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,round-icon.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.lerist.andvm",
+      "label": "AndVM",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "reasons": [
+        "visual_audit:at7f_flattened_two_triangles"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.lingqing.trustattestor",
+      "label": "Trust Attestor",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.txt,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.manmanbuy.bijia",
+      "label": "慢慢买",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png,round-icon.xml,round-icon-background.txt,round-icon-foreground.png",
+      "reasons": [
+        "visual_audit:clipped_top_strokes_from_card_strip"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.maple.detect",
+      "label": "Maple检测",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml,round-icon.xml,round-icon-background.txt,round-icon-foreground.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.masterj.fckmusic",
+      "label": "音阅",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml",
+      "reasons": [
+        "visual_audit:mangled_missing_note_stroke"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.mcapks.app",
+      "label": "MCAPKS",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.webp,round-icon.xml,round-icon-background.xml,round-icon-foreground.webp",
+      "reasons": [
+        "visual_audit:baked_green_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.meituan.longcat.android",
+      "label": "LongCat",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:hollowed_cat_face_floating_eyes"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.miHoYo.Planet",
+      "label": "星布谷地",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.miHoYo.cloudgames.Nap",
+      "label": "云·绝区零",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png,round-icon.xml,round-icon-background.txt,round-icon-foreground.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.miHoYo.cloudgames.hkrpg",
+      "label": "云·星穹铁道",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png,round-icon.xml,round-icon-background.txt,round-icon-foreground.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.mihoyo.hoyolab",
+      "label": "HoYoLAB",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.webp,round-icon.xml,round-icon-background.txt,round-icon-foreground.webp",
+      "reasons": [
+        "visual_audit:baked_white_sticker_border_ring"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.mihoyo.hyperion",
+      "label": "米游社",
+      "kind": "bitmap.png",
+      "files": "icon.png,round-icon.png",
+      "reasons": [
+        "visual_audit:midair_bottom_guillotine_cut"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.minimax.ai",
+      "label": "MiniMax Code",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.webp,round-icon.xml,round-icon-background.xml,round-icon-foreground.webp",
+      "reasons": [
+        "visual_audit:broken_white_halo_card_strip"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.mxtech.videoplayer.ad",
+      "label": "MX 播放器",
+      "kind": "adaptive-xml",
+      "files": "icon.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.mydito",
+      "label": "DITO",
+      "kind": "bitmap.png",
+      "files": "icon.png,round-icon.png",
+      "category": "flat_bitmap",
+      "rule": "transparent+multicolor_unknown",
+      "reasons": [
+        "baked_inner_card(sol=0.97,uni=1.00,rgb=(232, 237, 242))"
+      ],
+      "stage": "quality_gate"
+    },
+    {
+      "package": "com.mynimalistic.arxivit",
+      "label": "ArXivIt",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "category": "flat_bitmap",
+      "rule": "deback+multicolor_white_light",
+      "reasons": [
+        "low_contrast(med=2.09,p85=3.45)"
+      ],
+      "stage": "quality_gate"
+    },
+    {
+      "package": "com.newcall",
+      "label": "新通话",
+      "kind": "xml",
+      "files": "icon.xml,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml",
+      "reasons": [
+        "unsupported_non_vector_xml"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.pcncn.jj",
+      "label": "作业精灵",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.webp,round-icon.xml,round-icon-background.txt,round-icon-foreground.webp",
+      "reasons": [
+        "visual_audit:white_calligraphy_lost_cyan_brand_color"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.perol.play.pixez",
+      "label": "PixEz",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png,icon-monochrome.png",
+      "reasons": [
+        "visual_audit:half_missing_letter_P"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.pickle.client",
+      "label": "Pickle",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png,icon-monochrome.png,round-icon.xml,round-icon-background.png,round-icon-foreground.png,round-icon-monochrome.png",
+      "reasons": [
+        "visual_audit:corrupted_blocky_green_box"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.pingan.lifecircle",
+      "label": "平安好生活",
+      "kind": "bitmap.png",
+      "files": "icon.png,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.pocketnt.app",
+      "label": "PocketNT",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,icon-monochrome.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.polymarket.android",
+      "label": "Polymarket",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.webp,round-icon.xml,round-icon-background.xml,round-icon-foreground.webp",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.positron_it.zlib",
+      "label": "Z-Lib",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml,round-icon.xml,round-icon-background.txt,round-icon-foreground.xml",
+      "reasons": [
+        "visual_audit:dim_grey_lines"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.qoder.mobile",
+      "label": "Qoder",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png,round-icon.xml,round-icon-background.txt,round-icon-foreground.png",
+      "reasons": [
+        "visual_audit:muddy_distorted_card_strip"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.radolyn.ayugram",
+      "label": "AyuGram",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.txt,round-icon-foreground.webp",
+      "reasons": [
+        "visual_audit:awkward_white_lavender_split_plane"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.redwolf.fenrir.wolfworld",
+      "label": "wolfworld",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png",
+      "reasons": [
+        "empty"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.reims.fpauth",
+      "label": "FairPlay 授权",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml",
+      "category": "adaptive_vector",
+      "rule": "ruleD_white_to_soft_white",
+      "reasons": [
+        "unknown_white_fallback"
+      ],
+      "stage": "quality_gate"
+    },
+    {
+      "package": "com.slotsun.slive",
+      "label": "Slive",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.txt,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "reasons": [
+        "visual_audit:thin_low_contrast_script"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.startpage.app",
+      "label": "Startpage",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,round-icon.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.tencent.mobileqq",
+      "label": "QQ",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:muddy_lifted_black_penguin"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.tunergames.paradigm",
+      "label": "Paradigm: Reboot",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png",
+      "reasons": [
+        "visual_audit:fullbleed_anime_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.umetrip.android.msky.app",
+      "label": "航旅纵横",
+      "kind": "bitmap.webp",
+      "files": "icon.webp,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml",
+      "category": "flat_bitmap",
+      "rule": "round_card_strip+ruleA_brand_grad",
+      "reasons": [
+        "low_res_upscale(fg=113px)"
+      ],
+      "stage": "quality_gate"
+    },
+    {
+      "package": "com.urbandroid.dontkillmyapp",
+      "label": "DontKillMyApp",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml,icon-monochrome.xml",
+      "reasons": [
+        "visual_audit:black_hand_on_white_disc_not_cutout"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.vesper.ysz",
+      "label": "云杉镇",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.vk.mail",
+      "label": "VK Mail",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml",
+      "reasons": [
+        "visual_audit:mangled_missing_envelope_body"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.wuba.zhuanzhuan",
+      "label": "转转",
+      "kind": "bitmap.webp",
+      "files": "icon.webp,round-icon.png",
+      "reasons": [
+        "visual_audit:promo_banner_and_baked_box"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.x1y9.probe",
+      "label": "隐秘参数",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:muddy_lifted_hood"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.xiaoji.egggame",
+      "label": "盖世游戏",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,icon-monochrome.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "com.xjs.ehviewer",
+      "label": "EhViewer",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png,round-icon.xml,round-icon-background.png,round-icon-foreground.png",
+      "reasons": [
+        "visual_audit:mangled_diagonal_bar"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.xproducer.yingshiai",
+      "label": "MiniMax Code",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.webp,round-icon.xml,round-icon-background.xml,round-icon-foreground.webp",
+      "reasons": [
+        "visual_audit:broken_white_halo_card_strip"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.yunx.app",
+      "label": "云析",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:fullbleed_anime_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.zhihu.hydrogen.x",
+      "label": "Hydrogen",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.txt,round-icon-foreground.webp",
+      "reasons": [
+        "visual_audit:muddy_grey_bear_cutout"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.zhipuai.qingyan",
+      "label": "智谱清言",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.webp,round-icon.xml,round-icon-background.xml,round-icon-foreground.webp",
+      "reasons": [
+        "visual_audit:mangled_white_blob_card_strip"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.zhuyan.screenpal",
+      "label": "AI桌面",
+      "kind": "bitmap.webp",
+      "files": "icon.webp",
+      "reasons": [
+        "visual_audit:photo_in_yellow_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "com.zte.smarthome",
+      "label": "中兴智慧生活",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.png,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml",
+      "reasons": [
+        "visual_audit:tiny_white_circle_badge"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "cz.mroczis.netmonster",
+      "label": "NetMonster",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "dadvn.kulplant.patreon",
+      "label": "Deers and Deckards VN",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "dev.cameraboost.folderchunker",
+      "label": "Folder Chunker",
+      "kind": "rendered-png",
+      "files": "icon.png",
+      "category": "flat_bitmap",
+      "rule": "transparent+multicolor_unknown",
+      "reasons": [
+        "empty"
+      ],
+      "stage": "quality_gate"
+    },
+    {
+      "package": "dev.melaton.beastbeat",
+      "label": "BeastBeat",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "ge.beeline.odp",
+      "label": "MyCellfie",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,round-icon.xml,round-icon-background.txt",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "hk.alipay.wallet",
+      "label": "AlipayHK",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png",
+      "reasons": [
+        "visual_audit:tiny_muddy_clipped_blue_box"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "io.github.jqssun.helium",
+      "label": "Titanium",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,round-icon.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "io.github.kyosee.venera",
+      "label": "VeneraX",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "io.github.rhythmcache.dioxamine",
+      "label": "Dioxamine",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png,round-icon.xml,round-icon-background.txt,round-icon-foreground.png",
+      "reasons": [
+        "visual_audit:muddy_lifted_outline"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "io.github.zopulus.cosicons",
+      "label": "ColorOS 图标工坊",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "io.wallpaperengine.weclient",
+      "label": "壁纸引擎",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png,round-icon.xml,round-icon-background.txt,round-icon-foreground.png",
+      "reasons": [
+        "visual_audit:clipped_broken_outer_frame"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "jp.co.sony.ips.portalapp",
+      "label": "Creators' App",
+      "kind": "adaptive-xml",
+      "files": "icon.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "lentera.vnproj",
+      "label": "LENTERA",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,icon-foreground.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "marketplace.com.namecheap",
+      "label": "Auctions",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.webp,icon-foreground.webp,round-icon.xml,round-icon-background.webp,round-icon-foreground.webp",
+      "reasons": [
+        "visual_audit:dim_grey_subtitle"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "moe.astralsight.astrobox",
+      "label": "AstroBox",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.webp,icon-foreground.webp,icon-monochrome.xml,round-icon.xml,round-icon-background.webp,round-icon-foreground.webp,round-icon-monochrome.xml",
+      "reasons": [
+        "visual_audit:baked_white_sticker_border_ring"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "moe.low.arc",
+      "label": "Arcaea",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.png",
+      "reasons": [
+        "visual_audit:fullbleed_anime_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "net.afdian.afdian",
+      "label": "爱发电",
+      "kind": "bitmap.png",
+      "files": "icon.png,round-icon.png",
+      "reasons": [
+        "opaque_corners_fullbleed"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "net.mediaarea.mediainfo",
+      "label": "MediaInfo",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.txt,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "reasons": [
+        "visual_audit:dim_grey_arcs"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "net.researchgate.shellapp",
+      "label": "ResearchGate",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.xml,round-icon.xml,round-icon-background.txt,round-icon-foreground.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "online.smsvirtual.app",
+      "label": "SMS Virtual",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "category": "adaptive_vector",
+      "rule": "ruleD_white_to_soft_white",
+      "reasons": [
+        "unknown_white_fallback"
+      ],
+      "stage": "quality_gate"
+    },
+    {
+      "package": "org.chromium.webapk.a5c839b48112339bb_v2",
+      "label": "Antigravity",
+      "kind": "xml",
+      "files": "icon.xml",
+      "reasons": [
+        "unsupported_non_vector_xml"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "org.torproject.vpn",
+      "label": "Tor VPN",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,icon-monochrome.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "ph.spacedesk.beta",
+      "label": "spacedesk",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.png",
+      "reasons": [
+        "visual_audit:destroyed_into_solid_green_blobs"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "ru.mail.mailapp",
+      "label": "Mail",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.txt,icon-foreground.webp,round-icon.xml,round-icon-background.txt,round-icon-foreground.webp",
+      "reasons": [
+        "visual_audit:baked_blue_square"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "top.wsdx233.r2droid",
+      "label": "R2Droid",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.xml,icon-foreground.xml,icon-monochrome.xml,round-icon.xml,round-icon-background.xml,round-icon-foreground.xml,round-icon-monochrome.xml",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "uni.UNIE937D15",
+      "label": "PokePay",
+      "kind": "bitmap.png",
+      "files": "icon.png",
+      "reasons": [
+        "visual_audit:promo_new_banner_and_baked_box"
+      ],
+      "stage": "visual_audit"
+    },
+    {
+      "package": "xyz.chatboxapp.chatbox",
+      "label": "Chatbox",
+      "kind": "adaptive-xml",
+      "files": "icon.xml,icon-background.png,round-icon.xml,round-icon-background.png",
+      "reasons": [
+        "missing_or_unresolved_adaptive_fg"
+      ],
+      "stage": "extract"
+    },
+    {
+      "package": "zwzt.fangqiu.edu.com.zwzt",
+      "label": "纸条作文",
+      "kind": "bitmap.png",
+      "files": "icon.png,round-icon.png",
+      "reasons": [
+        "visual_audit:promo_9th_banner_and_baked_box"
+      ],
+      "stage": "visual_audit"
+    }
+  ]
+}

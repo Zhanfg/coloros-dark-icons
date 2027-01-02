@@ -1,0 +1,26 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ppx_0" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="118">
+      <stop offset="0" stop-color="#FFD43B"/>
+      <stop offset="1" stop-color="#F2AE18"/>
+    </linearGradient>
+    <linearGradient id="ppx_1" gradientUnits="userSpaceOnUse" x1="47" y1="50" x2="132" y2="88">
+      <stop offset="0" stop-color="#3BD688"/>
+      <stop offset="1" stop-color="#1EB89A"/>
+    </linearGradient>
+    <linearGradient id="ppx_2" gradientUnits="userSpaceOnUse" x1="63" y1="0" x2="132" y2="63">
+      <stop offset="0" stop-color="#4DB0FF"/>
+      <stop offset="1" stop-color="#2880F0"/>
+    </linearGradient>
+    <linearGradient id="ppx_3" gradientUnits="userSpaceOnUse" x1="15" y1="0" x2="132" y2="30">
+      <stop offset="0" stop-color="#FF83A0"/>
+      <stop offset="1" stop-color="#F05478"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(44.000,45.897) scale(1.15371,1.25551)">
+    <path d="M35.32,117.89L56.11,0H20.79L0,117.89h35.32z" fill="url(#ppx_0)"/>
+    <path d="M47.57,88.34h47.71l29.64,-25.06 6.71,-38.06 -3.93,-4.82 -80.13,67.94z" fill="url(#ppx_1)"/>
+    <path d="M124.92,63.28l6.71,-38.06L111.02,0H63.37l55.87,68.08 5.68,-4.8z" fill="url(#ppx_2)"/>
+    <path d="M131.63,25.22L111.02,0H20.79l-5.25,29.75h115.3l0.79,-4.53z" fill="url(#ppx_3)"/>
+  </g>
+</svg>

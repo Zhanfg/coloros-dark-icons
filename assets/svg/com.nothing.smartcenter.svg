@@ -1,0 +1,21 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="nt_silver" gradientUnits="userSpaceOnUse" x1="150" y1="150" x2="280" y2="280">
+      <stop offset="0" stop-color="#E6ECF3"/>
+      <stop offset="1" stop-color="#C8D1DD"/>
+    </linearGradient>
+    <linearGradient id="nt_slate" gradientUnits="userSpaceOnUse" x1="145" y1="145" x2="285" y2="285">
+      <stop offset="0" stop-color="#6F7988"/>
+      <stop offset="1" stop-color="#515967"/>
+    </linearGradient>
+    <linearGradient id="nt_red" gradientUnits="userSpaceOnUse" x1="257" y1="226" x2="257" y2="288">
+      <stop offset="0" stop-color="#F24040"/>
+      <stop offset="1" stop-color="#D42222"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(-68.784,-68.784) scale(0.87595)">
+    <path d="M287.28,204.75L204.75,287.28A42.64,42.64 90,0 1,144.45 287.28L144.45,287.28A42.64,42.64 0,0 1,144.45 226.97L226.97,144.45A42.64,42.64 0,0 1,287.28 144.45L287.28,144.45A42.64,42.64 0,0 1,287.28 204.75z" fill="url(#nt_silver)"/>
+    <path d="M204.2,143.9L286.73,226.42A42.64,42.64 90,0 1,286.73 286.73L286.73,286.73A42.64,42.64 0,0 1,226.42 286.73L143.9,204.2A42.64,42.64 0,0 1,143.9 143.9L143.9,143.9A42.64,42.64 90,0 1,204.2 143.9z" fill="url(#nt_slate)"/>
+    <path d="M257.12,257.12m-22.22,-22.22a31.42,31.42 90,1 1,44.44 44.44a31.42,31.42 90,1 1,-44.44 -44.44" fill="url(#nt_red)"/>
+  </g>
+</svg>

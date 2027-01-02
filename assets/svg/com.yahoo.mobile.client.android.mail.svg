@@ -1,0 +1,17 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="ym_body" gradientUnits="userSpaceOnUse" x1="120" y1="68" x2="120" y2="172">
+      <stop offset="0" stop-color="#8E5FFA"/>
+      <stop offset="1" stop-color="#6330DB"/>
+    </linearGradient>
+    <linearGradient id="ym_flap" gradientUnits="userSpaceOnUse" x1="120" y1="68" x2="120" y2="132">
+      <stop offset="0" stop-color="#CBB2FF"/>
+      <stop offset="1" stop-color="#9B75FF"/>
+    </linearGradient>
+    <clipPath id="ym_clip"><rect x="44" y="68" width="152" height="104" rx="12"/></clipPath>
+  </defs>
+  <rect x="44" y="68" width="152" height="104" rx="12" fill="url(#ym_body)"/>
+  <g clip-path="url(#ym_clip)">
+    <path d="M40,68 L120,126 L200,68 Z" fill="url(#ym_flap)"/>
+  </g>
+</svg>

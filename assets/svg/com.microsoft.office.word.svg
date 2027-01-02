@@ -1,0 +1,18 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="mw_s1" gradientUnits="userSpaceOnUse" x1="80" y1="52" x2="195" y2="52"><stop offset="0" stop-color="#58C2FF"/><stop offset="1" stop-color="#3AA6FA"/></linearGradient>
+    <linearGradient id="mw_s2" gradientUnits="userSpaceOnUse" x1="80" y1="86" x2="195" y2="86"><stop offset="0" stop-color="#3698F5"/><stop offset="1" stop-color="#217CE6"/></linearGradient>
+    <linearGradient id="mw_s3" gradientUnits="userSpaceOnUse" x1="80" y1="120" x2="195" y2="120"><stop offset="0" stop-color="#2173DF"/><stop offset="1" stop-color="#175CC9"/></linearGradient>
+    <linearGradient id="mw_s4" gradientUnits="userSpaceOnUse" x1="80" y1="154" x2="195" y2="154"><stop offset="0" stop-color="#1657BD"/><stop offset="1" stop-color="#0E419C"/></linearGradient>
+    <linearGradient id="mw_tile" gradientUnits="userSpaceOnUse" x1="82" y1="82" x2="82" y2="158"><stop offset="0" stop-color="#1E5AC2"/><stop offset="1" stop-color="#123F94"/></linearGradient>
+    <clipPath id="mw_clip"><rect x="78" y="50" width="117" height="140" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#mw_clip)">
+    <rect x="78" y="50" width="117" height="35" fill="url(#mw_s1)"/>
+    <rect x="78" y="85" width="117" height="35" fill="url(#mw_s2)"/>
+    <rect x="78" y="120" width="117" height="35" fill="url(#mw_s3)"/>
+    <rect x="78" y="155" width="117" height="35" fill="url(#mw_s4)"/>
+  </g>
+  <rect x="45" y="82" width="76" height="76" rx="10" fill="url(#mw_tile)"/>
+  <path d="M59,98 H67.2 L73.5,130.5 L80.8,98 H87.4 L94.8,130.5 L101,98 H109 L99,142 H91.2 L84.1,111.5 L76.9,142 H69 Z" fill="#EEF2F7"/>
+</svg>

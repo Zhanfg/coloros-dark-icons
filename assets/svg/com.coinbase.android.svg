@@ -1,0 +1,9 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="cb_blue" gradientUnits="userSpaceOnUse" x1="120" y1="44" x2="120" y2="196">
+      <stop offset="0" stop-color="#458BFF"/>
+      <stop offset="1" stop-color="#165AE8"/>
+    </linearGradient>
+  </defs>
+  <path d="M192.6,97.5 A76,76 0 1,0 192.6,142.5 L156.2,142.5 A42.6,42.6 0 1,1 156.2,97.5 Z" fill="url(#cb_blue)"/>
+</svg>

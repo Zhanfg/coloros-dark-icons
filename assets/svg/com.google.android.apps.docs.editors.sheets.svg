@@ -1,0 +1,17 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="gs_green" gradientUnits="userSpaceOnUse" x1="120" y1="45" x2="120" y2="194">
+      <stop offset="0" stop-color="#34BE68"/>
+      <stop offset="1" stop-color="#1D984C"/>
+    </linearGradient>
+  </defs>
+  <path d="M76,45 H140 L174,79 V184 A10,10 0 0,1 164,194 H76 A10,10 0 0,1 66,184 V55 A10,10 0 0,1 76,45 Z" fill="url(#gs_green)"/>
+  <path d="M140,45 L174,79 H148 A8,8 0 0,1 140,71 Z" fill="#157038"/>
+  <!-- Crisp #EEF2F7 2x2 spreadsheet grid -->
+  <g fill="none" stroke="#EEF2F7" stroke-width="6.5" stroke-linejoin="round">
+    <rect x="88" y="106" width="64" height="54" rx="4"/>
+    <line x1="88" y1="124" x2="152" y2="124"/>
+    <line x1="88" y1="142" x2="152" y2="142"/>
+    <line x1="120" y1="106" x2="120" y2="160"/>
+  </g>
+</svg>

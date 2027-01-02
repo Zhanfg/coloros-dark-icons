@@ -9,18 +9,21 @@
   "output": {
     "path": "module/DarIconComplete-NoMount",
     "id": "DarIconComplete",
-    "version": "16.0.9.418-nm1",
-    "versionCode": "160904181",
-    "total_files": 1836,
-    "total_bytes": 46653365,
+    "version": "16.0.9.418-nm2",
+    "versionCode": "160904182",
+    "total_files": 1994,
+    "total_bytes": 48779042,
     "template_files": 6,
-    "hdpi_packages": 357,
-    "hdpi_files": 1711,
-    "hdpi_bytes": 38570528,
+    "hdpi_packages": 515,
+    "hdpi_files": 1869,
+    "hdpi_bytes": 40696144,
     "data_packages": 7,
     "data_files": 118,
     "data_bytes": 7800213,
-    "overlay_apks": 1
+    "overlay_apks": 1,
+    "generated_packages": 101,
+    "overridden_packages": 70,
+    "only_installed_filter": false
   },
   "policy": {
     "native_icons_doc": "config/system-native-icons.md",
@@ -168,6 +171,181 @@
       ]
     }
   },
+  "generated_packages": [
+    "ai.hailuo.video",
+    "ai.qwenlm.chat.android",
+    "app.twittex.android",
+    "cc.axymorrsen.ntfyunified",
+    "cn.cyberIdentity.certification",
+    "cn.gov.pbc.dcep",
+    "com.Slack",
+    "com.adobe.reader",
+    "com.alibaba.android.rimet",
+    "com.aliyun.wan.android",
+    "com.apple.android.music.classical",
+    "com.appshub.bettbox",
+    "com.appslab.nothing.widgetspro",
+    "com.bambulab.creator",
+    "com.bandbbs.ebook.plus",
+    "com.c3r5b8.telegram_monet",
+    "com.deepl.mobiletranslator",
+    "com.deepseek.chat",
+    "com.dianping.v1",
+    "com.discord",
+    "com.eduyun.app.factory.ykt",
+    "com.example.zashboard",
+    "com.facebook.orca",
+    "com.facebook.stella",
+    "com.freebuff.app",
+    "com.futuremark.dmandroid.application",
+    "com.gateio.gateio",
+    "com.google.ai.edge.gallery",
+    "com.google.android.apps.authenticator2",
+    "com.google.android.apps.credentialmanager",
+    "com.google.android.apps.googlevoice",
+    "com.google.android.apps.labs.lotus",
+    "com.google.android.apps.magazines",
+    "com.google.android.apps.tasks",
+    "com.google.android.contactkeys",
+    "com.google.android.euicc",
+    "com.google.android.safetycore",
+    "com.google.ar.core",
+    "com.google.earth",
+    "com.greenpoint.android.mc10086.activity",
+    "com.hp.printercontrol",
+    "com.junkfood.seal",
+    "com.junkfood.seal.debug",
+    "com.junkfood.seal.preview",
+    "com.lanzou.cloud",
+    "com.lofter.android",
+    "com.lonx.lyrico",
+    "com.maneeshacooray.gitling",
+    "com.max.xiaoheihe",
+    "com.mercury.bank",
+    "com.microblink.photomath",
+    "com.mobiinfer.demo",
+    "com.movtery.zalithlauncher.v2",
+    "com.myscript.nebo.huawei",
+    "com.nytimes.android",
+    "com.openai.chatgpt",
+    "com.quark.browser",
+    "com.rarlab.rar",
+    "com.roogoo.wap",
+    "com.saily.android",
+    "com.scribd.app.reader0.docs",
+    "com.soundcloud.android",
+    "com.spacemail",
+    "com.ss.android.lark",
+    "com.suda.yzune.wakeupschedule",
+    "com.taptap",
+    "com.tencent.mp",
+    "com.transferwise.android",
+    "com.valvesoftware.steamlink",
+    "com.wuying.hmadetector",
+    "com.xiaomi.vipaccount",
+    "com.xycz.simple_live",
+    "com.yu.wrcloud",
+    "com.zalexdev.stryker",
+    "cyou.joiplay.renpy",
+    "cyou.joiplay.rpgm",
+    "cyou.joiplay.runtime.renpy.v8d3d2",
+    "cyou.joiplay.runtime.rpgmaker",
+    "dev.artplus.mobile",
+    "dev.bear.fastboot",
+    "dev.brepsight",
+    "im.angry.easyeuicc",
+    "io.heckel.ntfy",
+    "io.opensea",
+    "io.safepal.wallet",
+    "jp.ddo.hotmist.unicodepad",
+    "jp.naver.line.android",
+    "me.jmh.authenticatorpro",
+    "mega.privacy.android.app",
+    "net.cpwxw.cpfiction",
+    "notion.id",
+    "org.akanework.gramophone",
+    "org.localsend.localsend_app",
+    "org.opencascade.cadassistant",
+    "org.torproject.torbrowser",
+    "org.zotero.android",
+    "proton.android.authenticator",
+    "techsky.oneplus.romtool",
+    "tornaco.apps.shortx.ext",
+    "ua.polodarb.gmsinsight",
+    "wipe.cache.module"
+  ],
+  "overridden_packages": [
+    "anddea.youtube",
+    "bin.mt.plus",
+    "bin.mt.plus.canary",
+    "ch.protonmail.android",
+    "ch.protonvpn.android",
+    "cmb.pb",
+    "cn.com.hsbc.hsbcchina",
+    "com.absinthe.libchecker",
+    "com.aliyun.tongyi",
+    "com.anthropic.claude",
+    "com.apple.atve.androidtv.appletv",
+    "com.azure.authenticator",
+    "com.baidu.netdisk",
+    "com.bilibili.app.in",
+    "com.binance.dev",
+    "com.coinbase.android",
+    "com.coloros.operationManual",
+    "com.ebay.mobile",
+    "com.google.android.apps.docs.editors.sheets",
+    "com.google.android.apps.docs.editors.slides",
+    "com.google.android.apps.dynamite",
+    "com.google.android.apps.fitness",
+    "com.google.android.gms",
+    "com.google.android.projection.gearhead",
+    "com.icbc",
+    "com.lemon.lvoverseas",
+    "com.lst.bandtotp",
+    "com.mi.health",
+    "com.microsoft.copilot",
+    "com.microsoft.emmx",
+    "com.microsoft.office.excel",
+    "com.microsoft.office.officehubrow",
+    "com.microsoft.office.outlook",
+    "com.microsoft.office.word",
+    "com.netease.mail",
+    "com.netease.x19",
+    "com.nothing.smartcenter",
+    "com.okinc.okex.gp",
+    "com.okx.wallet",
+    "com.onepassword.android",
+    "com.orz12.PiliPalaX",
+    "com.payoneer.android",
+    "com.paypal.android.p2pmobile",
+    "com.reddit.frontpage",
+    "com.solflare.mobile",
+    "com.suno.android",
+    "com.tencent.hunyuan.app.chat",
+    "com.tencent.tim",
+    "com.tencent.wetype",
+    "com.termux",
+    "com.tsng.hidemyapplist",
+    "com.twitter.android",
+    "com.unionpay",
+    "com.valvesoftware.android.steam.community",
+    "com.vkontakte.android",
+    "com.wallet.crypto.trustapp",
+    "com.weico.international",
+    "com.whatsapp",
+    "com.xiaomi.smarthome",
+    "com.yahoo.mobile.client.android.mail",
+    "com.yandex.browser",
+    "com.zhihu.android",
+    "company.thebrowser.arc",
+    "org.frknkrc44.hma_oss",
+    "org.telegram.messenger",
+    "org.telegram.messenger.web",
+    "org.thoughtcrime.securesms",
+    "proton.android.pass",
+    "rk.android.app.pixelsearch",
+    "xyz.blueskyweb.app"
+  ],
   "dropped_no_dark_packages": [
     {
       "package": "cn.ommiao.iconpacktemplate",
@@ -310,6 +488,20 @@
   ],
   "kept_hdpi_packages": [
     {
+      "package": "ai.hailuo.video",
+      "file_count": 1,
+      "bytes": 31710,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "ai.qwenlm.chat.android",
+      "file_count": 1,
+      "bytes": 17957,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "air.tv.douyu.android",
       "file_count": 1,
       "bytes": 24795,
@@ -320,6 +512,13 @@
       "file_count": 1,
       "bytes": 12049,
       "has_rec_night": true
+    },
+    {
+      "package": "anddea.youtube",
+      "file_count": 1,
+      "bytes": 2963,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "app.morphe.android.apps.youtube.music",
@@ -346,6 +545,13 @@
       "has_rec_night": true
     },
     {
+      "package": "app.twittex.android",
+      "file_count": 1,
+      "bytes": 9956,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "be.mygod.vpnhotspot",
       "file_count": 1,
       "bytes": 8404,
@@ -360,14 +566,16 @@
     {
       "package": "bin.mt.plus",
       "file_count": 1,
-      "bytes": 32199,
-      "has_rec_night": true
+      "bytes": 4159,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "bin.mt.plus.canary",
       "file_count": 1,
-      "bytes": 32199,
-      "has_rec_night": true
+      "bytes": 4159,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "cash.savo",
@@ -376,10 +584,45 @@
       "has_rec_night": true
     },
     {
+      "package": "cc.axymorrsen.ntfyunified",
+      "file_count": 1,
+      "bytes": 17528,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "cc.csxcl.fkcoloros",
       "file_count": 1,
       "bytes": 7689,
       "has_rec_night": true
+    },
+    {
+      "package": "ch.protonmail.android",
+      "file_count": 1,
+      "bytes": 3910,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "ch.protonvpn.android",
+      "file_count": 1,
+      "bytes": 7062,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "cmb.pb",
+      "file_count": 1,
+      "bytes": 8373,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "cn.com.hsbc.hsbcchina",
+      "file_count": 1,
+      "bytes": 4863,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "cn.com.langeasy.EasyListen",
@@ -398,6 +641,20 @@
       "file_count": 1,
       "bytes": 19678,
       "has_rec_night": true
+    },
+    {
+      "package": "cn.cyberIdentity.certification",
+      "file_count": 1,
+      "bytes": 25045,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "cn.gov.pbc.dcep",
+      "file_count": 1,
+      "bytes": 15261,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "cn.myflv.noactive",
@@ -448,6 +705,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.Slack",
+      "file_count": 1,
+      "bytes": 11454,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.YostarJP.BlueArchive",
       "file_count": 4,
       "bytes": 1119161,
@@ -456,8 +720,9 @@
     {
       "package": "com.absinthe.libchecker",
       "file_count": 1,
-      "bytes": 2654,
-      "has_rec_night": true
+      "bytes": 3597,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.accessibilitymanager",
@@ -484,6 +749,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.adobe.reader",
+      "file_count": 1,
+      "bytes": 5790,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.aistra.hail",
       "file_count": 4,
       "bytes": 28469,
@@ -496,6 +768,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.alibaba.android.rimet",
+      "file_count": 1,
+      "bytes": 12437,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.alibaba.wireless.seller",
       "file_count": 1,
       "bytes": 13370,
@@ -504,8 +783,16 @@
     {
       "package": "com.aliyun.tongyi",
       "file_count": 1,
-      "bytes": 4453,
-      "has_rec_night": true
+      "bytes": 4573,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.aliyun.wan.android",
+      "file_count": 1,
+      "bytes": 15835,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.amazon.mShop.android.shopping",
@@ -576,8 +863,9 @@
     {
       "package": "com.anthropic.claude",
       "file_count": 1,
-      "bytes": 17218,
-      "has_rec_night": true
+      "bytes": 9116,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.anyiht.mertool",
@@ -604,6 +892,34 @@
       "has_rec_night": true
     },
     {
+      "package": "com.apple.android.music.classical",
+      "file_count": 1,
+      "bytes": 15100,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.apple.atve.androidtv.appletv",
+      "file_count": 1,
+      "bytes": 4733,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.appshub.bettbox",
+      "file_count": 1,
+      "bytes": 11706,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.appslab.nothing.widgetspro",
+      "file_count": 1,
+      "bytes": 7745,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.aurora.cleanup",
       "file_count": 1,
       "bytes": 47611,
@@ -615,6 +931,13 @@
       "bytes": 70954,
       "has_rec_night": true,
       "partial_keep": true
+    },
+    {
+      "package": "com.azure.authenticator",
+      "file_count": 1,
+      "bytes": 7917,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.baicizhan.ielts.app",
@@ -641,6 +964,34 @@
       "has_rec_night": true
     },
     {
+      "package": "com.baidu.netdisk",
+      "file_count": 1,
+      "bytes": 13402,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.bambulab.creator",
+      "file_count": 1,
+      "bytes": 6218,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.bandbbs.ebook.plus",
+      "file_count": 1,
+      "bytes": 26240,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.bilibili.app.in",
+      "file_count": 1,
+      "bytes": 10168,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "com.bilibili.azurlane",
       "file_count": 4,
       "bytes": 1445495,
@@ -657,6 +1008,13 @@
       "file_count": 1,
       "bytes": 75890,
       "has_rec_night": true
+    },
+    {
+      "package": "com.binance.dev",
+      "file_count": 1,
+      "bytes": 4264,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.bloom.fusionupdater",
@@ -687,6 +1045,13 @@
       "file_count": 1,
       "bytes": 60835,
       "has_rec_night": true
+    },
+    {
+      "package": "com.c3r5b8.telegram_monet",
+      "file_count": 1,
+      "bytes": 10819,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.caij.see",
@@ -731,6 +1096,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.coinbase.android",
+      "file_count": 1,
+      "bytes": 4873,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "com.color597.oplusinfotools",
       "file_count": 1,
       "bytes": 2455,
@@ -751,8 +1123,9 @@
     {
       "package": "com.coloros.operationManual",
       "file_count": 3,
-      "bytes": 21905,
-      "has_rec_night": true
+      "bytes": 6929,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.coloros.smartsidebar",
@@ -785,10 +1158,31 @@
       "has_rec_night": true
     },
     {
+      "package": "com.deepl.mobiletranslator",
+      "file_count": 1,
+      "bytes": 9438,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.deepseek.chat",
+      "file_count": 1,
+      "bytes": 13750,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.deye",
       "file_count": 1,
       "bytes": 9595,
       "has_rec_night": true
+    },
+    {
+      "package": "com.dianping.v1",
+      "file_count": 1,
+      "bytes": 12482,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.didikee.gifparser",
@@ -801,6 +1195,13 @@
       "file_count": 1,
       "bytes": 20365,
       "has_rec_night": true
+    },
+    {
+      "package": "com.discord",
+      "file_count": 1,
+      "bytes": 10954,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.dji.store",
@@ -827,6 +1228,20 @@
       "has_rec_night": true
     },
     {
+      "package": "com.ebay.mobile",
+      "file_count": 1,
+      "bytes": 5881,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.eduyun.app.factory.ykt",
+      "file_count": 1,
+      "bytes": 11740,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.eusoft.eudic",
       "file_count": 1,
       "bytes": 21688,
@@ -845,6 +1260,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.example.zashboard",
+      "file_count": 1,
+      "bytes": 12220,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.excean.splay",
       "file_count": 1,
       "bytes": 15704,
@@ -861,6 +1283,20 @@
       "file_count": 18,
       "bytes": 79255,
       "has_rec_night": true
+    },
+    {
+      "package": "com.facebook.orca",
+      "file_count": 1,
+      "bytes": 11057,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.facebook.stella",
+      "file_count": 1,
+      "bytes": 22645,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.faloo.BookReader4Android",
@@ -899,6 +1335,27 @@
       "has_rec_night": true
     },
     {
+      "package": "com.freebuff.app",
+      "file_count": 1,
+      "bytes": 5590,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.futuremark.dmandroid.application",
+      "file_count": 1,
+      "bytes": 11174,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.gateio.gateio",
+      "file_count": 1,
+      "bytes": 12403,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.ghostlock.app",
       "file_count": 1,
       "bytes": 5526,
@@ -923,6 +1380,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.google.ai.edge.gallery",
+      "file_count": 1,
+      "bytes": 12528,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.google.android.aicore",
       "file_count": 1,
       "bytes": 2058,
@@ -933,6 +1397,13 @@
       "file_count": 16,
       "bytes": 88667,
       "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.authenticator2",
+      "file_count": 1,
+      "bytes": 10276,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.google.android.apps.bard",
@@ -947,6 +1418,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.google.android.apps.credentialmanager",
+      "file_count": 1,
+      "bytes": 7643,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.google.android.apps.docs",
       "file_count": 16,
       "bytes": 76155,
@@ -959,10 +1437,59 @@
       "has_rec_night": true
     },
     {
+      "package": "com.google.android.apps.docs.editors.sheets",
+      "file_count": 1,
+      "bytes": 2118,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.google.android.apps.docs.editors.slides",
+      "file_count": 1,
+      "bytes": 1884,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.google.android.apps.dynamite",
+      "file_count": 1,
+      "bytes": 2873,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.google.android.apps.fitness",
+      "file_count": 1,
+      "bytes": 7225,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.google.android.apps.googlevoice",
+      "file_count": 1,
+      "bytes": 17877,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.google.android.apps.labs.language.tailwind",
       "file_count": 1,
       "bytes": 6264,
       "has_rec_night": true
+    },
+    {
+      "package": "com.google.android.apps.labs.lotus",
+      "file_count": 1,
+      "bytes": 22764,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.google.android.apps.magazines",
+      "file_count": 1,
+      "bytes": 11430,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.google.android.apps.maps",
@@ -1019,6 +1546,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.google.android.apps.tasks",
+      "file_count": 1,
+      "bytes": 15779,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.google.android.apps.translate",
       "file_count": 16,
       "bytes": 77405,
@@ -1043,6 +1577,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.google.android.contactkeys",
+      "file_count": 1,
+      "bytes": 7918,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.google.android.contacts",
       "file_count": 17,
       "bytes": 21736,
@@ -1055,6 +1596,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.google.android.euicc",
+      "file_count": 1,
+      "bytes": 11004,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.google.android.gm",
       "file_count": 16,
       "bytes": 63386,
@@ -1063,8 +1611,9 @@
     {
       "package": "com.google.android.gms",
       "file_count": 17,
-      "bytes": 65880,
-      "has_rec_night": true
+      "bytes": 73585,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.google.android.googlequicksearchbox",
@@ -1091,6 +1640,20 @@
       "has_rec_night": true
     },
     {
+      "package": "com.google.android.projection.gearhead",
+      "file_count": 1,
+      "bytes": 6884,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.google.android.safetycore",
+      "file_count": 1,
+      "bytes": 7755,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.google.android.videos",
       "file_count": 16,
       "bytes": 42801,
@@ -1103,10 +1666,31 @@
       "has_rec_night": true
     },
     {
+      "package": "com.google.ar.core",
+      "file_count": 1,
+      "bytes": 11399,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.google.ar.lens",
       "file_count": 1,
       "bytes": 5447,
       "has_rec_night": true
+    },
+    {
+      "package": "com.google.earth",
+      "file_count": 1,
+      "bytes": 13800,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.greenpoint.android.mc10086.activity",
+      "file_count": 1,
+      "bytes": 38526,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.gryphline.endfield.gp",
@@ -1175,6 +1759,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.hp.printercontrol",
+      "file_count": 1,
+      "bytes": 22303,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.hush.yamby",
       "file_count": 1,
       "bytes": 17658,
@@ -1197,6 +1788,13 @@
       "file_count": 16,
       "bytes": 235717,
       "has_rec_night": true
+    },
+    {
+      "package": "com.icbc",
+      "file_count": 1,
+      "bytes": 7189,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.idaodan.clean.master",
@@ -1259,6 +1857,27 @@
       "has_rec_night": true
     },
     {
+      "package": "com.junkfood.seal",
+      "file_count": 1,
+      "bytes": 18181,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.junkfood.seal.debug",
+      "file_count": 1,
+      "bytes": 18181,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.junkfood.seal.preview",
+      "file_count": 1,
+      "bytes": 18181,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.jvzynb.tpd",
       "file_count": 1,
       "bytes": 22941,
@@ -1301,6 +1920,20 @@
       "has_rec_night": true
     },
     {
+      "package": "com.lanzou.cloud",
+      "file_count": 1,
+      "bytes": 24216,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.lemon.lvoverseas",
+      "file_count": 1,
+      "bytes": 5157,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "com.lerist.fakelocation",
       "file_count": 1,
       "bytes": 10836,
@@ -1323,6 +1956,27 @@
       "file_count": 1,
       "bytes": 78992,
       "has_rec_night": true
+    },
+    {
+      "package": "com.lofter.android",
+      "file_count": 1,
+      "bytes": 12431,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.lonx.lyrico",
+      "file_count": 1,
+      "bytes": 12808,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.lst.bandtotp",
+      "file_count": 1,
+      "bytes": 5327,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.luckyzyx.luckytool",
@@ -1349,10 +2003,24 @@
       "has_rec_night": true
     },
     {
+      "package": "com.maneeshacooray.gitling",
+      "file_count": 1,
+      "bytes": 8268,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.market.heydemo",
       "file_count": 16,
       "bytes": 46851,
       "has_rec_night": true
+    },
+    {
+      "package": "com.max.xiaoheihe",
+      "file_count": 1,
+      "bytes": 6754,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.meituan.android.beam",
@@ -1367,6 +2035,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.mercury.bank",
+      "file_count": 1,
+      "bytes": 35943,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.mfcloudcalculate.networkdisk",
       "file_count": 13,
       "bytes": 98926,
@@ -1377,6 +2052,13 @@
       "file_count": 1,
       "bytes": 11789,
       "has_rec_night": true
+    },
+    {
+      "package": "com.mi.health",
+      "file_count": 1,
+      "bytes": 5326,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.mi.onextbox",
@@ -1409,10 +2091,31 @@
       "has_rec_night": true
     },
     {
+      "package": "com.microblink.photomath",
+      "file_count": 1,
+      "bytes": 7583,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.microsoft.appmanager",
       "file_count": 17,
       "bytes": 74040,
       "has_rec_night": true
+    },
+    {
+      "package": "com.microsoft.copilot",
+      "file_count": 1,
+      "bytes": 16940,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.microsoft.emmx",
+      "file_count": 1,
+      "bytes": 7907,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.microsoft.emmx.beta",
@@ -1445,6 +2148,34 @@
       "has_rec_night": true
     },
     {
+      "package": "com.microsoft.office.excel",
+      "file_count": 1,
+      "bytes": 3145,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.microsoft.office.officehubrow",
+      "file_count": 1,
+      "bytes": 16940,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.microsoft.office.outlook",
+      "file_count": 1,
+      "bytes": 6669,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.microsoft.office.word",
+      "file_count": 1,
+      "bytes": 3611,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "com.microsoft.rdc.androidx",
       "file_count": 1,
       "bytes": 16366,
@@ -1469,6 +2200,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.mobiinfer.demo",
+      "file_count": 1,
+      "bytes": 24409,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.mobile.pitaya.appwriter1",
       "file_count": 1,
       "bytes": 11435,
@@ -1487,6 +2225,20 @@
       "has_rec_night": true
     },
     {
+      "package": "com.movtery.zalithlauncher.v2",
+      "file_count": 1,
+      "bytes": 13709,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.myscript.nebo.huawei",
+      "file_count": 1,
+      "bytes": 10467,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.naipinghook",
       "file_count": 1,
       "bytes": 78927,
@@ -1499,6 +2251,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.netease.mail",
+      "file_count": 1,
+      "bytes": 5384,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "com.netease.onmyoji",
       "file_count": 4,
       "bytes": 2039438,
@@ -1507,8 +2266,9 @@
     {
       "package": "com.netease.x19",
       "file_count": 17,
-      "bytes": 309439,
-      "has_rec_night": true
+      "bytes": 877030,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.netease.yyslscn",
@@ -1541,6 +2301,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.nothing.smartcenter",
+      "file_count": 1,
+      "bytes": 7132,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "com.nurke.perfectone",
       "file_count": 1,
       "bytes": 16127,
@@ -1553,10 +2320,38 @@
       "has_rec_night": true
     },
     {
+      "package": "com.nytimes.android",
+      "file_count": 1,
+      "bytes": 14693,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.okinc.okex.gp",
+      "file_count": 1,
+      "bytes": 1246,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.okx.wallet",
+      "file_count": 1,
+      "bytes": 1246,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "com.omarea.vtools",
       "file_count": 1,
       "bytes": 40404,
       "has_rec_night": true
+    },
+    {
+      "package": "com.onepassword.android",
+      "file_count": 1,
+      "bytes": 8648,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.oneplus.backuprestore",
@@ -1619,6 +2414,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.openai.chatgpt",
+      "file_count": 1,
+      "bytes": 24702,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.openai.sora",
       "file_count": 1,
       "bytes": 23577,
@@ -1673,6 +2475,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.orz12.PiliPalaX",
+      "file_count": 1,
+      "bytes": 5992,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "com.panda.touch",
       "file_count": 19,
       "bytes": 3260108,
@@ -1701,6 +2510,20 @@
       "file_count": 1,
       "bytes": 4124,
       "has_rec_night": true
+    },
+    {
+      "package": "com.payoneer.android",
+      "file_count": 1,
+      "bytes": 10844,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.paypal.android.p2pmobile",
+      "file_count": 1,
+      "bytes": 4386,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.pikcloud.pikpak",
@@ -1745,10 +2568,24 @@
       "has_rec_night": true
     },
     {
+      "package": "com.quark.browser",
+      "file_count": 1,
+      "bytes": 12299,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.rammigsoftware.bluecoins",
       "file_count": 1,
       "bytes": 9832,
       "has_rec_night": true
+    },
+    {
+      "package": "com.rarlab.rar",
+      "file_count": 1,
+      "bytes": 10974,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.rcmiku.payload.dumper.compose",
@@ -1761,6 +2598,13 @@
       "file_count": 1,
       "bytes": 14545,
       "has_rec_night": true
+    },
+    {
+      "package": "com.reddit.frontpage",
+      "file_count": 1,
+      "bytes": 12505,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.reqable.android",
@@ -1781,6 +2625,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.roogoo.wap",
+      "file_count": 1,
+      "bytes": 20566,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.rosan.dhizuku",
       "file_count": 1,
       "bytes": 13788,
@@ -1799,6 +2650,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.saily.android",
+      "file_count": 1,
+      "bytes": 11213,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.salt.music",
       "file_count": 16,
       "bytes": 39121,
@@ -1809,6 +2667,13 @@
       "file_count": 1,
       "bytes": 3971,
       "has_rec_night": true
+    },
+    {
+      "package": "com.scribd.app.reader0.docs",
+      "file_count": 1,
+      "bytes": 9486,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.scriptoind.coinsim",
@@ -1871,10 +2736,38 @@
       "has_rec_night": true
     },
     {
+      "package": "com.solflare.mobile",
+      "file_count": 1,
+      "bytes": 7855,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.soundcloud.android",
+      "file_count": 1,
+      "bytes": 10217,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.spacemail",
+      "file_count": 1,
+      "bytes": 9383,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.spotify.music",
       "file_count": 17,
       "bytes": 106143,
       "has_rec_night": true
+    },
+    {
+      "package": "com.ss.android.lark",
+      "file_count": 1,
+      "bytes": 9414,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.ss.android.ugc.aweme.mobile",
@@ -1883,10 +2776,24 @@
       "has_rec_night": true
     },
     {
+      "package": "com.suda.yzune.wakeupschedule",
+      "file_count": 1,
+      "bytes": 15049,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.sukisu.ultra",
       "file_count": 4,
       "bytes": 186542,
       "has_rec_night": true
+    },
+    {
+      "package": "com.suno.android",
+      "file_count": 1,
+      "bytes": 4949,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.suqi8.oshin",
@@ -1901,6 +2808,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.taptap",
+      "file_count": 1,
+      "bytes": 9720,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.tencent.androidqqmail",
       "file_count": 14,
       "bytes": 199612,
@@ -1913,10 +2827,38 @@
       "has_rec_night": true
     },
     {
+      "package": "com.tencent.hunyuan.app.chat",
+      "file_count": 1,
+      "bytes": 7495,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.tencent.mp",
+      "file_count": 1,
+      "bytes": 16524,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.tencent.tim",
+      "file_count": 1,
+      "bytes": 5207,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "com.tencent.tmgp.osgame",
       "file_count": 1,
       "bytes": 105295,
       "has_rec_night": true
+    },
+    {
+      "package": "com.tencent.wetype",
+      "file_count": 1,
+      "bytes": 5936,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.tencent.wework",
@@ -1927,8 +2869,9 @@
     {
       "package": "com.termux",
       "file_count": 1,
-      "bytes": 1499,
-      "has_rec_night": true
+      "bytes": 1166,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.tooyoung.lanzou",
@@ -1943,22 +2886,38 @@
       "has_rec_night": true
     },
     {
+      "package": "com.transferwise.android",
+      "file_count": 1,
+      "bytes": 8912,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.tsng.hidemyapplist",
       "file_count": 1,
-      "bytes": 6296,
-      "has_rec_night": true
+      "bytes": 2226,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.twitter.android",
       "file_count": 1,
-      "bytes": 63485,
-      "has_rec_night": true
+      "bytes": 7085,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.ukpgw.jukuh",
       "file_count": 1,
       "bytes": 16921,
       "has_rec_night": true
+    },
+    {
+      "package": "com.unionpay",
+      "file_count": 1,
+      "bytes": 8665,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.uuedu.examant",
@@ -1973,6 +2932,20 @@
       "has_rec_night": true
     },
     {
+      "package": "com.valvesoftware.android.steam.community",
+      "file_count": 1,
+      "bytes": 7019,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.valvesoftware.steamlink",
+      "file_count": 1,
+      "bytes": 14773,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.vhjqmz.wzjkygw",
       "file_count": 1,
       "bytes": 18126,
@@ -1985,16 +2958,44 @@
       "has_rec_night": true
     },
     {
+      "package": "com.vkontakte.android",
+      "file_count": 1,
+      "bytes": 4314,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.wallet.crypto.trustapp",
+      "file_count": 1,
+      "bytes": 11399,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "com.webank.wemoney",
       "file_count": 1,
       "bytes": 7520,
       "has_rec_night": true
     },
     {
+      "package": "com.weico.international",
+      "file_count": 1,
+      "bytes": 8226,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "com.whatnot_mobile",
       "file_count": 1,
       "bytes": 4263,
       "has_rec_night": true
+    },
+    {
+      "package": "com.whatsapp",
+      "file_count": 1,
+      "bytes": 5678,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.wibo.bigbang.ocr",
@@ -2015,10 +3016,31 @@
       "has_rec_night": true
     },
     {
+      "package": "com.wuying.hmadetector",
+      "file_count": 1,
+      "bytes": 12177,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.xayah.databackup.premium",
       "file_count": 1,
       "bytes": 7179,
       "has_rec_night": true
+    },
+    {
+      "package": "com.xiaomi.smarthome",
+      "file_count": 1,
+      "bytes": 5439,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.xiaomi.vipaccount",
+      "file_count": 1,
+      "bytes": 16553,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.xingin.messagepro",
@@ -2045,6 +3067,27 @@
       "has_rec_night": true
     },
     {
+      "package": "com.xycz.simple_live",
+      "file_count": 1,
+      "bytes": 3162,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "com.yahoo.mobile.client.android.mail",
+      "file_count": 1,
+      "bytes": 2706,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "com.yandex.browser",
+      "file_count": 1,
+      "bytes": 3945,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "com.yibasan.lizhifm",
       "file_count": 1,
       "bytes": 21775,
@@ -2055,6 +3098,13 @@
       "file_count": 1,
       "bytes": 18646,
       "has_rec_night": true
+    },
+    {
+      "package": "com.yu.wrcloud",
+      "file_count": 1,
+      "bytes": 8183,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "com.yunmai.scale",
@@ -2069,6 +3119,13 @@
       "has_rec_night": true
     },
     {
+      "package": "com.zalexdev.stryker",
+      "file_count": 1,
+      "bytes": 11075,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "com.zhan.ieltstiku",
       "file_count": 1,
       "bytes": 8943,
@@ -2079,6 +3136,13 @@
       "file_count": 1,
       "bytes": 92775,
       "has_rec_night": true
+    },
+    {
+      "package": "com.zhihu.android",
+      "file_count": 1,
+      "bytes": 6943,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "com.zhiliaoapp.musically",
@@ -2097,6 +3161,62 @@
       "file_count": 1,
       "bytes": 23106,
       "has_rec_night": true
+    },
+    {
+      "package": "company.thebrowser.arc",
+      "file_count": 1,
+      "bytes": 8377,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "cyou.joiplay.renpy",
+      "file_count": 1,
+      "bytes": 13130,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "cyou.joiplay.rpgm",
+      "file_count": 1,
+      "bytes": 18591,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "cyou.joiplay.runtime.renpy.v8d3d2",
+      "file_count": 1,
+      "bytes": 13130,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "cyou.joiplay.runtime.rpgmaker",
+      "file_count": 1,
+      "bytes": 18591,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "dev.artplus.mobile",
+      "file_count": 1,
+      "bytes": 1357,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "dev.bear.fastboot",
+      "file_count": 1,
+      "bytes": 5693,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "dev.brepsight",
+      "file_count": 1,
+      "bytes": 8784,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "eu.sisik.hackendebug",
@@ -2139,6 +3259,13 @@
       "file_count": 4,
       "bytes": 47081,
       "has_rec_night": true
+    },
+    {
+      "package": "im.angry.easyeuicc",
+      "file_count": 1,
+      "bytes": 4371,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "in.amazon.mShop.android.shopping",
@@ -2231,16 +3358,51 @@
       "has_rec_night": true
     },
     {
+      "package": "io.heckel.ntfy",
+      "file_count": 1,
+      "bytes": 10965,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "io.legado.app.release",
       "file_count": 1,
       "bytes": 7754,
       "has_rec_night": true
     },
     {
+      "package": "io.opensea",
+      "file_count": 1,
+      "bytes": 9450,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "io.safepal.wallet",
+      "file_count": 1,
+      "bytes": 6649,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "io.timepod.updater",
       "file_count": 1,
       "bytes": 3263,
       "has_rec_night": true
+    },
+    {
+      "package": "jp.ddo.hotmist.unicodepad",
+      "file_count": 1,
+      "bytes": 19619,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "jp.naver.line.android",
+      "file_count": 1,
+      "bytes": 10622,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "li.songe.gkd",
@@ -2267,6 +3429,13 @@
       "has_rec_night": true
     },
     {
+      "package": "me.jmh.authenticatorpro",
+      "file_count": 1,
+      "bytes": 23307,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "me.morirain.dev.iconpack.pure",
       "file_count": 1,
       "bytes": 6515,
@@ -2277,6 +3446,13 @@
       "file_count": 1,
       "bytes": 21215,
       "has_rec_night": true
+    },
+    {
+      "package": "mega.privacy.android.app",
+      "file_count": 1,
+      "bytes": 7444,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "moe.shizuku.privileged.api",
@@ -2297,6 +3473,13 @@
       "has_rec_night": true
     },
     {
+      "package": "net.cpwxw.cpfiction",
+      "file_count": 1,
+      "bytes": 14139,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "net.oneplus.forums",
       "file_count": 19,
       "bytes": 111732,
@@ -2309,6 +3492,20 @@
       "has_rec_night": true
     },
     {
+      "package": "notion.id",
+      "file_count": 1,
+      "bytes": 14030,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "org.akanework.gramophone",
+      "file_count": 1,
+      "bytes": 11413,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "org.codeaslover.konam.panl",
       "file_count": 1,
       "bytes": 2864,
@@ -2317,8 +3514,16 @@
     {
       "package": "org.frknkrc44.hma_oss",
       "file_count": 1,
-      "bytes": 6296,
-      "has_rec_night": true
+      "bytes": 2226,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "org.localsend.localsend_app",
+      "file_count": 1,
+      "bytes": 13954,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "org.lsposed.manager",
@@ -2357,6 +3562,13 @@
       "has_rec_night": true
     },
     {
+      "package": "org.opencascade.cadassistant",
+      "file_count": 1,
+      "bytes": 16633,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "org.pigai.allround",
       "file_count": 1,
       "bytes": 9958,
@@ -2377,8 +3589,30 @@
     {
       "package": "org.telegram.messenger",
       "file_count": 1,
-      "bytes": 67230,
-      "has_rec_night": true
+      "bytes": 4257,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "org.telegram.messenger.web",
+      "file_count": 1,
+      "bytes": 4257,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "org.thoughtcrime.securesms",
+      "file_count": 1,
+      "bytes": 9283,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
+      "package": "org.torproject.torbrowser",
+      "file_count": 1,
+      "bytes": 30892,
+      "has_rec_night": true,
+      "generated": true
     },
     {
       "package": "org.wikipedia",
@@ -2387,16 +3621,44 @@
       "has_rec_night": true
     },
     {
+      "package": "org.zotero.android",
+      "file_count": 1,
+      "bytes": 5785,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "plus.yumeyuka.yumebox.alpha",
       "file_count": 1,
       "bytes": 90355,
       "has_rec_night": true
     },
     {
+      "package": "proton.android.authenticator",
+      "file_count": 1,
+      "bytes": 20403,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "proton.android.pass",
+      "file_count": 1,
+      "bytes": 5233,
+      "has_rec_night": true,
+      "overridden": true
+    },
+    {
       "package": "rikka.appops",
       "file_count": 1,
       "bytes": 4643,
       "has_rec_night": true
+    },
+    {
+      "package": "rk.android.app.pixelsearch",
+      "file_count": 1,
+      "bytes": 4918,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "rp.rkp",
@@ -2417,6 +3679,13 @@
       "has_rec_night": true
     },
     {
+      "package": "techsky.oneplus.romtool",
+      "file_count": 1,
+      "bytes": 8784,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "tf.arm165",
       "file_count": 1,
       "bytes": 62757,
@@ -2435,16 +3704,44 @@
       "has_rec_night": true
     },
     {
+      "package": "tornaco.apps.shortx.ext",
+      "file_count": 1,
+      "bytes": 6547,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
+      "package": "ua.polodarb.gmsinsight",
+      "file_count": 1,
+      "bytes": 9401,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "vegabobo.dsusideloader",
       "file_count": 4,
       "bytes": 19622,
       "has_rec_night": true
     },
     {
+      "package": "wipe.cache.module",
+      "file_count": 1,
+      "bytes": 6939,
+      "has_rec_night": true,
+      "generated": true
+    },
+    {
       "package": "world.letsgo.booster.android.pro",
       "file_count": 1,
       "bytes": 22225,
       "has_rec_night": true
+    },
+    {
+      "package": "xyz.blueskyweb.app",
+      "file_count": 1,
+      "bytes": 17345,
+      "has_rec_night": true,
+      "overridden": true
     },
     {
       "package": "xyz.nextalone.nagram",

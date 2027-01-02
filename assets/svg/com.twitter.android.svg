@@ -1,0 +1,11 @@
+<svg data-slot="1x1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="x_grad" gradientUnits="userSpaceOnUse" x1="120" y1="52" x2="120" y2="188">
+      <stop offset="0" stop-color="#EEF2F7"/>
+      <stop offset="1" stop-color="#D9E0E9"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(52.000,52.961) scale(0.24028)">
+    <path d="M565.214,558L345.911,238.107L550.518,0H479.301L314.259,192.117L182.677,0H3.1652L214.555,308.339L0,558H71.217L246.207,354.329L385.928,558H565.44H565.214ZM159.164,44.8575L480.206,513.143H409.215L88.1734,44.8575H159.164Z" fill="url(#x_grad)"/>
+  </g>
+</svg>
